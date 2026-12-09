@@ -1,369 +1,184 @@
 <!DOCTYPE html>
-<html lang="vi" data-theme="light">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kul Company AI — Văn Phòng Hoạt Hình & Điều Hành Từ Xa (18 Nhân Sự)</title>
+  <title>Kul Company AI — Văn Phòng Chibi 3D & Điều Hành Từ Xa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="app-shell">
-    <!-- TOP HEADER -->
-    <header class="topbar">
-      <div class="topbar-left">
-        <div class="brand-logo" aria-hidden="true">
+  <div class="world-shell">
+    <!-- FLOATING TOP GLASS HEADER -->
+    <header class="floating-topbar">
+      <div class="brand-cluster">
+        <div class="brand-icon" aria-hidden="true">
           <svg viewBox="0 0 36 36" fill="none">
-            <rect x="2" y="2" width="32" height="32" rx="10" fill="url(#logoGrad)" />
+            <rect x="2" y="2" width="32" height="32" rx="10" fill="url(#kulGrad)" />
             <path d="M10 25V14L18 9L26 14V25" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
             <path d="M14.5 25V18.5H21.5V25" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-            <circle cx="18" cy="14" r="1.8" fill="#FDE68A" />
             <defs>
-              <linearGradient id="logoGrad" x1="2" y1="2" x2="34" y2="34">
-                <stop stop-color="#2563EB" />
-                <stop offset="0.55" stop-color="#7C3AED" />
-                <stop offset="1" stop-color="#0EA5E9" />
+              <linearGradient id="kulGrad" x1="2" y1="2" x2="34" y2="34">
+                <stop stop-color="#3B82F6" />
+                <stop offset="0.55" stop-color="#8B5CF6" />
+                <stop offset="1" stop-color="#06B6D4" />
               </linearGradient>
             </defs>
           </svg>
         </div>
-        <div class="brand-text">
-          <div class="brand-title-row">
+        <div class="brand-info">
+          <div class="brand-row">
             <h1 id="companyTitle">Kul Company AI — BĐHP Studio</h1>
-            <span class="badge-live" id="syncBadge" title="Trạng thái đồng bộ dữ liệu thật từ Văn phòng AI">
-              <span class="dot-live"></span>
-              <span id="syncBadgeText">Đang tải dữ liệu...</span>
+            <span class="live-chip" id="syncBadge">
+              <span class="live-dot"></span>
+              <span id="syncBadgeText">Đang đồng bộ...</span>
             </span>
           </div>
-          <div class="project-bar">
-            <span class="project-label">Dự án thật:</span>
-            <select id="projectSelect" class="project-select" title="Chọn dự án thật đã đồng bộ từ Văn phòng AI">
-              <option value="all">🌐 Toàn bộ dự án đang chạy</option>
+          <div class="project-row">
+            <select id="projectSelect" class="glass-select" title="Chọn dự án thật đã đồng bộ từ Văn phòng AI">
+              <option value="all">🌐 Toàn bộ dự án thật</option>
             </select>
-            <span class="gate-mini-group" id="projectGatePills"></span>
+            <div class="gate-mini-group" id="projectGatePills"></div>
           </div>
         </div>
       </div>
 
-      <div class="topbar-actions">
-        <button class="btn btn-sync" id="btnSyncNow" title="Đồng bộ lại dữ liệu mới nhất từ GitHub">
-          <span class="btn-icon" id="syncSpinIcon">🔄</span>
-          <span>Đồng bộ</span>
-        </button>
-        <button class="btn btn-primary" id="btnSimulate" title="Mô phỏng luồng phối hợp 6 giai đoạn">
-          <span class="btn-icon">▶</span>
-          <span id="btnSimulateText">Mô phỏng 6 GĐ</span>
-        </button>
-        <button class="btn btn-kobe" id="btnKobeMode" title="Quy trình Kobe 5 bước & 2 Cổng phê duyệt">
-          <span class="btn-icon">🔒</span>
-          <span>Kobe 5 Bước</span>
-        </button>
-        <button class="btn btn-secondary" id="btnMeeting" title="Triệu tập 8 đầu mối vào Phòng Họp Giao Ban">
-          <span class="btn-icon">🤝</span>
-          <span id="btnMeetingText">Họp Giao Ban</span>
-        </button>
-        <button class="btn btn-icon-only" id="btnTheme" title="Đổi giao diện Sáng Studio / Tối Blueprint">
-          <span id="themeIcon">🌙</span>
+      <div class="topbar-right">
+        <div class="phase-mini-bar" id="phasePills">
+          <button class="phase-chip active" data-phase="all">Tất cả</button>
+          <button class="phase-chip" data-phase="1">GĐ 1</button>
+          <button class="phase-chip" data-phase="2">GĐ 2</button>
+          <button class="phase-chip" data-phase="3">GĐ 3</button>
+          <button class="phase-chip" data-phase="4">GĐ 4</button>
+          <button class="phase-chip" data-phase="5">GĐ 5</button>
+          <button class="phase-chip" data-phase="6">GĐ 6</button>
+        </div>
+        <button class="glass-btn accent" id="btnToggleDrawer" title="Mở/Đóng bảng Giao việc & Hồ sơ thật">
+          <span>📋 Bảng Điều Hành</span>
+          <span class="pill-count" id="drawerFileBadge">51</span>
         </button>
       </div>
     </header>
 
-    <!-- PHASE FILTER BAR -->
-    <nav class="phase-ribbon" aria-label="Lọc theo giai đoạn dự án">
-      <div class="phase-pills" id="phasePills">
-        <button class="phase-pill active" data-phase="all">Tất cả (18)</button>
-        <button class="phase-pill" data-phase="1">GĐ 1: Tiền dự án</button>
-        <button class="phase-pill" data-phase="2">GĐ 2: Thiết kế &amp; BOQ</button>
-        <button class="phase-pill" data-phase="3">GĐ 3: Dự toán &amp; HĐ</button>
-        <button class="phase-pill" data-phase="4">GĐ 4: Cung ứng</button>
-        <button class="phase-pill" data-phase="5">GĐ 5: Thi công · QA/HSE</button>
-        <button class="phase-pill" data-phase="6">GĐ 6: Quyết toán</button>
+    <!-- LIVE MODE BANNER -->
+    <div class="mode-banner hidden" id="simBanner"></div>
+
+    <!-- FULL-BLEED INTERACTIVE ISOMETRIC 3D CHIBI STAGE -->
+    <main class="iso-viewport" id="isoViewport">
+      <div class="iso-stage" id="isoStage">
+        <!-- High-Res Stylized Isometric 3D Chibi Cutaway Office Diorama -->
+        <img src="office-diorama.jpg" alt="Văn phòng 3D Isometric Chibi Kul Company AI" class="diorama-img" draggable="false" />
+
+        <!-- Subtle Ambient Animated Street Scooters / Cars -->
+        <div class="street-life" aria-hidden="true">
+          <div class="street-vehicle v1">🛵</div>
+          <div class="street-vehicle v2">🚗</div>
+          <div class="street-vehicle v3">🛵</div>
+        </div>
+
+        <!-- Glowing Isometric Workflow SVG Overlay (Kobe 5 Steps / 6-Phase Sim) -->
+        <svg class="iso-workflow-svg" id="workflowSvg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+          <defs>
+            <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <g id="workflowLayer"></g>
+        </svg>
+
+        <!-- Room Subtle Label Tags -->
+        <div class="room-tags-layer" id="roomTagsLayer">
+          <div class="room-tag" style="left: 41.5%; top: 15.5%;">🏢 Ban QLDA &amp; Kobe</div>
+          <div class="room-tag" style="left: 24.5%; top: 38.5%;">🛋️ Sảnh Tiếp Khách &amp; GPXD</div>
+          <div class="room-tag" style="left: 59.5%; top: 13.5%;">🎨 Design Studio</div>
+          <div class="room-tag gate-tag" style="left: 77.0%; top: 34.0%;">🔒 Cổng 1 · TP Thiết Kế</div>
+          <div class="room-tag" style="left: 51.0%; top: 43.0%;">🤝 War Room</div>
+          <div class="room-tag" style="left: 75.5%; top: 75.0%;">📊 Nội Nghiệp · Dự Toán · Công Trường</div>
+          <div class="room-tag" style="left: 45.5%; top: 84.5%;">☕ Coffee Lounge &amp; Quyết Toán</div>
+        </div>
+
+        <!-- 18 Animated Full-Body Chibi Characters Layer -->
+        <div class="chibi-layer" id="agentsLayer"></div>
+
+        <!-- Reference-Style Floating Dark Alert / Task Callout Cards (Synced from Real Projects!) -->
+        <div class="callouts-layer" id="calloutsLayer"></div>
       </div>
-      <div class="status-summary" id="statusSummary">
-        <span class="stat-chip"><i class="dot idle"></i>Sẵn sàng: <strong id="countIdle">18</strong></span>
-        <span class="stat-chip"><i class="dot busy"></i>Đang làm: <strong id="countBusy">0</strong></span>
-        <span class="stat-chip"><i class="dot files"></i>Hồ sơ thật: <strong id="countRealFiles">0</strong></span>
-      </div>
-    </nav>
-
-    <!-- MAIN WORKSPACE -->
-    <main class="workspace">
-      <!-- LEFT: ILLUSTRATED MODERN ARCHITECTURAL FLOORPLAN -->
-      <section class="floorplan-stage">
-        <div class="stage-toolbar">
-          <div class="stage-hint">
-            <span class="hint-pill">✨ Bấm vào nhân vật hoạt hình để xem hồ sơ thật &amp; giao việc từ xa</span>
-            <span class="sim-banner hidden" id="simBanner"></span>
-          </div>
-          <div class="zoom-controls">
-            <button class="zoom-btn" id="btnZoomOut" title="Thu nhỏ">−</button>
-            <span class="zoom-level" id="zoomLevel">100%</span>
-            <button class="zoom-btn" id="btnZoomIn" title="Phóng to">+</button>
-            <button class="zoom-btn" id="btnZoomReset" title="Vừa khung">⟲</button>
-          </div>
-        </div>
-
-        <div class="floorplan-viewport" id="floorplanViewport">
-          <div class="floorplan-scaler" id="floorplanScaler">
-            <div class="floorplan-canvas" id="floorplanCanvas">
-              <!-- Architectural Illustrated SVG Floorplan -->
-              <svg id="officeSvg" viewBox="0 0 1280 780" class="office-svg" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <pattern id="archGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="var(--grid-line)" stroke-width="0.7" />
-                  </pattern>
-                  <pattern id="woodFloor" width="52" height="14" patternUnits="userSpaceOnUse">
-                    <rect width="52" height="14" fill="var(--wood-base)" />
-                    <line x1="0" y1="14" x2="52" y2="14" stroke="var(--wood-seam)" stroke-width="0.8" />
-                    <line x1="26" y1="0" x2="26" y2="14" stroke="var(--wood-seam)" stroke-width="0.5" />
-                  </pattern>
-                  <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#38BDF8" />
-                    <stop offset="100%" stop-color="#818CF8" />
-                  </linearGradient>
-                  <linearGradient id="rugWarm" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.65" />
-                    <stop offset="100%" stop-color="#EDE9FE" stop-opacity="0.65" />
-                  </linearGradient>
-                  <linearGradient id="rugCafe" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.7" />
-                    <stop offset="100%" stop-color="#FFEDD5" stop-opacity="0.7" />
-                  </linearGradient>
-                  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
-                    <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.12" />
-                  </filter>
-                  <filter id="glowLine" x="-20%" y="-20%" width="140%" height="140%">
-                    <feGaussianBlur stdDeviation="3" result="blur" />
-                    <feMerge>
-                      <feMergeNode in="blur" />
-                      <feMergeNode in="SourceGraphic" />
-                    </feMerge>
-                  </filter>
-                </defs>
-
-                <!-- Outer Building Slab -->
-                <rect x="18" y="18" width="1244" height="744" rx="20" fill="var(--floor-slab)" stroke="var(--wall-outer)" stroke-width="4" filter="url(#softShadow)" />
-                <rect x="22" y="22" width="1236" height="736" rx="17" fill="url(#archGrid)" />
-
-                <!-- Hallway Walkways -->
-                <path d="M 410 385 L 1246 385 M 410 30 L 410 750" stroke="var(--corridor-line)" stroke-width="34" stroke-linecap="round" opacity="0.55" />
-
-                <!-- ================= ZONE 1: BAN QUẢN LÝ DỰ ÁN & KOBE ================= -->
-                <g class="office-zone" data-zone="pm">
-                  <rect x="34" y="34" width="356" height="216" rx="14" fill="url(#woodFloor)" stroke="var(--zone-pm-border)" stroke-width="2.2" />
-                  <rect x="34" y="34" width="356" height="32" rx="14" fill="var(--zone-pm-header)" />
-                  <rect x="34" y="54" width="356" height="12" fill="var(--zone-pm-header)" />
-                  <text x="50" y="55" class="zone-title">01 · BAN QUẢN LÝ DỰ ÁN &amp; ĐIỀU PHỐI</text>
-                  <text x="376" y="55" text-anchor="end" class="zone-sub">PM · KOBE HUB</text>
-                  <!-- Executive Rug -->
-                  <rect x="52" y="84" width="146" height="144" rx="10" fill="url(#rugWarm)" opacity="0.55" />
-                  <!-- Executive L-Desk (PM) -->
-                  <rect x="64" y="96" width="122" height="46" rx="8" class="furniture-desk-exec" />
-                  <rect x="64" y="142" width="36" height="44" rx="6" class="furniture-desk-exec" />
-                  <rect x="98" y="104" width="52" height="13" rx="3" fill="url(#screenGlow)" />
-                  <circle cx="164" cy="116" r="5" fill="#F59E0B" opacity="0.9" />
-                  <!-- Kobe Control Desk (Dual Screens) -->
-                  <rect x="220" y="98" width="140" height="48" rx="8" class="furniture-desk" />
-                  <rect x="242" y="106" width="42" height="12" rx="3" fill="url(#screenGlow)" />
-                  <rect x="292" y="106" width="42" height="12" rx="3" fill="url(#screenGlow)" />
-                  <line x1="390" y1="184" x2="390" y2="232" class="glass-door" />
-                </g>
-
-                <!-- ================= ZONE 2: TIỀN DỰ ÁN & PHÁP LÝ ================= -->
-                <g class="office-zone" data-zone="presale">
-                  <rect x="34" y="266" width="356" height="224" rx="14" fill="var(--room-bg)" stroke="var(--zone-presale-border)" stroke-width="2.2" />
-                  <rect x="34" y="266" width="356" height="32" rx="14" fill="var(--zone-presale-header)" />
-                  <rect x="34" y="286" width="356" height="12" fill="var(--zone-presale-header)" />
-                  <text x="50" y="287" class="zone-title">02 · SẢNH TIẾP KHÁCH &amp; PHÁP LÝ GPXD</text>
-                  <text x="376" y="287" text-anchor="end" class="zone-sub">GĐ 1</text>
-                  <!-- Reception Lounge Rug + Sofa -->
-                  <rect x="48" y="400" width="126" height="66" rx="10" fill="url(#rugWarm)" />
-                  <rect x="58" y="432" width="104" height="26" rx="9" class="furniture-sofa" />
-                  <rect x="78" y="406" width="64" height="18" rx="6" class="furniture-table-light" />
-                  <!-- 2 Desks -->
-                  <rect x="60" y="314" width="126" height="44" rx="8" class="furniture-desk" />
-                  <rect x="100" y="322" width="44" height="11" rx="3" fill="url(#screenGlow)" />
-                  <rect x="224" y="318" width="136" height="46" rx="8" class="furniture-desk" />
-                  <rect x="268" y="326" width="48" height="11" rx="3" fill="url(#screenGlow)" />
-                  <!-- Legal Blueprint Cabinet -->
-                  <rect x="234" y="436" width="124" height="26" rx="6" class="furniture-cabinet" />
-                  <path d="M 34 452 L 34 414" stroke="#0EA5E9" stroke-width="5" stroke-linecap="round" />
-                  <text x="46" y="479" class="arch-note">⟵ Cửa chính Sảnh Đón</text>
-                </g>
-
-                <!-- ================= ZONE 7: QUYẾT TOÁN, BẢO HÀNH & COFFEE LOUNGE ================= -->
-                <g class="office-zone" data-zone="handover">
-                  <rect x="34" y="506" width="356" height="240" rx="14" fill="var(--room-bg)" stroke="var(--zone-handover-border)" stroke-width="2.2" />
-                  <rect x="34" y="506" width="356" height="32" rx="14" fill="var(--zone-handover-header)" />
-                  <rect x="34" y="526" width="356" height="12" fill="var(--zone-handover-header)" />
-                  <text x="50" y="527" class="zone-title">07 · QUYẾT TOÁN, BẢO HÀNH &amp; LOUNGE</text>
-                  <text x="376" y="527" text-anchor="end" class="zone-sub">GĐ 6</text>
-                  <!-- Desk -->
-                  <rect x="60" y="572" width="142" height="48" rx="8" class="furniture-desk" />
-                  <rect x="108" y="581" width="46" height="11" rx="3" fill="url(#screenGlow)" />
-                  <!-- Cozy Coffee Pantry -->
-                  <rect x="236" y="558" width="134" height="168" rx="12" fill="url(#rugCafe)" stroke="var(--wall-inner)" stroke-width="1.2" />
-                  <rect x="330" y="574" width="28" height="130" rx="6" class="furniture-cabinet" />
-                  <circle cx="282" cy="614" r="20" class="furniture-table-light" />
-                  <circle cx="282" cy="676" r="20" class="furniture-table-light" />
-                  <text x="282" y="619" text-anchor="middle" font-size="13">☕</text>
-                  <text x="282" y="681" text-anchor="middle" font-size="13">🍰</text>
-                  <text x="303" y="716" text-anchor="middle" class="arch-note">Coffee Pantry</text>
-                </g>
-
-                <!-- ================= ZONE 3: DESIGN STUDIO ================= -->
-                <g class="office-zone" data-zone="design">
-                  <rect x="430" y="34" width="816" height="332" rx="14" fill="var(--room-bg)" stroke="var(--zone-design-border)" stroke-width="2.2" />
-                  <rect x="430" y="34" width="816" height="32" rx="14" fill="var(--zone-design-header)" />
-                  <rect x="430" y="54" width="816" height="12" fill="var(--zone-design-header)" />
-                  <text x="448" y="55" class="zone-title">03 · DESIGN STUDIO — KIẾN TRÚC · KẾT CẤU · MEP · NỘI THẤT</text>
-                  <text x="1230" y="55" text-anchor="end" class="zone-sub">GĐ 2 · CỔNG KIỂM SOÁT 1</text>
-
-                  <!-- 4 Drafting Workstations with Blueprint Sheets -->
-                  <rect x="466" y="96" width="150" height="48" rx="8" class="furniture-desk" />
-                  <rect x="514" y="104" width="52" height="11" rx="3" fill="url(#screenGlow)" />
-                  <rect x="478" y="114" width="22" height="22" rx="3" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1" />
-
-                  <rect x="668" y="96" width="150" height="48" rx="8" class="furniture-desk" />
-                  <rect x="698" y="104" width="38" height="11" rx="3" fill="url(#screenGlow)" />
-                  <rect x="744" y="104" width="38" height="11" rx="3" fill="url(#screenGlow)" />
-
-                  <rect x="466" y="232" width="150" height="48" rx="8" class="furniture-desk" />
-                  <rect x="514" y="240" width="52" height="11" rx="3" fill="url(#screenGlow)" />
-
-                  <rect x="668" y="232" width="150" height="48" rx="8" class="furniture-desk" />
-                  <rect x="714" y="240" width="52" height="11" rx="3" fill="url(#screenGlow)" />
-
-                  <!-- Material Samples Table -->
-                  <rect x="854" y="114" width="76" height="186" rx="10" class="furniture-table-light" stroke-dasharray="4 3" />
-                  <rect x="870" y="132" width="44" height="24" rx="4" fill="#FDE68A" opacity="0.8" />
-                  <rect x="870" y="164" width="44" height="24" rx="4" fill="#BFDBFE" opacity="0.8" />
-                  <text x="892" y="216" text-anchor="middle" class="arch-note">Bàn Mẫu</text>
-                  <text x="892" y="230" text-anchor="middle" class="arch-note">Vật Liệu 3D</text>
-
-                  <!-- Glass Sub-Room: GATE 1 -->
-                  <rect x="962" y="84" width="264" height="262" rx="12" fill="var(--gate-room-bg)" stroke="var(--gate-border)" stroke-width="2" stroke-dasharray="6 4" />
-                  <rect x="984" y="96" width="220" height="24" rx="7" fill="var(--gate-badge-bg)" />
-                  <text x="1094" y="112" text-anchor="middle" class="gate-label">🔒 CỔNG 1 · PHÊ DUYỆT BẢN VẼ</text>
-                  <rect x="1018" y="164" width="152" height="52" rx="8" class="furniture-desk-exec" />
-                  <rect x="1066" y="173" width="56" height="12" rx="3" fill="url(#screenGlow)" />
-                  <text x="1094" y="330" text-anchor="middle" class="arch-note">Chặn xung đột KT–KC–MEP</text>
-                </g>
-
-                <!-- ================= CENTRAL WAR ROOM / PHÒNG HỌP GIAO BAN ================= -->
-                <g class="office-zone" data-zone="meeting">
-                  <rect x="430" y="404" width="268" height="342" rx="14" fill="url(#woodFloor)" stroke="var(--zone-meeting-border)" stroke-width="2.2" />
-                  <rect x="430" y="404" width="268" height="32" rx="14" fill="var(--zone-meeting-header)" />
-                  <rect x="430" y="424" width="268" height="12" fill="var(--zone-meeting-header)" />
-                  <text x="446" y="425" class="zone-title">PHÒNG HỌP GIAO BAN</text>
-                  <text x="684" y="425" text-anchor="end" class="zone-sub">WAR ROOM</text>
-                  <rect x="488" y="446" width="152" height="10" rx="5" fill="#1E293B" />
-                  <rect x="502" y="492" width="124" height="196" rx="52" class="furniture-conference" />
-                  <rect x="536" y="544" width="56" height="92" rx="16" fill="var(--room-bg)" opacity="0.4" />
-                  <text x="564" y="586" text-anchor="middle" class="arch-note" style="font-weight:800">STAGE-GATE</text>
-                  <text x="564" y="601" text-anchor="middle" class="arch-note">WAR ROOM</text>
-                </g>
-
-                <!-- ================= ZONE 4: NỘI NGHIỆP & DỰ TOÁN ================= -->
-                <g class="office-zone" data-zone="qs">
-                  <rect x="716" y="404" width="530" height="164" rx="14" fill="var(--room-bg)" stroke="var(--zone-qs-border)" stroke-width="2.2" />
-                  <rect x="716" y="404" width="530" height="32" rx="14" fill="var(--zone-qs-header)" />
-                  <rect x="716" y="424" width="530" height="12" fill="var(--zone-qs-header)" />
-                  <text x="734" y="425" class="zone-title">04 · PHÒNG NỘI NGHIỆP (BOQ) &amp; DỰ TOÁN BÁO GIÁ</text>
-                  <text x="1230" y="425" text-anchor="end" class="zone-sub">GĐ 2–3 · CỔNG 2</text>
-
-                  <rect x="742" y="458" width="136" height="42" rx="7" class="furniture-desk" />
-                  <rect x="786" y="465" width="46" height="10" rx="3" fill="url(#screenGlow)" />
-
-                  <rect x="896" y="442" width="174" height="118" rx="9" fill="var(--gate-room-bg)" stroke="var(--gate-border)" stroke-width="1.8" stroke-dasharray="5 3" />
-                  <text x="983" y="456" text-anchor="middle" class="gate-label-sm">🔒 CỔNG 2 · DUYỆT BOQ</text>
-                  <rect x="916" y="463" width="134" height="38" rx="7" class="furniture-desk-exec" />
-                  <rect x="960" y="470" width="46" height="9" rx="3" fill="url(#screenGlow)" />
-
-                  <rect x="1088" y="458" width="136" height="42" rx="7" class="furniture-desk" />
-                  <rect x="1132" y="465" width="46" height="10" rx="3" fill="url(#screenGlow)" />
-                </g>
-
-                <!-- ================= ZONE 5: PHÁP CHẾ & CUNG ỨNG ================= -->
-                <g class="office-zone" data-zone="legal">
-                  <rect x="716" y="584" width="228" height="162" rx="14" fill="var(--room-bg)" stroke="var(--zone-legal-border)" stroke-width="2.2" />
-                  <rect x="716" y="584" width="228" height="32" rx="14" fill="var(--zone-legal-header)" />
-                  <rect x="716" y="604" width="228" height="12" fill="var(--zone-legal-header)" />
-                  <text x="730" y="605" class="zone-title">05 · HỢP ĐỒNG &amp; VẬT TƯ</text>
-                  <text x="932" y="605" text-anchor="end" class="zone-sub">GĐ 3–4</text>
-
-                  <rect x="734" y="634" width="90" height="42" rx="7" class="furniture-desk" />
-                  <rect x="758" y="641" width="42" height="9" rx="3" fill="url(#screenGlow)" />
-                  <rect x="838" y="634" width="90" height="42" rx="7" class="furniture-desk" />
-                  <rect x="862" y="641" width="42" height="9" rx="3" fill="url(#screenGlow)" />
-                </g>
-
-                <!-- ================= ZONE 6: CÔNG TRƯỜNG · QA/QC · HSE ================= -->
-                <g class="office-zone" data-zone="site">
-                  <rect x="960" y="584" width="286" height="162" rx="14" fill="var(--room-bg)" stroke="var(--zone-site-border)" stroke-width="2.2" />
-                  <rect x="960" y="584" width="286" height="32" rx="14" fill="var(--zone-site-header)" />
-                  <rect x="960" y="604" width="286" height="12" fill="var(--zone-site-header)" />
-                  <text x="974" y="605" class="zone-title">06 · CÔNG TRƯỜNG · QA/QC · HSE</text>
-                  <text x="1234" y="605" text-anchor="end" class="zone-sub">GĐ 4–5</text>
-
-                  <rect x="974" y="634" width="80" height="42" rx="7" class="furniture-desk" />
-                  <rect x="996" y="641" width="36" height="9" rx="3" fill="url(#screenGlow)" />
-                  <rect x="1064" y="634" width="80" height="42" rx="7" class="furniture-desk" />
-                  <rect x="1086" y="641" width="36" height="9" rx="3" fill="url(#screenGlow)" />
-                  <rect x="1154" y="634" width="80" height="42" rx="7" class="furniture-desk" />
-                  <rect x="1176" y="641" width="36" height="9" rx="3" fill="url(#screenGlow)" />
-                </g>
-
-                <!-- Lush Potted Office Plants -->
-                <g class="plants" aria-hidden="true">
-                  <g transform="translate(370, 84)"><circle r="11" class="plant-pot"/><circle cx="-4" cy="-3" r="5" fill="#16A34A"/><circle cx="4" cy="-2" r="5" fill="#22C55E"/><circle cx="0" cy="4" r="5" fill="#4ADE80"/></g>
-                  <g transform="translate(446, 348)"><circle r="11" class="plant-pot"/><circle cx="-4" cy="-3" r="5" fill="#16A34A"/><circle cx="4" cy="-2" r="5" fill="#22C55E"/><circle cx="0" cy="4" r="5" fill="#4ADE80"/></g>
-                  <g transform="translate(1226, 348)"><circle r="11" class="plant-pot"/><circle cx="-4" cy="-3" r="5" fill="#16A34A"/><circle cx="4" cy="-2" r="5" fill="#22C55E"/><circle cx="0" cy="4" r="5" fill="#4ADE80"/></g>
-                  <g transform="translate(446, 726)"><circle r="11" class="plant-pot"/><circle cx="-4" cy="-3" r="5" fill="#16A34A"/><circle cx="4" cy="-2" r="5" fill="#22C55E"/><circle cx="0" cy="4" r="5" fill="#4ADE80"/></g>
-                  <g transform="translate(680, 726)"><circle r="11" class="plant-pot"/><circle cx="-4" cy="-3" r="5" fill="#16A34A"/><circle cx="4" cy="-2" r="5" fill="#22C55E"/><circle cx="0" cy="4" r="5" fill="#4ADE80"/></g>
-                  <g transform="translate(52, 382)"><circle r="10" class="plant-pot"/><circle cx="-3" cy="-2" r="4.5" fill="#16A34A"/><circle cx="3" cy="2" r="4.5" fill="#22C55E"/></g>
-                </g>
-
-                <!-- Dynamic Workflow Lines Overlay -->
-                <g id="workflowLayer"></g>
-              </svg>
-
-              <!-- Interactive Animated Cartoon Characters Layer -->
-              <div class="agents-layer" id="agentsLayer"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- RIGHT: TASK DISPATCH, REAL FILES & REMOTE SYNC PANEL -->
-      <aside class="side-panel">
-        <div class="panel-tabs">
-          <button class="panel-tab active" data-tab="dispatch">🧑‍🎨 Giao việc</button>
-          <button class="panel-tab" data-tab="files">📁 Hồ sơ (<span id="tabFilesCount">0</span>)</button>
-          <button class="panel-tab" data-tab="remote">☁️ Từ xa (<span id="remoteQueueCount">0</span>)</button>
-        </div>
-
-        <!-- TAB 1: CHARACTER DISPATCH -->
-        <div class="panel-content active" id="tabDispatch">
-          <div id="agentCardContainer"></div>
-        </div>
-
-        <!-- TAB 2: REAL SYNCED PROJECT FILES -->
-        <div class="panel-content" id="tabFiles">
-          <div id="realFilesContainer"></div>
-        </div>
-
-        <!-- TAB 3: REMOTE SYNC & CONTROL HUB -->
-        <div class="panel-content" id="tabRemote">
-          <div id="remoteHubContainer"></div>
-        </div>
-      </aside>
     </main>
+
+    <!-- FLOATING BOTTOM DARK CONTROL DOCK (Matching Reference Screenshot!) -->
+    <footer class="bottom-dock" aria-label="Thanh điều khiển văn phòng">
+      <button class="dock-btn active" id="btnHomeFit" title="Về góc nhìn toàn cảnh">
+        <span>🏠</span>
+      </button>
+      <button class="dock-btn" id="btnToggleCallouts" title="Ẩn/Hiện thẻ thông báo nổi trên văn phòng">
+        <span>💬</span>
+      </button>
+      <button class="dock-btn" id="btnMeeting" title="Triệu tập 8 đầu mối họp tại Phòng Họp Kính">
+        <span>🤝</span>
+        <span class="dock-label" id="btnMeetingText">Họp</span>
+      </button>
+      <button class="dock-btn" id="btnKobeMode" title="Hiển thị luồng Kobe 5 Bước & 2 Cổng phê duyệt">
+        <span>🔒</span>
+        <span class="dock-label">Kobe 5B</span>
+      </button>
+      <button class="dock-btn" id="btnSimulate" title="Chạy mô phỏng 6 Giai đoạn dự án">
+        <span>▶</span>
+        <span class="dock-label" id="btnSimulateText">6 GĐ</span>
+      </button>
+
+      <div class="dock-divider"></div>
+
+      <div class="dock-zoom">
+        <button class="dock-mini-btn" id="btnZoomOut" title="Thu nhỏ">−</button>
+        <span class="dock-zoom-val" id="zoomLevel">100%</span>
+        <button class="dock-mini-btn" id="btnZoomIn" title="Phóng to">+</button>
+      </div>
+
+      <div class="dock-divider"></div>
+
+      <button class="dock-btn" id="btnSyncNow" title="Đồng bộ dữ liệu thật mới nhất từ GitHub">
+        <span id="syncSpinIcon">🔄</span>
+        <span class="dock-label">Đồng bộ</span>
+      </button>
+
+      <button class="dock-walkin" id="btnWalkIn" title="Tham quan cận cảnh từng phòng ban trong văn phòng 3D">
+        <span>🚶</span>
+        <span id="btnWalkInText">Walk in</span>
+      </button>
+    </footer>
+
+    <!-- SLIDE-OVER RIGHT CONTROL & REMOTE SYNC DRAWER -->
+    <aside class="control-drawer open" id="controlDrawer">
+      <div class="drawer-header">
+        <div class="drawer-tabs">
+          <button class="drawer-tab active" data-tab="dispatch">🧑‍🎨 Giao việc</button>
+          <button class="drawer-tab" data-tab="files">📁 Hồ sơ (<span id="tabFilesCount">0</span>)</button>
+          <button class="drawer-tab" data-tab="remote">☁️ Từ xa (<span id="remoteQueueCount">0</span>)</button>
+        </div>
+        <button class="drawer-close" id="btnCloseDrawer" title="Thu gọn bảng để xem văn phòng toàn màn hình">✕</button>
+      </div>
+
+      <div class="drawer-body active" id="tabDispatch">
+        <div id="agentCardContainer"></div>
+      </div>
+
+      <div class="drawer-body" id="tabFiles">
+        <div id="realFilesContainer"></div>
+      </div>
+
+      <div class="drawer-body" id="tabRemote">
+        <div id="remoteHubContainer"></div>
+      </div>
+    </aside>
   </div>
 
-  <!-- TOAST NOTIFICATION -->
+  <!-- TOAST -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js"></script>
