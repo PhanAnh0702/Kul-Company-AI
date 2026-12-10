@@ -3,8 +3,8 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "10/12/2026 15:31:30",
-    "syncedIso":  "2026-12-10T15:31:30.2231022+07:00",
+    "syncedAt":  "10/12/2026 15:36:29",
+    "syncedIso":  "2026-12-10T15:36:29.7956778+07:00",
     "summary":  {
                     "totalProjects":  6,
                     "totalFiles":  65,
@@ -21,7 +21,7 @@
                          "gate1":  "REJECTED",
                          "gate2":  "PENDING",
                          "fileCount":  8,
-                         "updatedAt":  "10/12/2026 15:30",
+                         "updatedAt":  "10/12/2026 15:32",
                          "agents":  [
                                         "giam-doc-du-an",
                                         "thiet-ke-trien-khai",
@@ -30,6 +30,30 @@
                                         "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  544.4,
+                                           "updatedAt":  "10/12/2026 15:32",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  293.3,
+                                           "updatedAt":  "10/12/2026 15:32",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  293.3,
+                                           "updatedAt":  "10/12/2026 15:32",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
                                            "ext":  "md",
@@ -61,30 +85,6 @@
                                            "updatedAt":  "10/12/2026 15:28",
                                            "agentId":  "truong-phong-thiet-ke",
                                            "status":  "REJECTED"
-                                       },
-                                       {
-                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  510.4,
-                                           "updatedAt":  "10/12/2026 15:25",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  289,
-                                           "updatedAt":  "10/12/2026 15:25",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  289,
-                                           "updatedAt":  "10/12/2026 15:25",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  ""
                                        },
                                        {
                                            "name":  "00_Brief_Chuan_Hoa_Rev03.md",
@@ -781,30 +781,30 @@
                                              "recentFiles":  [
                                                                  {
                                                                      "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
-                                                                     "ext":  "md",
-                                                                     "updatedAt":  "10/12 15:30",
-                                                                     "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
                                                                      "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
                                                                      "ext":  "pdf",
-                                                                     "updatedAt":  "10/12 15:25",
-                                                                     "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "10/12 15:25",
+                                                                     "updatedAt":  "10/12 15:32",
                                                                      "status":  ""
                                                                  },
                                                                  {
                                                                      "project":  "dv2-104-thang-mai-kinh",
                                                                      "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
                                                                      "ext":  "pdf",
-                                                                     "updatedAt":  "10/12 15:25",
+                                                                     "updatedAt":  "10/12 15:32",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 15:32",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "10/12 15:30",
                                                                      "status":  ""
                                                                  },
                                                                  {
@@ -822,7 +822,7 @@
                                                                      "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "10/12/2026 15:30"
+                                             "latestUpdate":  "10/12/2026 15:32"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
