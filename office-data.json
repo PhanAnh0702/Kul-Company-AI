@@ -3,11 +3,11 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "10/12/2026 15:01:30",
-    "syncedIso":  "2026-12-10T15:01:30.0840516+07:00",
+    "syncedAt":  "10/12/2026 15:06:29",
+    "syncedIso":  "2026-12-10T15:06:29.7486672+07:00",
     "summary":  {
-                    "totalProjects":  5,
-                    "totalFiles":  56,
+                    "totalProjects":  6,
+                    "totalFiles":  57,
                     "approvedGates":  4,
                     "activeAgents":  8
                 },
@@ -555,6 +555,31 @@
                                            "status":  ""
                                        }
                                    ]
+                     },
+                     {
+                         "id":  "hg-142-vinhomes-royal-island",
+                         "name":  "hg-142-vinhomes-royal-island",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  1,
+                         "updatedAt":  "10/12/2026 15:05",
+                         "agents":  [
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "Concept_PhongNgu_Indochine_Mau.md",
+                                           "ext":  "md",
+                                           "sizeKB":  29.3,
+                                           "updatedAt":  "10/12/2026 15:05",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       }
+                                   ]
                      }
                  ],
     "agentWork":  {
@@ -671,11 +696,12 @@
                                                 },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  6,
+                                             "fileCount":  7,
                                              "projects":  [
                                                               "hg12a-49-vinhomes",
                                                               "dv2-104-thang-mai-kinh",
-                                                              "dv-69"
+                                                              "dv-69",
+                                                              "hg-142-vinhomes-royal-island"
                                                           ],
                                              "recentFiles":  [
                                                                  {
@@ -721,7 +747,7 @@
                                                                      "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "10/12/2026 14:27"
+                                             "latestUpdate":  "10/12/2026 15:05"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
