@@ -3,13 +3,13 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "10/12/2026 15:16:29",
-    "syncedIso":  "2026-12-10T15:16:29.5906901+07:00",
+    "syncedAt":  "10/12/2026 15:21:30",
+    "syncedIso":  "2026-12-10T15:21:30.1921334+07:00",
     "summary":  {
                     "totalProjects":  6,
-                    "totalFiles":  62,
+                    "totalFiles":  64,
                     "approvedGates":  4,
-                    "activeAgents":  8
+                    "activeAgents":  9
                 },
     "projects":  [
                      {
@@ -20,14 +20,31 @@
                          "stageLabel":  "Đang triển khai",
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
-                         "fileCount":  5,
-                         "updatedAt":  "10/12/2026 15:15",
+                         "fileCount":  7,
+                         "updatedAt":  "10/12/2026 15:21",
                          "agents":  [
                                         "giam-doc-du-an",
+                                        "thiet-ke-trien-khai",
                                         "thiet-ke-y-tuong",
                                         "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  286.4,
+                                           "updatedAt":  "10/12/2026 15:21",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "02_Ho_So_Ban_Ve_Rev03.md",
+                                           "ext":  "md",
+                                           "sizeKB":  37.6,
+                                           "updatedAt":  "10/12/2026 15:19",
+                                           "agentId":  "thiet-ke-trien-khai",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
                                            "ext":  "pdf",
@@ -737,7 +754,7 @@
                                                 },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  10,
+                                             "fileCount":  11,
                                              "projects":  [
                                                               "dv2-104-thang-mai-kinh",
                                                               "hg12a-49-vinhomes",
@@ -745,6 +762,13 @@
                                                               "hg-142-vinhomes-royal-island"
                                                           ],
                                              "recentFiles":  [
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 15:21",
+                                                                     "status":  ""
+                                                                 },
                                                                  {
                                                                      "project":  "dv2-104-thang-mai-kinh",
                                                                      "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
@@ -779,16 +803,9 @@
                                                                      "ext":  "xlsx",
                                                                      "updatedAt":  "10/12 14:27",
                                                                      "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv-69",
-                                                                     "name":  "DV-69-Clean.dwg",
-                                                                     "ext":  "dwg",
-                                                                     "updatedAt":  "08/12 21:52",
-                                                                     "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "10/12/2026 15:15"
+                                             "latestUpdate":  "10/12/2026 15:21"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
@@ -959,7 +976,24 @@
                                                                             }
                                                                         ],
                                                         "latestUpdate":  "09/12/2026 22:20"
-                                                    }
+                                                    },
+                      "thiet-ke-trien-khai":  {
+                                                  "agentId":  "thiet-ke-trien-khai",
+                                                  "fileCount":  1,
+                                                  "projects":  [
+                                                                   "dv2-104-thang-mai-kinh"
+                                                               ],
+                                                  "recentFiles":  [
+                                                                      {
+                                                                          "project":  "dv2-104-thang-mai-kinh",
+                                                                          "name":  "02_Ho_So_Ban_Ve_Rev03.md",
+                                                                          "ext":  "md",
+                                                                          "updatedAt":  "10/12 15:19",
+                                                                          "status":  ""
+                                                                      }
+                                                                  ],
+                                                  "latestUpdate":  "10/12/2026 15:19"
+                                              }
                   },
     "remoteCommands":  [
 
