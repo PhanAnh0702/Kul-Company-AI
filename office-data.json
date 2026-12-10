@@ -3,15 +3,56 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "09/12/2026 23:01:15",
-    "syncedIso":  "2026-12-09T23:01:15.7193554+07:00",
+    "syncedAt":  "10/12/2026 14:18:13",
+    "syncedIso":  "2026-12-10T14:18:13.4360048+07:00",
     "summary":  {
-                    "totalProjects":  4,
-                    "totalFiles":  51,
+                    "totalProjects":  5,
+                    "totalFiles":  54,
                     "approvedGates":  4,
                     "activeAgents":  8
                 },
     "projects":  [
+                     {
+                         "id":  "dv2-104-thang-mai-kinh",
+                         "name":  "dv2-104-thang-mai-kinh",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  3,
+                         "updatedAt":  "10/12/2026 14:10",
+                         "agents":  [
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  437,
+                                           "updatedAt":  "10/12/2026 14:10",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
+                                           "ext":  "md",
+                                           "sizeKB":  12.3,
+                                           "updatedAt":  "10/12/2026 14:10",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  275.7,
+                                           "updatedAt":  "10/12/2026 14:08",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
                      {
                          "id":  "mau-bao-gia-3-phan-khuc",
                          "name":  "Bộ Mẫu Báo Giá Chuẩn 3 Phân Khúc BĐHP (V1–V3)",
@@ -612,12 +653,34 @@
                                                 },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  2,
+                                             "fileCount":  5,
                                              "projects":  [
+                                                              "dv2-104-thang-mai-kinh",
                                                               "hg12a-49-vinhomes",
                                                               "dv-69"
                                                           ],
                                              "recentFiles":  [
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 14:10",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "10/12 14:10",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 14:08",
+                                                                     "status":  ""
+                                                                 },
                                                                  {
                                                                      "project":  "hg12a-49-vinhomes",
                                                                      "name":  "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
@@ -633,7 +696,7 @@
                                                                      "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "09/12/2026 22:25"
+                                             "latestUpdate":  "10/12/2026 14:10"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
