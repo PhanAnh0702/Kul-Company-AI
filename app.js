@@ -1191,8 +1191,9 @@ function renderRemoteHubTab() {
         Dán <em>GitHub Fine-Grained Token</em> (Contents: Read &amp; Write) để gửi lệnh từ điện thoại ghi thẳng vào GitHub:
       </div>
       <input id="ghTokenInput" type="password" class="remote-input" placeholder="github_pat_..." value="${escapeHtml(state.githubToken)}" />
+      <div id="tokenTestStatus" style="font-size:11px; margin-top:6px; color:#94a3b8;">${state.lastSyncMsg ? escapeHtml(state.lastSyncMsg) : ''}</div>
       <div class="dispatch-actions" style="margin-top:8px;">
-        <button class="btn btn-remote" id="btnSaveToken">🔐 Lưu kết nối</button>
+        <button class="btn btn-remote" id="btnSaveToken">🔐 Lưu &amp; Test</button>
         <button class="btn btn-secondary" id="btnPullRemote">🔄 Kéo mới nhất</button>
       </div>
     </div>
@@ -1206,21 +1207,66 @@ function renderRemoteHubTab() {
         <div class="remote-cmd-item">
           <div class="remote-cmd-top">
             <span>@${escapeHtml(c.agentId)}</span>
-            <span class="sync-pill ${c.syncedToGitHub ? '' : 'local'}">${c.syncedToGitHub ? '☁️ GitHub' : '💾 Máy này'}</span>
+            <span class="sync-pill ${c.syncedToGitHub ? '' : 'local'}">${c.syncedToGitHub ? '☁️ Đã lên GitHub' : '💾 Chưa lên GitHub'}</span>
           </div>
           <div style="color:#cbd5e1; line-height:1.4;">${escapeHtml(c.task)}</div>
-          <div style="font-size:9.5px; color:#94a3b8; margin-top:3px;">🕒 ${escapeHtml(c.time)}</div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+            <span style="font-size:9.5px; color:#94a3b8;">🕒 ${escapeHtml(c.time)}</span>
+            ${!c.syncedToGitHub ? `<button class="retry-push-btn" data-cmd-id="${escapeHtml(c.id)}" style="border:1px solid #10b981;background:rgba(16,185,129,0.18);color:#6ee7b7;border-radius:6px;padding:2px 7px;font-size:10px;font-weight:700;cursor:pointer;">☁️ Đẩy lại lên GitHub</button>` : ''}
+          </div>
         </div>
       `).join('') : `<div class="duty-text" style="text-align:center;">Chọn một nhân vật chibi trên văn phòng rồi bấm <strong>☁️ Gửi từ xa</strong> để giao việc mọi lúc mọi nơi!</div>`}
     </div>
   `;
 
-  document.getElementById('btnSaveToken').addEventListener('click', () => {
+  document.getElementById('btnSaveToken').addEventListener('click', async () => {
     const val = document.getElementById('ghTokenInput').value.trim();
     state.githubToken = val;
     localStorage.setItem('kul_gh_token', val);
+    if (!val) {
+      state.lastSyncMsg = 'Đã xóa Token trên thiết bị này.';
+      renderRemoteHubTab();
+      showToast('Đã xóa Token cục bộ.');
+      return;
+    }
+    state.lastSyncMsg = '⏳ Đang kiểm tra kết nối GitHub...';
     renderRemoteHubTab();
-    showToast(val ? '🔐 Đã lưu kết nối GitHub 2 chiều!' : 'Đã xóa Token cục bộ.');
+    try {
+      const r = await fetch(`https://api.github.com/repos/${GITHUB_REPO}`, {
+        headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${val}` }
+      });
+      if (!r.ok) {
+        state.lastSyncMsg = `❌ Token lỗi (HTTP ${r.status}) — hãy kiểm tra lại mã Token!`;
+      } else {
+        const info = await r.json();
+        state.lastSyncMsg = info.permissions && info.permissions.push
+          ? '✅ Kết nối 2 chiều OK! Bạn có thể bấm ☁️ Gửi từ xa ngay.'
+          : '⚠️ Đã đọc được kho nhưng thiếu quyền Ghi (Contents: Read & Write).';
+      }
+    } catch (e) {
+      state.lastSyncMsg = `❌ Lỗi mạng: ${e.message}`;
+    }
+    renderRemoteHubTab();
+    showToast(state.lastSyncMsg);
+  });
+
+  container.querySelectorAll('.retry-push-btn').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const cmd = state.remoteCommands.find(c => c.id === btn.dataset.cmdId);
+      if (!cmd) return;
+      btn.textContent = '⏳ Đang đẩy...';
+      const res = await pushRemoteDataToGitHub(cmd);
+      if (res.synced) {
+        cmd.syncedToGitHub = true;
+        saveLocalPrefs();
+        state.lastSyncMsg = `✅ Đã đẩy lệnh @${cmd.agentId} lên GitHub thành công!`;
+        showToast(state.lastSyncMsg);
+      } else {
+        state.lastSyncMsg = `❌ Đẩy thất bại: ${res.reason}`;
+        showToast(state.lastSyncMsg);
+      }
+      renderRemoteHubTab();
+    });
   });
   document.getElementById('btnPullRemote').addEventListener('click', () => loadOfficeData(true));
   const copyBtn = document.getElementById('btnCopyAllRemote');
@@ -1235,17 +1281,18 @@ function renderRemoteHubTab() {
 
 async function pushRemoteDataToGitHub(newCommand) {
   if (!state.githubToken || !state.officeData) {
-    return { synced: false, reason: 'Chưa gắn GitHub Token' };
+    return { synced: false, reason: 'Chưa gắn GitHub Token ở tab ☁️ Từ xa' };
   }
   try {
     const getRes = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/contents/${DATA_FILE_PATH}?t=${Date.now()}`, {
       headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${state.githubToken}` }
     });
-    if (!getRes.ok) throw new Error(`HTTP ${getRes.status}`);
+    if (!getRes.ok) throw new Error(`Đọc lỗi HTTP ${getRes.status}`);
     const latestMeta = await getRes.json();
     const latestData = JSON.parse(decodeBase64Utf8(latestMeta.content));
     const cmds = Array.isArray(latestData.remoteCommands) ? latestData.remoteCommands : [];
-    cmds.unshift(newCommand);
+    const cmdToSave = { ...newCommand, syncedToGitHub: true };
+    cmds.unshift(cmdToSave);
     latestData.remoteCommands = cmds.slice(0, 60);
     latestData.syncedAt = formatNowVN();
     latestData.syncedIso = new Date().toISOString();
@@ -1260,15 +1307,22 @@ async function pushRemoteDataToGitHub(newCommand) {
       body: JSON.stringify({
         message: `Remote dispatch -> @${newCommand.agentId}: ${newCommand.task.slice(0, 48)}`,
         content: encodeBase64Utf8(JSON.stringify(latestData, null, 2)),
-        sha: latestMeta.sha
+        sha: latestMeta.sha,
+        branch: 'main'
       })
     });
-    if (!putRes.ok) throw new Error(`HTTP ${putRes.status}`);
+    if (!putRes.ok) {
+      let detail = `HTTP ${putRes.status}`;
+      try { const errJson = await putRes.json(); if (errJson.message) detail += `: ${errJson.message}`; } catch {}
+      throw new Error(detail);
+    }
     const putData = await putRes.json();
     state.remoteSha = putData.content.sha;
     state.officeData = latestData;
+    state.lastSyncMsg = `✅ Đã đẩy lệnh @${newCommand.agentId} lên GitHub lúc ${formatNowVN()}`;
     return { synced: true };
   } catch (err) {
+    state.lastSyncMsg = `❌ Gửi từ xa lỗi: ${err.message}`;
     return { synced: false, reason: err.message };
   }
 }
@@ -1450,7 +1504,7 @@ function showToast(msg) {
   toast.textContent = msg;
   toast.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toast.classList.remove('show'), 3300);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 5200);
 }
 
 function copyToClipboard(text) {
