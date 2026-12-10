@@ -3,15 +3,64 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "10/12/2026 15:06:29",
-    "syncedIso":  "2026-12-10T15:06:29.7486672+07:00",
+    "syncedAt":  "10/12/2026 15:11:30",
+    "syncedIso":  "2026-12-10T15:11:30.7272885+07:00",
     "summary":  {
                     "totalProjects":  6,
-                    "totalFiles":  57,
+                    "totalFiles":  61,
                     "approvedGates":  4,
                     "activeAgents":  8
                 },
     "projects":  [
+                     {
+                         "id":  "dv2-104-thang-mai-kinh",
+                         "name":  "dv2-104-thang-mai-kinh",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  4,
+                         "updatedAt":  "10/12/2026 15:07",
+                         "agents":  [
+                                        "kobe",
+                                        "giam-doc-du-an"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "00_Brief_Chuan_Hoa_Rev03.md",
+                                           "ext":  "md",
+                                           "sizeKB":  7.5,
+                                           "updatedAt":  "10/12/2026 15:07",
+                                           "agentId":  "kobe",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  296,
+                                           "updatedAt":  "10/12/2026 14:22",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  462,
+                                           "updatedAt":  "10/12/2026 14:21",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
+                                           "ext":  "md",
+                                           "sizeKB":  13.4,
+                                           "updatedAt":  "10/12/2026 14:21",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
                      {
                          "id":  "hg12a-49-vinhomes",
                          "name":  "Biệt thự HG12A-49 Vinhomes Vũ Yên — BOQ \u0026 Báo giá",
@@ -68,47 +117,6 @@
                                            "sizeKB":  26,
                                            "updatedAt":  "09/12/2026 22:20",
                                            "agentId":  "noi-nghiep-boc-khoi-luong",
-                                           "status":  ""
-                                       }
-                                   ]
-                     },
-                     {
-                         "id":  "dv2-104-thang-mai-kinh",
-                         "name":  "dv2-104-thang-mai-kinh",
-                         "client":  "Dự án AI",
-                         "stage":  2,
-                         "stageLabel":  "Đang triển khai",
-                         "gate1":  "PENDING",
-                         "gate2":  "PENDING",
-                         "fileCount":  3,
-                         "updatedAt":  "10/12/2026 14:22",
-                         "agents":  [
-                                        "giam-doc-du-an",
-                                        "kobe"
-                                    ],
-                         "files":  [
-                                       {
-                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  296,
-                                           "updatedAt":  "10/12/2026 14:22",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  462,
-                                           "updatedAt":  "10/12/2026 14:21",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
-                                           "ext":  "md",
-                                           "sizeKB":  13.4,
-                                           "updatedAt":  "10/12/2026 14:21",
-                                           "agentId":  "giam-doc-du-an",
                                            "status":  ""
                                        }
                                    ]
@@ -564,13 +572,37 @@
                          "stageLabel":  "Đang triển khai",
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
-                         "fileCount":  1,
-                         "updatedAt":  "10/12/2026 15:05",
+                         "fileCount":  4,
+                         "updatedAt":  "10/12/2026 15:06",
                          "agents":  [
                                         "giam-doc-du-an",
                                         "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "01_Indochine_MasterBedroom_TongThe.jpg",
+                                           "ext":  "jpg",
+                                           "sizeKB":  615.6,
+                                           "updatedAt":  "10/12/2026 15:06",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "03_Indochine_MasterBedroom_VachTV_LoiVaoWIC.jpg",
+                                           "ext":  "jpg",
+                                           "sizeKB":  633.2,
+                                           "updatedAt":  "10/12/2026 15:06",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "02_Indochine_MasterBedroom_BanCong_GocThuGian.jpg",
+                                           "ext":  "jpg",
+                                           "sizeKB":  751.6,
+                                           "updatedAt":  "10/12/2026 15:06",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "Concept_PhongNgu_Indochine_Mau.md",
                                            "ext":  "md",
@@ -696,28 +728,14 @@
                                                 },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  7,
+                                             "fileCount":  10,
                                              "projects":  [
-                                                              "hg12a-49-vinhomes",
                                                               "dv2-104-thang-mai-kinh",
+                                                              "hg12a-49-vinhomes",
                                                               "dv-69",
                                                               "hg-142-vinhomes-royal-island"
                                                           ],
                                              "recentFiles":  [
-                                                                 {
-                                                                     "project":  "hg12a-49-vinhomes",
-                                                                     "name":  "Bang_KL_Moi_HG12A49.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "10/12 14:27",
-                                                                     "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "hg12a-49-vinhomes",
-                                                                     "name":  "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
-                                                                     "ext":  "xlsx",
-                                                                     "updatedAt":  "10/12 14:27",
-                                                                     "status":  ""
-                                                                 },
                                                                  {
                                                                      "project":  "dv2-104-thang-mai-kinh",
                                                                      "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
@@ -740,6 +758,20 @@
                                                                      "status":  ""
                                                                  },
                                                                  {
+                                                                     "project":  "hg12a-49-vinhomes",
+                                                                     "name":  "Bang_KL_Moi_HG12A49.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 14:27",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "hg12a-49-vinhomes",
+                                                                     "name":  "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
+                                                                     "ext":  "xlsx",
+                                                                     "updatedAt":  "10/12 14:27",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
                                                                      "project":  "dv-69",
                                                                      "name":  "DV-69-Clean.dwg",
                                                                      "ext":  "dwg",
@@ -747,16 +779,24 @@
                                                                      "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "10/12/2026 15:05"
+                                             "latestUpdate":  "10/12/2026 15:06"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
-                                   "fileCount":  2,
+                                   "fileCount":  3,
                                    "projects":  [
+                                                    "dv2-104-thang-mai-kinh",
                                                     "dv-69-vinhomes",
                                                     "dv-69"
                                                 ],
                                    "recentFiles":  [
+                                                       {
+                                                           "project":  "dv2-104-thang-mai-kinh",
+                                                           "name":  "00_Brief_Chuan_Hoa_Rev03.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "10/12 15:07",
+                                                           "status":  ""
+                                                       },
                                                        {
                                                            "project":  "dv-69-vinhomes",
                                                            "name":  "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
@@ -772,7 +812,7 @@
                                                            "status":  ""
                                                        }
                                                    ],
-                                   "latestUpdate":  "08/12/2026 21:38"
+                                   "latestUpdate":  "10/12/2026 15:07"
                                },
                       "hop-dong-phap-che":  {
                                                 "agentId":  "hop-dong-phap-che",
