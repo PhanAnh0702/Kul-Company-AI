@@ -3,8 +3,8 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "11/12/2026 14:11:29",
-    "syncedIso":  "2026-12-11T14:11:29.6429898+07:00",
+    "syncedAt":  "11/12/2026 14:16:29",
+    "syncedIso":  "2026-12-11T14:16:29.3228810+07:00",
     "summary":  {
                     "totalProjects":  8,
                     "totalFiles":  74,
@@ -21,27 +21,35 @@
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
                          "fileCount":  6,
-                         "updatedAt":  "11/12/2026 13:42",
+                         "updatedAt":  "11/12/2026 14:15",
                          "agents":  [
-                                        "giam-doc-du-an",
                                         "giam-sat-qa-qc",
+                                        "giam-doc-du-an",
                                         "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "CHECKLIST_23_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  181.4,
+                                           "updatedAt":  "11/12/2026 14:15",
+                                           "agentId":  "giam-sat-qa-qc",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "01_Checklist_23_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  14.9,
+                                           "updatedAt":  "11/12/2026 14:14",
+                                           "agentId":  "giam-sat-qa-qc",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_2_PHAN_TRAM_BDHP.pdf",
                                            "ext":  "pdf",
                                            "sizeKB":  161.3,
                                            "updatedAt":  "11/12/2026 13:41",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "CHECKLIST_23_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  171.7,
-                                           "updatedAt":  "11/12/2026 13:41",
-                                           "agentId":  "giam-sat-qa-qc",
                                            "status":  ""
                                        },
                                        {
@@ -66,14 +74,6 @@
                                            "sizeKB":  19.8,
                                            "updatedAt":  "11/12/2026 13:40",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "01_Checklist_23_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
-                                           "ext":  "md",
-                                           "sizeKB":  13.4,
-                                           "updatedAt":  "11/12/2026 13:40",
-                                           "agentId":  "giam-sat-qa-qc",
                                            "status":  ""
                                        }
                                    ]
@@ -862,7 +862,14 @@
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "CHECKLIST_23_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
                                                                      "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 13:41",
+                                                                     "updatedAt":  "11/12 14:15",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                                                                     "name":  "01_Checklist_23_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 14:14",
                                                                      "status":  ""
                                                                  },
                                                                  {
@@ -871,16 +878,9 @@
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 13:40",
                                                                      "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                                                                     "name":  "01_Checklist_23_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
-                                                                     "ext":  "md",
-                                                                     "updatedAt":  "11/12 13:40",
-                                                                     "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 13:41"
+                                             "latestUpdate":  "11/12/2026 14:15"
                                          },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
