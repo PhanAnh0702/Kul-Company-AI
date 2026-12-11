@@ -6,7 +6,7 @@
 const GITHUB_REPO = 'PhanAnh0702/Kul-Company-AI';
 const DATA_FILE_PATH = 'office-data.json';
 
-// Percentage coordinates (x%, y%) carefully mapped onto office-diorama.jpg (16:9)
+// Percentage coordinates (x%, y%) carefully mapped onto the new Minimalist Glass Studio (office-diorama.jpg)
 const AGENTS = [
   // 1. BAN QUẢN LÝ DỰ ÁN (Executive Oak Suite — Upper Left)
   {
@@ -15,15 +15,15 @@ const AGENTS = [
     fullName: 'Giám đốc Dự án (PM)',
     dept: 'Ban Quản lý Dự án',
     phases: [1, 2, 3, 4, 5, 6],
-    color: '#F59E0B',
+    color: '#B45309',
     spark: '⭐',
-    x: 40.5,
-    y: 30.0,
-    meetingSeat: { x: 51.0, y: 47.0, bubble: 'Chốt tiến độ 4 dự án & các Cổng!' },
+    x: 37.5,
+    y: 36.5,
+    meetingSeat: { x: 49.0, y: 47.0, bubble: 'Chốt tiến độ 5 dự án & các Cổng!' },
     avatar: { skin: '#FCD5B5', hair: '#1E293B', hairStyle: 'slick', shirt: '#1E3A8A', pants: '#0F172A', accent: '#F59E0B', tie: true, glasses: 'rect', hat: 'none' },
     duty: 'Tổng điều phối toàn trình 6 giai đoạn dự án Design & Build, kiểm soát tiến độ – chi phí – rủi ro và chốt chuyển giai đoạn.',
     templates: [
-      'Tổng hợp tiến độ toàn bộ 4 dự án đang chạy (DV-69, HG12A-49, Mẫu 3 Phân khúc) và nêu các điểm cần chốt hôm nay.',
+      'Tổng hợp tiến độ toàn bộ các dự án đang chạy (DV-69, HG12A-49, Mẫu 3 Phân khúc) và nêu các điểm cần chốt hôm nay.',
       'Đánh giá rủi ro tiến độ – chi phí và lập kế hoạch hành động tuần này.'
     ]
   },
@@ -32,13 +32,14 @@ const AGENTS = [
     shortName: 'Trợ lý Kobe',
     fullName: 'Trợ lý Kobe — Điều phối TK & BOQ',
     dept: 'Ban Quản lý Dự án',
+    zone: 'pm',
     phases: [2],
     kobeStep: 0,
-    color: '#A855F7',
+    color: '#7C3AED',
     spark: '🎯',
-    x: 34.0,
-    y: 36.5,
-    meetingSeat: { x: 47.0, y: 50.5, bubble: 'Đã đồng bộ 4 dự án & 4 Cổng APPROVED!' },
+    x: 31.5,
+    y: 42.5,
+    meetingSeat: { x: 45.5, y: 50.5, bubble: 'Đã đồng bộ 5 dự án & 4 Cổng APPROVED!' },
     avatar: { skin: '#FFE0C4', hair: '#312E81', hairStyle: 'spiky', shirt: '#7C3AED', pants: '#1E1B4B', accent: '#DDD6FE', tie: false, glasses: 'none', hat: 'headset' },
     duty: 'Điều phối trưởng quy trình Thiết kế & Nội nghiệp 5 bước: chuẩn hóa Brief → Ý tưởng → Triển khai → Cổng 1 → BOQ → Cổng 2.',
     templates: [
@@ -47,18 +48,18 @@ const AGENTS = [
     ]
   },
 
-  // 2. SẢNH TIẾP KHÁCH & PHÁP LÝ GPXD (Mid Left)
+  // 2. SẢNH TIẾP KHÁCH & PHÁP LÝ GPXD (Mid Left — Travertine & Bouclé Lounge)
   {
     id: 'kinh-doanh-tu-van',
     shortName: 'Kinh doanh',
     fullName: 'Trưởng nhóm Kinh doanh & Tư vấn',
     dept: 'Tiền dự án & Pháp lý',
     phases: [1, 3],
-    color: '#38BDF8',
+    color: '#0EA5E9',
     spark: '💬',
-    x: 36.5,
-    y: 57.5,
-    meetingSeat: { x: 51.0, y: 56.5, bubble: 'Cập nhật nhu cầu & ngân sách CĐT!' },
+    x: 38.5,
+    y: 61.5,
+    meetingSeat: { x: 49.0, y: 55.5, bubble: 'Cập nhật nhu cầu & ngân sách CĐT!' },
     avatar: { skin: '#FFE0C4', hair: '#7C2D12', hairStyle: 'wavy', shirt: '#0EA5E9', pants: '#0C4A6E', accent: '#E0F2FE', tie: false, glasses: 'none', hat: 'none' },
     duty: 'Tiếp nhận nhu cầu chủ nhà, lập phiếu tư vấn công năng, tính khái toán suất đầu tư sơ bộ theo m² (phần thô / trọn gói).',
     templates: [
@@ -72,10 +73,10 @@ const AGENTS = [
     fullName: 'Kỹ sư Khảo sát & Pháp lý GPXD',
     dept: 'Tiền dự án & Pháp lý',
     phases: [1, 6],
-    color: '#0EA5E9',
+    color: '#0284C7',
     spark: '📐',
-    x: 24.5,
-    y: 49.5,
+    x: 26.5,
+    y: 52.0,
     avatar: { skin: '#F5C6A5', hair: '#334155', hairStyle: 'neat', shirt: '#0284C7', pants: '#1E293B', accent: '#BAE6FD', tie: false, glasses: 'rect', hat: 'none' },
     duty: 'Lập checklist & biên bản khảo sát hiện trạng khu đất/nhà liền kề, kiểm tra chỉ giới xây dựng, mật độ, tầng cao, hồ sơ GPXD & Hoàn công.',
     templates: [
@@ -84,7 +85,7 @@ const AGENTS = [
     ]
   },
 
-  // 3. DESIGN STUDIO (Upper Right + Glass Corner Office for Gate 1)
+  // 3. DESIGN STUDIO (Upper Right + Frameless Glass Corner Office for Gate 1)
   {
     id: 'thiet-ke-y-tuong',
     shortName: 'KTS Ý tưởng',
@@ -94,8 +95,8 @@ const AGENTS = [
     kobeStep: 1,
     color: '#EC4899',
     spark: '✏️',
-    x: 52.0,
-    y: 23.0,
+    x: 49.5,
+    y: 25.0,
     avatar: { skin: '#FFE2C8', hair: '#4C1D95', hairStyle: 'beret', shirt: '#8B5CF6', pants: '#3B0764', accent: '#F3E8FF', tie: false, glasses: 'round', hat: 'beret' },
     duty: 'Phân tích khu đất, đề xuất 2 phương án mặt bằng công năng tối ưu giao thông, thông gió, chiếu sáng tự nhiên và hộp kỹ thuật.',
     templates: [
@@ -112,8 +113,8 @@ const AGENTS = [
     kobeStep: 2,
     color: '#8B5CF6',
     spark: '📏',
-    x: 59.5,
-    y: 27.5,
+    x: 56.5,
+    y: 29.0,
     avatar: { skin: '#FCD5B5', hair: '#1E293B', hairStyle: 'neat', shirt: '#6D28D9', pants: '#1E1B4B', accent: '#EDE9FE', tie: false, glasses: 'rect', hat: 'none' },
     duty: 'Triển khai hồ sơ đặc tả bản vẽ xây dựng chi tiết (Kiến trúc, Kết cấu, MEP, Hoàn thiện) đủ dữ liệu để duyệt Cổng 1 và bóc BOQ.',
     templates: [
@@ -127,10 +128,10 @@ const AGENTS = [
     fullName: 'KS Kết cấu & MEP Chuyên sâu',
     dept: 'Phòng Thiết kế',
     phases: [1, 2],
-    color: '#6366F1',
+    color: '#4F46E5',
     spark: '⚡',
-    x: 55.5,
-    y: 33.0,
+    x: 52.0,
+    y: 34.0,
     avatar: { skin: '#F5C6A5', hair: '#0F172A', hairStyle: 'spiky', shirt: '#4F46E5', pants: '#1E293B', accent: '#C7D2FE', tie: false, glasses: 'rect', hat: 'none' },
     duty: 'Phân tích giải pháp móng, biện pháp gia cố văng chống nhà liền kề và sơ đồ nguyên lý Điện–Nước–ĐHKK–PCCC.',
     templates: [
@@ -144,10 +145,10 @@ const AGENTS = [
     fullName: 'KTS Nội thất & Phối cảnh 3D',
     dept: 'Phòng Thiết kế',
     phases: [2],
-    color: '#C084FC',
+    color: '#A855F7',
     spark: '🎨',
-    x: 64.0,
-    y: 36.0,
+    x: 66.0,
+    y: 37.5,
     avatar: { skin: '#FFE4CE', hair: '#92400E', hairStyle: 'bun', shirt: '#A855F7', pants: '#3B0764', accent: '#FCE7F3', tie: false, glasses: 'round', hat: 'none' },
     duty: 'Thiết kế concept nội thất, moodboard vật liệu – ánh sáng – màu sắc, quy cách đồ gỗ khớp vị trí ổ cắm, đèn và cấp thoát nước.',
     templates: [
@@ -164,11 +165,11 @@ const AGENTS = [
     kobeStep: 3,
     isGate: true,
     gateLabel: 'G1',
-    color: '#F59E0B',
+    color: '#D97706',
     spark: '🛡️',
-    x: 76.5,
-    y: 44.5,
-    meetingSeat: { x: 55.0, y: 49.5, bubble: 'Cổng 1 DV-69 đã APPROVED chuẩn kỹ thuật!' },
+    x: 81.0,
+    y: 49.0,
+    meetingSeat: { x: 53.0, y: 49.0, bubble: 'Cổng 1 DV-69 đã APPROVED chuẩn kỹ thuật!' },
     avatar: { skin: '#FCD5B5', hair: '#334155', hairStyle: 'slick', shirt: '#B45309', pants: '#1E293B', accent: '#FEF3C7', tie: true, glasses: 'round', hat: 'none' },
     duty: 'Kiểm soát độc lập hồ sơ bản vẽ. Chỉ cấp phê duyệt APPROVED khi đạt chuẩn kỹ thuật, không xung đột bộ môn và đủ dữ liệu cho Nội nghiệp.',
     templates: [
@@ -185,10 +186,10 @@ const AGENTS = [
     dept: 'Phòng Nội nghiệp – Dự toán',
     phases: [2],
     kobeStep: 4,
-    color: '#10B981',
+    color: '#059669',
     spark: '📊',
-    x: 59.0,
-    y: 61.0,
+    x: 65.5,
+    y: 61.5,
     avatar: { skin: '#FFE0C4', hair: '#1E293B', hairStyle: 'bob', shirt: '#10B981', pants: '#064E3B', accent: '#D1FAE5', tie: false, glasses: 'round', hat: 'none' },
     duty: 'Bóc tách khối lượng xây dựng (BOQ) chi tiết từ hồ sơ bản vẽ đã duyệt Cổng 1: rõ công thức diễn giải, đơn vị tính và phần tạm tính.',
     templates: [
@@ -205,11 +206,11 @@ const AGENTS = [
     kobeStep: 5,
     isGate: true,
     gateLabel: 'G2',
-    color: '#F59E0B',
+    color: '#D97706',
     spark: '✅',
-    x: 65.0,
-    y: 64.0,
-    meetingSeat: { x: 47.0, y: 54.5, bubble: 'Cổng 2: Đã duyệt BOQ HG12A-49 & V3!' },
+    x: 70.0,
+    y: 66.5,
+    meetingSeat: { x: 46.0, y: 54.0, bubble: 'Cổng 2: Đã duyệt BOQ HG12A-49 & V3!' },
     avatar: { skin: '#F5C6A5', hair: '#1E293B', hairStyle: 'slick', shirt: '#047857', pants: '#0F172A', accent: '#FEF3C7', tie: true, glasses: 'rect', hat: 'none' },
     duty: 'Kiểm soát độc lập bảng BOQ so với bản vẽ đã duyệt: bắt lỗi thiếu/trùng hạng mục, trừ ô cửa, đơn vị tính và chỉ số định mức.',
     templates: [
@@ -223,11 +224,11 @@ const AGENTS = [
     fullName: 'Trưởng phòng Dự toán & Báo giá',
     dept: 'Phòng Nội nghiệp – Dự toán',
     phases: [3],
-    color: '#34D399',
+    color: '#10B981',
     spark: '💰',
-    x: 67.0,
-    y: 72.0,
-    meetingSeat: { x: 55.5, y: 53.5, bubble: 'Xong bộ Báo giá 3 Phân khúc V3 BĐHP!' },
+    x: 72.5,
+    y: 72.5,
+    meetingSeat: { x: 53.0, y: 53.0, bubble: 'Xong bộ Báo giá 3 Phân khúc V3 BĐHP!' },
     avatar: { skin: '#FFE0C4', hair: '#3F2E21', hairStyle: 'wavy', shirt: '#059669', pants: '#064E3B', accent: '#A7F3D0', tie: false, glasses: 'none', hat: 'none' },
     duty: 'Áp đơn giá vật tư, nhân công, ca máy vào BOQ đã duyệt để lập Giá vốn nội bộ, Báo giá gửi Chủ nhà (3 phân khúc) và tối ưu chi phí (VE).',
     templates: [
@@ -243,10 +244,10 @@ const AGENTS = [
     fullName: 'Chuyên viên Hợp đồng & Pháp chế',
     dept: 'Pháp chế & Cung ứng',
     phases: [3, 6],
-    color: '#FBBF24',
+    color: '#D97706',
     spark: '⚖️',
-    x: 42.0,
-    y: 60.0,
+    x: 19.5,
+    y: 59.0,
     avatar: { skin: '#FFE2C8', hair: '#1E293B', hairStyle: 'bun', shirt: '#334155', pants: '#0F172A', accent: '#F59E0B', tie: true, glasses: 'rect', hat: 'none' },
     duty: 'Soạn thảo & rà soát Hợp đồng Thiết kế, Hợp đồng Thi công (Phần thô / Trọn gói), Hợp đồng Khoán tổ đội và Phụ lục phát sinh (VO).',
     templates: [
@@ -260,10 +261,10 @@ const AGENTS = [
     fullName: 'Trưởng phòng Vật tư & Cung ứng',
     dept: 'Pháp chế & Cung ứng',
     phases: [4, 5],
-    color: '#FB923C',
+    color: '#EA580C',
     spark: '📦',
-    x: 66.5,
-    y: 53.5,
+    x: 61.5,
+    y: 55.5,
     avatar: { skin: '#F5C6A5', hair: '#451A03', hairStyle: 'neat', shirt: '#D97706', pants: '#451A03', accent: '#FEF3C7', tie: false, glasses: 'none', hat: 'none' },
     duty: 'Lập kế hoạch cấp vật tư theo tiến độ thi công, lập phiếu trình mẫu (Material Submittal), so sánh 3 nhà cung cấp và kiểm soát hao hụt.',
     templates: [
@@ -272,7 +273,7 @@ const AGENTS = [
     ]
   },
 
-  // 6. CÔNG TRƯỜNG · QA/QC · HSE (By the Yellow Hard-Hat Rack!)
+  // 6. CÔNG TRƯỜNG · QA/QC · HSE (By the Hard-Hat Shelves!)
   {
     id: 'chi-huy-truong-thi-cong',
     shortName: 'Chỉ huy trưởng',
@@ -281,9 +282,9 @@ const AGENTS = [
     phases: [4, 5],
     color: '#F97316',
     spark: '🏗️',
-    x: 72.5,
-    y: 58.0,
-    meetingSeat: { x: 48.5, y: 56.5, bubble: 'Sẵn sàng biện pháp & tiến độ thi công!' },
+    x: 75.5,
+    y: 58.5,
+    meetingSeat: { x: 47.0, y: 55.5, bubble: 'Sẵn sàng biện pháp & tiến độ thi công!' },
     avatar: { skin: '#EAB68B', hair: '#1E293B', hairStyle: 'neat', shirt: '#EA580C', pants: '#1E293B', accent: '#FEF08A', vest: true, glasses: 'none', hat: 'helmet-yellow' },
     duty: 'Lập Biện pháp Thi công chi tiết, Tiến độ tổng & tuần/tháng, tổ chức mặt bằng công trường, điều phối tổ đội và viết Nhật ký Công trình.',
     templates: [
@@ -297,11 +298,11 @@ const AGENTS = [
     fullName: 'Trưởng bộ phận Giám sát QA/QC',
     dept: 'Phòng Thi công & Hiện trường',
     phases: [5, 6],
-    color: '#3B82F6',
+    color: '#2563EB',
     spark: '🔍',
-    x: 62.0,
-    y: 46.5,
-    meetingSeat: { x: 53.5, y: 55.5, bubble: 'Checklist Hold Points & Punch-list sẵn sàng!' },
+    x: 71.0,
+    y: 47.0,
+    meetingSeat: { x: 51.5, y: 55.0, bubble: 'Checklist Hold Points & Punch-list sẵn sàng!' },
     avatar: { skin: '#FCD5B5', hair: '#1E293B', hairStyle: 'neat', shirt: '#2563EB', pants: '#0F172A', accent: '#BFDBFE', vest: true, glasses: 'rect', hat: 'helmet-blue' },
     duty: 'Kiểm soát chất lượng độc lập: nghiệm thu vật liệu đầu vào, các Hold Points (thép, cốp pha, bê tông, chống thấm, thử áp MEP) và Punch-list.',
     templates: [
@@ -315,10 +316,10 @@ const AGENTS = [
     fullName: 'Chuyên viên An toàn Lao động HSE',
     dept: 'Phòng Thi công & Hiện trường',
     phases: [4, 5],
-    color: '#EF4444',
+    color: '#DC2626',
     spark: '🦺',
-    x: 77.5,
-    y: 65.0,
+    x: 80.5,
+    y: 63.5,
     avatar: { skin: '#F5C6A5', hair: '#1E293B', hairStyle: 'neat', shirt: '#16A34A', pants: '#1E293B', accent: '#FEF08A', vest: true, glasses: 'none', hat: 'helmet-white-hse' },
     duty: 'Lập kế hoạch An toàn Lao động, PCCC công trường, bao che chống rơi vãi, an toàn giàn giáo/điện thi công và kiểm soát rung chấn nhà liền kề.',
     templates: [
@@ -327,16 +328,16 @@ const AGENTS = [
     ]
   },
 
-  // 7. HẬU MÃI & QUYẾT TOÁN (Cozy Coffee Lounge — Bottom Center)
+  // 7. HẬU MÃI & QUYẾT TOÁN (Minimalist Espresso Bar & Lounge — Bottom Center)
   {
     id: 'thanh-quyet-toan-bao-hanh',
     shortName: 'Quyết toán BH',
     fullName: 'Chuyên viên Quyết toán & Bảo hành',
     dept: 'Hậu mãi & Quyết toán',
     phases: [6],
-    color: '#2DD4BF',
+    color: '#0D9488',
     spark: '📑',
-    x: 52.5,
+    x: 51.0,
     y: 78.5,
     avatar: { skin: '#FFE0C4', hair: '#581C87', hairStyle: 'bob', shirt: '#0D9488', pants: '#134E4A', accent: '#CCFBF1', tie: false, glasses: 'round', hat: 'none' },
     duty: 'Lập hồ sơ thanh toán theo giai đoạn, tổng hợp quyết toán khối lượng thực tế + VO, Hồ sơ Hoàn công, Sổ tay Vận hành & Bảo hành.',
@@ -349,11 +350,11 @@ const AGENTS = [
 
 // Walk-in guided isometric room tour stops
 const WALKIN_STOPS = [
-  { label: '🏢 Ban Quản lý Dự án & Trợ lý Kobe', panX: 160, panY: 120, zoom: 1.48, agentId: 'kobe' },
-  { label: '🎨 Design Studio & Cổng 1 (TP Thiết kế)', panX: -140, panY: 110, zoom: 1.45, agentId: 'truong-phong-thiet-ke' },
-  { label: '🤝 Phòng Họp Kính War Room', panX: 0, panY: -10, zoom: 1.52, agentId: 'giam-doc-du-an' },
-  { label: '📊 Phòng Nội nghiệp (Cổng 2) & Ban Chỉ huy Công trường', panX: -170, panY: -130, zoom: 1.48, agentId: 'truong-phong-noi-nghiep' },
-  { label: '☕ Khu Coffee Lounge & Quyết toán Bảo hành', panX: 50, panY: -180, zoom: 1.45, agentId: 'thanh-quyet-toan-bao-hanh' }
+  { label: '01 · Executive Oak Suite & Trợ lý Kobe', panX: 190, panY: 90, zoom: 1.48, agentId: 'kobe' },
+  { label: '03 · Design Studio & Cổng 1 (TP Thiết kế)', panX: -160, panY: 95, zoom: 1.44, agentId: 'truong-phong-thiet-ke' },
+  { label: 'War Room · Phòng Họp Kính Trung Tâm', panX: 20, panY: 0, zoom: 1.52, agentId: 'giam-doc-du-an' },
+  { label: '04–06 · Nội nghiệp (Cổng 2) & Ban Chỉ huy Công trường', panX: -200, panY: -135, zoom: 1.48, agentId: 'truong-phong-noi-nghiep' },
+  { label: '07 · Minimalist Coffee Bar & Quyết toán Bảo hành', panX: 10, panY: -195, zoom: 1.46, agentId: 'thanh-quyet-toan-bao-hanh' }
 ];
 
 const SIMULATION_STEPS = [
@@ -714,8 +715,8 @@ function renderFloatingCallouts() {
       ico: '✔',
       title: `Cổng 1 DV-69: ${pDv69.gate1}`,
       sub: `${pDv69.fileCount} bản vẽ PA1 & Tối ưu`,
-      x: 79.0,
-      y: 27.5
+      x: 82.0,
+      y: 28.0
     });
   }
   if (pHg) {
@@ -727,7 +728,7 @@ function renderFloatingCallouts() {
       title: `Cổng 2 HG12A-49: ${pHg.gate2}`,
       sub: `Đã chốt BOQ & Gộp báo giá`,
       x: 50.0,
-      y: 62.0
+      y: 62.5
     });
   }
   if (pMau) {
@@ -738,8 +739,8 @@ function renderFloatingCallouts() {
       ico: '💰',
       title: `Báo giá 3 Phân khúc V3 BĐHP`,
       sub: `${pMau.fileCount} hồ sơ chuẩn đồng bộ`,
-      x: 24.5,
-      y: 25.0
+      x: 21.5,
+      y: 26.5
     });
   }
 
@@ -889,7 +890,7 @@ function drawWorkflowLinks(links = [], color = '#38BDF8') {
     path.setAttribute('d', `M ${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`);
     path.setAttribute('class', 'workflow-path');
     path.setAttribute('stroke', color);
-    path.setAttribute('filter', 'url(#neonGlow)');
+    path.setAttribute('filter', 'url(#studioGlow)');
     svgLayer.appendChild(path);
   });
 }
@@ -1186,12 +1187,12 @@ function renderRemoteHubTab() {
         <span>☁️ Đồng bộ 2 chiều GitHub</span>
         <span class="sync-pill ${hasToken ? '' : 'local'}">${hasToken ? 'Đã nối 2 chiều' : 'Chỉ xem'}</span>
       </div>
-      <div style="font-size:11px; color:#cbd5e1; line-height:1.45;">
+      <div style="font-size:11.5px; color:#475569; line-height:1.45;">
         Kho: <strong>${GITHUB_REPO}</strong> · Sync: <strong>${d ? escapeHtml(d.syncedAt) : '—'}</strong><br/>
         Dán <em>GitHub Fine-Grained Token</em> (Contents: Read &amp; Write) để gửi lệnh từ điện thoại ghi thẳng vào GitHub:
       </div>
       <input id="ghTokenInput" type="password" class="remote-input" placeholder="github_pat_..." value="${escapeHtml(state.githubToken)}" />
-      <div id="tokenTestStatus" style="font-size:11px; margin-top:6px; color:#94a3b8;">${state.lastSyncMsg ? escapeHtml(state.lastSyncMsg) : ''}</div>
+      <div id="tokenTestStatus" style="font-size:11px; margin-top:6px; color:#334155; font-weight:600;">${state.lastSyncMsg ? escapeHtml(state.lastSyncMsg) : ''}</div>
       <div class="dispatch-actions" style="margin-top:8px;">
         <button class="btn btn-remote" id="btnSaveToken">🔐 Lưu &amp; Test</button>
         <button class="btn btn-secondary" id="btnPullRemote">🔄 Kéo mới nhất</button>
@@ -1209,10 +1210,10 @@ function renderRemoteHubTab() {
             <span>@${escapeHtml(c.agentId)}</span>
             <span class="sync-pill ${c.syncedToGitHub ? '' : 'local'}">${c.syncedToGitHub ? '☁️ Đã lên GitHub' : '💾 Chưa lên GitHub'}</span>
           </div>
-          <div style="color:#cbd5e1; line-height:1.4;">${escapeHtml(c.task)}</div>
+          <div style="color:#334155; line-height:1.4;">${escapeHtml(c.task)}</div>
           <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
-            <span style="font-size:9.5px; color:#94a3b8;">🕒 ${escapeHtml(c.time)}</span>
-            ${!c.syncedToGitHub ? `<button class="retry-push-btn" data-cmd-id="${escapeHtml(c.id)}" style="border:1px solid #10b981;background:rgba(16,185,129,0.18);color:#6ee7b7;border-radius:6px;padding:2px 7px;font-size:10px;font-weight:700;cursor:pointer;">☁️ Đẩy lại lên GitHub</button>` : ''}
+            <span style="font-size:9.5px; color:#64748b;">🕒 ${escapeHtml(c.time)}</span>
+            ${!c.syncedToGitHub ? `<button class="retry-push-btn" data-cmd-id="${escapeHtml(c.id)}" style="border:1px solid #059669;background:rgba(16,185,129,0.12);color:#047857;border-radius:6px;padding:3px 8px;font-size:10px;font-weight:700;cursor:pointer;">☁️ Đẩy lại lên GitHub</button>` : ''}
           </div>
         </div>
       `).join('') : `<div class="duty-text" style="text-align:center;">Chọn một nhân vật chibi trên văn phòng rồi bấm <strong>☁️ Gửi từ xa</strong> để giao việc mọi lúc mọi nơi!</div>`}
@@ -1573,6 +1574,8 @@ function init() {
 
   document.getElementById('btnToggleDrawer').addEventListener('click', () => openDrawer(!state.drawerOpen));
   document.getElementById('btnCloseDrawer').addEventListener('click', () => openDrawer(false));
+  const handle = document.getElementById('mobileSheetHandle');
+  if (handle) handle.addEventListener('click', () => openDrawer(false));
 
   document.getElementById('btnHomeFit').addEventListener('click', fitStageToScreen);
   document.getElementById('btnToggleCallouts').addEventListener('click', () => {
