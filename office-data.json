@@ -3,11 +3,11 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "11/12/2026 13:41:28",
-    "syncedIso":  "2026-12-11T13:41:28.9354445+07:00",
+    "syncedAt":  "11/12/2026 13:46:29",
+    "syncedIso":  "2026-12-11T13:46:29.0917301+07:00",
     "summary":  {
                     "totalProjects":  8,
-                    "totalFiles":  75,
+                    "totalFiles":  74,
                     "approvedGates":  5,
                     "activeAgents":  10
                 },
@@ -20,14 +20,30 @@
                          "stageLabel":  "Đang triển khai",
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
-                         "fileCount":  7,
-                         "updatedAt":  "11/12/2026 13:40",
+                         "fileCount":  6,
+                         "updatedAt":  "11/12/2026 13:42",
                          "agents":  [
                                         "giam-doc-du-an",
                                         "giam-sat-qa-qc",
                                         "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_2_PHAN_TRAM_BDHP.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  161.3,
+                                           "updatedAt":  "11/12/2026 13:41",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "CHECKLIST_23_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  171.7,
+                                           "updatedAt":  "11/12/2026 13:41",
+                                           "agentId":  "giam-sat-qa-qc",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
                                            "ext":  "md",
@@ -57,30 +73,6 @@
                                            "ext":  "md",
                                            "sizeKB":  13.4,
                                            "updatedAt":  "11/12/2026 13:40",
-                                           "agentId":  "giam-sat-qa-qc",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_2_PHAN_TRAM_BDHP.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  161.3,
-                                           "updatedAt":  "11/12/2026 13:34",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "CHECKLIST_25_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  174.4,
-                                           "updatedAt":  "11/12/2026 13:33",
-                                           "agentId":  "giam-sat-qa-qc",
-                                           "status":  ""
-                                       },
-                                       {
-                                           "name":  "01_Checklist_25_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
-                                           "ext":  "md",
-                                           "sizeKB":  13.9,
-                                           "updatedAt":  "11/12/2026 13:33",
                                            "agentId":  "giam-sat-qa-qc",
                                            "status":  ""
                                        }
@@ -861,11 +853,18 @@
                                           },
                       "giam-sat-qa-qc":  {
                                              "agentId":  "giam-sat-qa-qc",
-                                             "fileCount":  4,
+                                             "fileCount":  3,
                                              "projects":  [
                                                               "chien-dich-vu-yen-duong-kinh-bdhp"
                                                           ],
                                              "recentFiles":  [
+                                                                 {
+                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                                                                     "name":  "CHECKLIST_23_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "11/12 13:41",
+                                                                     "status":  ""
+                                                                 },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
@@ -879,23 +878,9 @@
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 13:40",
                                                                      "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                                                                     "name":  "CHECKLIST_25_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 13:33",
-                                                                     "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                                                                     "name":  "01_Checklist_25_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
-                                                                     "ext":  "md",
-                                                                     "updatedAt":  "11/12 13:33",
-                                                                     "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 13:40"
+                                             "latestUpdate":  "11/12/2026 13:41"
                                          },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
@@ -911,6 +896,13 @@
                                              "recentFiles":  [
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                                                                     "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_2_PHAN_TRAM_BDHP.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "11/12 13:41",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 13:40",
@@ -921,13 +913,6 @@
                                                                      "name":  "03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 13:40",
-                                                                     "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                                                                     "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_2_PHAN_TRAM_BDHP.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 13:34",
                                                                      "status":  ""
                                                                  },
                                                                  {
@@ -952,7 +937,7 @@
                                                                      "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 13:40"
+                                             "latestUpdate":  "11/12/2026 13:41"
                                          },
                       "thiet-ke-trien-khai":  {
                                                   "agentId":  "thiet-ke-trien-khai",
