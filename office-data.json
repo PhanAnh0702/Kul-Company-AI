@@ -1,1050 +1,1050 @@
 {
-  "schemaVersion": 2,
-  "company": "Kul Company AI — BĐHP Design & Build",
-  "officeAddress": "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
-  "repo": "PhanAnh0702/Kul-Company-AI",
-  "syncedAt": "11/12/2026 08:44",
-  "syncedIso": "2026-12-11T01:44:42.795Z",
-  "summary": {
-    "totalProjects": 6,
-    "totalFiles": 65,
-    "approvedGates": 4,
-    "activeAgents": 9
-  },
-  "projects": [
-    {
-      "id": "dv2-104-thang-mai-kinh",
-      "name": "dv2-104-thang-mai-kinh",
-      "client": "Dự án AI",
-      "stage": 2,
-      "stageLabel": "Đang triển khai",
-      "gate1": "REJECTED",
-      "gate2": "PENDING",
-      "fileCount": 8,
-      "updatedAt": "10/12/2026 15:32",
-      "agents": [
-        "giam-doc-du-an",
-        "thiet-ke-trien-khai",
-        "thiet-ke-y-tuong",
-        "truong-phong-thiet-ke",
-        "kobe"
-      ],
-      "files": [
-        {
-          "name": "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
-          "ext": "pdf",
-          "sizeKB": 544.4,
-          "updatedAt": "10/12/2026 15:32",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
-          "ext": "pdf",
-          "sizeKB": 293.3,
-          "updatedAt": "10/12/2026 15:32",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
-          "ext": "pdf",
-          "sizeKB": 293.3,
-          "updatedAt": "10/12/2026 15:32",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
-          "ext": "md",
-          "sizeKB": 14.9,
-          "updatedAt": "10/12/2026 15:30",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "02_Ho_So_Ban_Ve_Rev03.md",
-          "ext": "md",
-          "sizeKB": 38.5,
-          "updatedAt": "10/12/2026 15:30",
-          "agentId": "thiet-ke-trien-khai",
-          "status": ""
-        },
-        {
-          "name": "01_Y_Tuong_Mat_Bang_Rev03.md",
-          "ext": "md",
-          "sizeKB": 8.4,
-          "updatedAt": "10/12/2026 15:30",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
-          "ext": "md",
-          "sizeKB": 13.5,
-          "updatedAt": "10/12/2026 15:28",
-          "agentId": "truong-phong-thiet-ke",
-          "status": "REJECTED"
-        },
-        {
-          "name": "00_Brief_Chuan_Hoa_Rev03.md",
-          "ext": "md",
-          "sizeKB": 7.5,
-          "updatedAt": "10/12/2026 15:07",
-          "agentId": "kobe",
-          "status": ""
-        }
-      ]
-    },
-    {
-      "id": "hg12a-49-vinhomes",
-      "name": "Biệt thự HG12A-49 Vinhomes Vũ Yên — BOQ & Báo giá",
-      "client": "CĐT Anh Hưng",
-      "stage": 3,
-      "stageLabel": "GĐ 2–3: Đã duyệt Cổng 2 · Gộp Báo giá",
-      "gate1": "PENDING",
-      "gate2": "APPROVED",
-      "fileCount": 5,
-      "updatedAt": "10/12/2026 14:27",
-      "agents": [
-        "giam-doc-du-an",
-        "du-toan-bao-gia",
-        "truong-phong-noi-nghiep",
-        "noi-nghiep-boc-khoi-luong",
-        "kobe"
-      ],
-      "files": [
-        {
-          "name": "Bang_KL_Moi_HG12A49.pdf",
-          "ext": "pdf",
-          "sizeKB": 321,
-          "updatedAt": "10/12/2026 14:27",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
-          "ext": "pdf",
-          "sizeKB": 402.9,
-          "updatedAt": "10/12/2026 14:27",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
-          "ext": "xlsx",
-          "sizeKB": 185.1,
-          "updatedAt": "10/12/2026 14:27",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
-          "ext": "md",
-          "sizeKB": 3.9,
-          "updatedAt": "09/12/2026 22:20",
-          "agentId": "truong-phong-noi-nghiep",
-          "status": "APPROVED"
-        },
-        {
-          "name": "04_Boc_Khoi_Luong_Moi_HG12A49.md",
-          "ext": "md",
-          "sizeKB": 26,
-          "updatedAt": "09/12/2026 22:20",
-          "agentId": "noi-nghiep-boc-khoi-luong",
-          "status": ""
-        }
-      ]
-    },
-    {
-      "id": "mau-bao-gia-3-phan-khuc",
-      "name": "Bộ Mẫu Báo Giá Chuẩn 3 Phân Khúc BĐHP (V1–V3)",
-      "client": "Chuẩn Nội bộ Công ty BĐHP",
-      "stage": 3,
-      "stageLabel": "GĐ 3: Định mức & Đơn giá 3 Phân khúc",
-      "gate1": "PENDING",
-      "gate2": "APPROVED",
-      "fileCount": 11,
-      "updatedAt": "09/12/2026 22:50",
-      "agents": [
-        "du-toan-bao-gia",
-        "truong-phong-noi-nghiep",
-        "giam-doc-du-an",
-        "kobe"
-      ],
-      "files": [
-        {
-          "name": "MAU_BAO_GIA_CHUAN_V3_BDHP_DV69_FULL.pdf",
-          "ext": "pdf",
-          "sizeKB": 460,
-          "updatedAt": "09/12/2026 22:50",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
-          "ext": "pdf",
-          "sizeKB": 214.9,
-          "updatedAt": "09/12/2026 22:50",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
-          "ext": "xlsx",
-          "sizeKB": 121.2,
-          "updatedAt": "09/12/2026 22:49",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
-          "ext": "xlsx",
-          "sizeKB": 124.8,
-          "updatedAt": "09/12/2026 22:49",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
-          "ext": "md",
-          "sizeKB": 8.7,
-          "updatedAt": "09/12/2026 22:08",
-          "agentId": "truong-phong-noi-nghiep",
-          "status": "APPROVED"
-        },
-        {
-          "name": "BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
-          "ext": "pdf",
-          "sizeKB": 118.1,
-          "updatedAt": "09/12/2026 08:45",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_V2_BDHP_DV69.xlsx",
-          "ext": "xlsx",
-          "sizeKB": 101.9,
-          "updatedAt": "09/12/2026 08:45",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "BANG_SO_SANH_3_PHAN_KHUC_BDHP_DV69.pdf",
-          "ext": "pdf",
-          "sizeKB": 117,
-          "updatedAt": "08/12/2026 23:05",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_BDHP_DV69.xlsx",
-          "ext": "xlsx",
-          "sizeKB": 98.6,
-          "updatedAt": "08/12/2026 23:05",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
-          "ext": "md",
-          "sizeKB": 23.3,
-          "updatedAt": "08/12/2026 22:55",
-          "agentId": "truong-phong-noi-nghiep",
-          "status": "APPROVED"
-        },
-        {
-          "name": "01_De_Xuat_Vat_Tu_Va_Don_Gia_3_Phan_Khuc_BDHP.md",
-          "ext": "md",
-          "sizeKB": 53.7,
-          "updatedAt": "08/12/2026 22:51",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        }
-      ]
-    },
-    {
-      "id": "dv-69-vinhomes",
-      "name": "DV-69 Vinhomes Royal Island — BOQ, Dự toán & HĐ Tổ đội",
-      "client": "CĐT Mr. Cao Hùng Việt",
-      "stage": 3,
-      "stageLabel": "GĐ 3: BOQ · Dự toán · Hợp đồng",
-      "gate1": "PENDING",
-      "gate2": "APPROVED",
-      "fileCount": 17,
-      "updatedAt": "09/12/2026 22:24",
-      "agents": [
-        "hop-dong-phap-che",
-        "du-toan-bao-gia",
-        "noi-nghiep-boc-khoi-luong",
-        "truong-phong-noi-nghiep",
-        "kobe",
-        "giam-doc-du-an"
-      ],
-      "files": [
-        {
-          "name": "HD_Mau_02_Dien_Nuoc_Khoan_Tron_Goi.docx",
-          "ext": "docx",
-          "sizeKB": 13.6,
-          "updatedAt": "09/12/2026 22:24",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
-          "ext": "docx",
-          "sizeKB": 13.5,
-          "updatedAt": "09/12/2026 22:24",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "HD_Mau_02_To_Dien_Nuoc.md",
-          "ext": "md",
-          "sizeKB": 18.9,
-          "updatedAt": "09/12/2026 22:23",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
-          "ext": "md",
-          "sizeKB": 18,
-          "updatedAt": "09/12/2026 22:23",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "HD_Mau_02_To_Dien_Nuoc.docx",
-          "ext": "docx",
-          "sizeKB": 22.6,
-          "updatedAt": "09/12/2026 22:12",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
-          "ext": "docx",
-          "sizeKB": 23.4,
-          "updatedAt": "09/12/2026 22:12",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.docx",
-          "ext": "docx",
-          "sizeKB": 28,
-          "updatedAt": "09/12/2026 22:00",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.docx",
-          "ext": "docx",
-          "sizeKB": 17.7,
-          "updatedAt": "09/12/2026 22:00",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "BAO_GIA_HOAN_CHINH_DV-69_CDT.xlsx",
-          "ext": "xlsx",
-          "sizeKB": 95,
-          "updatedAt": "08/12/2026 22:25",
-          "agentId": "du-toan-bao-gia",
-          "status": ""
-        },
-        {
-          "name": "06_Du_Toan_Va_Bao_Gia_DV69.md",
-          "ext": "md",
-          "sizeKB": 51.9,
-          "updatedAt": "08/12/2026 22:12",
-          "agentId": "du-toan-bao-gia",
-          "status": "APPROVED"
-        },
-        {
-          "name": "05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.md",
-          "ext": "md",
-          "sizeKB": 48.7,
-          "updatedAt": "08/12/2026 21:49",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.md",
-          "ext": "md",
-          "sizeKB": 29.1,
-          "updatedAt": "08/12/2026 21:48",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "03_Trich_Xuat_2_Mau_HD_To_Doi.md",
-          "ext": "md",
-          "sizeKB": 8.2,
-          "updatedAt": "08/12/2026 21:46",
-          "agentId": "hop-dong-phap-che",
-          "status": ""
-        },
-        {
-          "name": "BOQ_DV-69_NoiNghiep.xlsx",
-          "ext": "xlsx",
-          "sizeKB": 65.9,
-          "updatedAt": "08/12/2026 21:45",
-          "agentId": "noi-nghiep-boc-khoi-luong",
-          "status": ""
-        },
-        {
-          "name": "02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
-          "ext": "md",
-          "sizeKB": 10.7,
-          "updatedAt": "08/12/2026 21:41",
-          "agentId": "truong-phong-noi-nghiep",
-          "status": "APPROVED"
-        },
-        {
-          "name": "01_BOQ_Noi_Nghiep_DV69.md",
-          "ext": "md",
-          "sizeKB": 38,
-          "updatedAt": "08/12/2026 21:39",
-          "agentId": "noi-nghiep-boc-khoi-luong",
-          "status": ""
-        },
-        {
-          "name": "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
-          "ext": "md",
-          "sizeKB": 7.4,
-          "updatedAt": "08/12/2026 21:35",
-          "agentId": "kobe",
-          "status": ""
-        }
-      ]
-    },
-    {
-      "id": "dv-69",
-      "name": "Căn DV-69 — Ý tưởng Mặt bằng 4 tầng (PA1 & Tối ưu)",
-      "client": "Vinhomes Royal Island (6×12m)",
-      "stage": 2,
-      "stageLabel": "GĐ 2: Thiết kế Mặt bằng & Cổng 1",
-      "gate1": "APPROVED",
-      "gate2": "PENDING",
-      "fileCount": 20,
-      "updatedAt": "08/12/2026 22:28",
-      "agents": [
-        "thiet-ke-y-tuong",
-        "truong-phong-thiet-ke",
-        "giam-doc-du-an",
-        "kobe"
-      ],
-      "files": [
-        {
-          "name": "DV-69-ToiUu-Tang4.pdf",
-          "ext": "pdf",
-          "sizeKB": 118.4,
-          "updatedAt": "08/12/2026 22:28",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-PhuongAn-ToiUu.dwg",
-          "ext": "dwg",
-          "sizeKB": 2661.6,
-          "updatedAt": "08/12/2026 22:28",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-ToiUu-Tang3.pdf",
-          "ext": "pdf",
-          "sizeKB": 112.9,
-          "updatedAt": "08/12/2026 22:28",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-ToiUu-Tang2.pdf",
-          "ext": "pdf",
-          "sizeKB": 113.3,
-          "updatedAt": "08/12/2026 22:28",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-ToiUu-Tang1.pdf",
-          "ext": "pdf",
-          "sizeKB": 104.4,
-          "updatedAt": "08/12/2026 22:28",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-MatBang-ToiUu-TongHop.pdf",
-          "ext": "pdf",
-          "sizeKB": 135.3,
-          "updatedAt": "08/12/2026 22:28",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "01B_Kiem_Soat_Y_Tuong.md",
-          "ext": "md",
-          "sizeKB": 5.3,
-          "updatedAt": "08/12/2026 22:26",
-          "agentId": "truong-phong-thiet-ke",
-          "status": "APPROVED"
-        },
-        {
-          "name": "01_Y_Tuong_Mat_Bang.md",
-          "ext": "md",
-          "sizeKB": 22.8,
-          "updatedAt": "08/12/2026 22:25",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-PA1-Tang4.pdf",
-          "ext": "pdf",
-          "sizeKB": 122.1,
-          "updatedAt": "08/12/2026 21:55",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-PhuongAn-PA1.dwg",
-          "ext": "dwg",
-          "sizeKB": 2659.5,
-          "updatedAt": "08/12/2026 21:55",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-PA1-Tang3.pdf",
-          "ext": "pdf",
-          "sizeKB": 111.7,
-          "updatedAt": "08/12/2026 21:55",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-PA1-Tang2.pdf",
-          "ext": "pdf",
-          "sizeKB": 112.2,
-          "updatedAt": "08/12/2026 21:55",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-PA1-Tang1.pdf",
-          "ext": "pdf",
-          "sizeKB": 106.3,
-          "updatedAt": "08/12/2026 21:55",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-MatBang-PA1-TongHop.pdf",
-          "ext": "pdf",
-          "sizeKB": 140.3,
-          "updatedAt": "08/12/2026 21:55",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "DV-69-Clean.dwg",
-          "ext": "dwg",
-          "sizeKB": 2480.8,
-          "updatedAt": "08/12/2026 21:52",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "00_Brief_Chuan_Hoa.md",
-          "ext": "md",
-          "sizeKB": 3.5,
-          "updatedAt": "08/12/2026 21:38",
-          "agentId": "kobe",
-          "status": ""
-        },
-        {
-          "name": "clean_T4.pdf",
-          "ext": "pdf",
-          "sizeKB": 92.9,
-          "updatedAt": "08/12/2026 21:37",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "clean_T3.pdf",
-          "ext": "pdf",
-          "sizeKB": 89.1,
-          "updatedAt": "08/12/2026 21:37",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "clean_T2.pdf",
-          "ext": "pdf",
-          "sizeKB": 90.2,
-          "updatedAt": "08/12/2026 21:37",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        },
-        {
-          "name": "clean_T1.pdf",
-          "ext": "pdf",
-          "sizeKB": 83,
-          "updatedAt": "08/12/2026 21:37",
-          "agentId": "thiet-ke-y-tuong",
-          "status": ""
-        }
-      ]
-    },
-    {
-      "id": "hg-142-vinhomes-royal-island",
-      "name": "hg-142-vinhomes-royal-island",
-      "client": "Dự án AI",
-      "stage": 2,
-      "stageLabel": "Đang triển khai",
-      "gate1": "PENDING",
-      "gate2": "PENDING",
-      "fileCount": 4,
-      "updatedAt": "10/12/2026 15:08",
-      "agents": [
-        "giam-doc-du-an",
-        "kobe"
-      ],
-      "files": [
-        {
-          "name": "01_Indochine_MasterBedroom_TongThe.jpg",
-          "ext": "jpg",
-          "sizeKB": 615.6,
-          "updatedAt": "10/12/2026 15:06",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "03_Indochine_MasterBedroom_VachTV_LoiVaoWIC.jpg",
-          "ext": "jpg",
-          "sizeKB": 633.2,
-          "updatedAt": "10/12/2026 15:06",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "02_Indochine_MasterBedroom_BanCong_GocThuGian.jpg",
-          "ext": "jpg",
-          "sizeKB": 751.6,
-          "updatedAt": "10/12/2026 15:06",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        },
-        {
-          "name": "Concept_PhongNgu_Indochine_Mau.md",
-          "ext": "md",
-          "sizeKB": 29.3,
-          "updatedAt": "10/12/2026 15:05",
-          "agentId": "giam-doc-du-an",
-          "status": ""
-        }
-      ]
-    }
-  ],
-  "agentWork": {
-    "truong-phong-noi-nghiep": {
-      "agentId": "truong-phong-noi-nghiep",
-      "fileCount": 4,
-      "projects": [
-        "hg12a-49-vinhomes",
-        "mau-bao-gia-3-phan-khuc",
-        "dv-69-vinhomes"
-      ],
-      "recentFiles": [
-        {
-          "project": "hg12a-49-vinhomes",
-          "name": "05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
-          "ext": "md",
-          "updatedAt": "09/12 22:20",
-          "status": "APPROVED"
-        },
-        {
-          "project": "mau-bao-gia-3-phan-khuc",
-          "name": "03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
-          "ext": "md",
-          "updatedAt": "09/12 22:08",
-          "status": "APPROVED"
-        },
-        {
-          "project": "mau-bao-gia-3-phan-khuc",
-          "name": "02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
-          "ext": "md",
-          "updatedAt": "08/12 22:55",
-          "status": "APPROVED"
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
-          "ext": "md",
-          "updatedAt": "08/12 21:41",
-          "status": "APPROVED"
-        }
-      ],
-      "latestUpdate": "09/12/2026 22:20"
-    },
-    "du-toan-bao-gia": {
-      "agentId": "du-toan-bao-gia",
-      "fileCount": 12,
-      "projects": [
-        "hg12a-49-vinhomes",
-        "mau-bao-gia-3-phan-khuc",
-        "dv-69-vinhomes"
-      ],
-      "recentFiles": [
-        {
-          "project": "hg12a-49-vinhomes",
-          "name": "Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
-          "ext": "pdf",
-          "updatedAt": "10/12 14:27",
-          "status": ""
-        },
-        {
-          "project": "mau-bao-gia-3-phan-khuc",
-          "name": "MAU_BAO_GIA_CHUAN_V3_BDHP_DV69_FULL.pdf",
-          "ext": "pdf",
-          "updatedAt": "09/12 22:50",
-          "status": ""
-        },
-        {
-          "project": "mau-bao-gia-3-phan-khuc",
-          "name": "BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
-          "ext": "pdf",
-          "updatedAt": "09/12 22:50",
-          "status": ""
-        },
-        {
-          "project": "mau-bao-gia-3-phan-khuc",
-          "name": "MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
-          "ext": "xlsx",
-          "updatedAt": "09/12 22:49",
-          "status": ""
-        },
-        {
-          "project": "mau-bao-gia-3-phan-khuc",
-          "name": "MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
-          "ext": "xlsx",
-          "updatedAt": "09/12 22:49",
-          "status": ""
-        },
-        {
-          "project": "mau-bao-gia-3-phan-khuc",
-          "name": "BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
-          "ext": "pdf",
-          "updatedAt": "09/12 08:45",
-          "status": ""
-        }
-      ],
-      "latestUpdate": "10/12/2026 14:27"
-    },
-    "truong-phong-thiet-ke": {
-      "agentId": "truong-phong-thiet-ke",
-      "fileCount": 2,
-      "projects": [
-        "dv2-104-thang-mai-kinh",
-        "dv-69"
-      ],
-      "recentFiles": [
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
-          "ext": "md",
-          "updatedAt": "10/12 15:28",
-          "status": "REJECTED"
-        },
-        {
-          "project": "dv-69",
-          "name": "01B_Kiem_Soat_Y_Tuong.md",
-          "ext": "md",
-          "updatedAt": "08/12 22:26",
-          "status": "APPROVED"
-        }
-      ],
-      "latestUpdate": "10/12/2026 15:28"
-    },
-    "giam-doc-du-an": {
-      "agentId": "giam-doc-du-an",
-      "fileCount": 11,
-      "projects": [
-        "dv2-104-thang-mai-kinh",
-        "hg12a-49-vinhomes",
-        "dv-69",
-        "hg-142-vinhomes-royal-island"
-      ],
-      "recentFiles": [
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
-          "ext": "pdf",
-          "updatedAt": "10/12 15:32",
-          "status": ""
-        },
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
-          "ext": "pdf",
-          "updatedAt": "10/12 15:32",
-          "status": ""
-        },
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
-          "ext": "pdf",
-          "updatedAt": "10/12 15:32",
-          "status": ""
-        },
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
-          "ext": "md",
-          "updatedAt": "10/12 15:30",
-          "status": ""
-        },
-        {
-          "project": "hg12a-49-vinhomes",
-          "name": "Bang_KL_Moi_HG12A49.pdf",
-          "ext": "pdf",
-          "updatedAt": "10/12 14:27",
-          "status": ""
-        },
-        {
-          "project": "hg12a-49-vinhomes",
-          "name": "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
-          "ext": "xlsx",
-          "updatedAt": "10/12 14:27",
-          "status": ""
-        }
-      ],
-      "latestUpdate": "10/12/2026 15:32"
-    },
-    "kobe": {
-      "agentId": "kobe",
-      "fileCount": 3,
-      "projects": [
-        "dv2-104-thang-mai-kinh",
-        "dv-69-vinhomes",
-        "dv-69"
-      ],
-      "recentFiles": [
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "00_Brief_Chuan_Hoa_Rev03.md",
-          "ext": "md",
-          "updatedAt": "10/12 15:07",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
-          "ext": "md",
-          "updatedAt": "08/12 21:35",
-          "status": ""
-        },
-        {
-          "project": "dv-69",
-          "name": "00_Brief_Chuan_Hoa.md",
-          "ext": "md",
-          "updatedAt": "08/12 21:38",
-          "status": ""
-        }
-      ],
-      "latestUpdate": "10/12/2026 15:07"
-    },
-    "hop-dong-phap-che": {
-      "agentId": "hop-dong-phap-che",
-      "fileCount": 11,
-      "projects": [
-        "dv-69-vinhomes"
-      ],
-      "recentFiles": [
-        {
-          "project": "dv-69-vinhomes",
-          "name": "HD_Mau_02_Dien_Nuoc_Khoan_Tron_Goi.docx",
-          "ext": "docx",
-          "updatedAt": "09/12 22:24",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
-          "ext": "docx",
-          "updatedAt": "09/12 22:24",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "HD_Mau_02_To_Dien_Nuoc.md",
-          "ext": "md",
-          "updatedAt": "09/12 22:23",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
-          "ext": "md",
-          "updatedAt": "09/12 22:23",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "HD_Mau_02_To_Dien_Nuoc.docx",
-          "ext": "docx",
-          "updatedAt": "09/12 22:12",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
-          "ext": "docx",
-          "updatedAt": "09/12 22:12",
-          "status": ""
-        }
-      ],
-      "latestUpdate": "09/12/2026 22:24"
-    },
-    "thiet-ke-y-tuong": {
-      "agentId": "thiet-ke-y-tuong",
-      "fileCount": 18,
-      "projects": [
-        "dv2-104-thang-mai-kinh",
-        "dv-69"
-      ],
-      "recentFiles": [
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "01_Y_Tuong_Mat_Bang_Rev03.md",
-          "ext": "md",
-          "updatedAt": "10/12 15:30",
-          "status": ""
-        },
-        {
-          "project": "dv-69",
-          "name": "DV-69-ToiUu-Tang4.pdf",
-          "ext": "pdf",
-          "updatedAt": "08/12 22:28",
-          "status": ""
-        },
-        {
-          "project": "dv-69",
-          "name": "DV-69-PhuongAn-ToiUu.dwg",
-          "ext": "dwg",
-          "updatedAt": "08/12 22:28",
-          "status": ""
-        },
-        {
-          "project": "dv-69",
-          "name": "DV-69-ToiUu-Tang3.pdf",
-          "ext": "pdf",
-          "updatedAt": "08/12 22:28",
-          "status": ""
-        },
-        {
-          "project": "dv-69",
-          "name": "DV-69-ToiUu-Tang2.pdf",
-          "ext": "pdf",
-          "updatedAt": "08/12 22:28",
-          "status": ""
-        },
-        {
-          "project": "dv-69",
-          "name": "DV-69-ToiUu-Tang1.pdf",
-          "ext": "pdf",
-          "updatedAt": "08/12 22:28",
-          "status": ""
-        }
-      ],
-      "latestUpdate": "10/12/2026 15:30"
-    },
-    "noi-nghiep-boc-khoi-luong": {
-      "agentId": "noi-nghiep-boc-khoi-luong",
-      "fileCount": 3,
-      "projects": [
-        "hg12a-49-vinhomes",
-        "dv-69-vinhomes"
-      ],
-      "recentFiles": [
-        {
-          "project": "hg12a-49-vinhomes",
-          "name": "04_Boc_Khoi_Luong_Moi_HG12A49.md",
-          "ext": "md",
-          "updatedAt": "09/12 22:20",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "BOQ_DV-69_NoiNghiep.xlsx",
-          "ext": "xlsx",
-          "updatedAt": "08/12 21:45",
-          "status": ""
-        },
-        {
-          "project": "dv-69-vinhomes",
-          "name": "01_BOQ_Noi_Nghiep_DV69.md",
-          "ext": "md",
-          "updatedAt": "08/12 21:39",
-          "status": ""
-        }
-      ],
-      "latestUpdate": "09/12/2026 22:20"
-    },
-    "thiet-ke-trien-khai": {
-      "agentId": "thiet-ke-trien-khai",
-      "fileCount": 1,
-      "projects": [
-        "dv2-104-thang-mai-kinh"
-      ],
-      "recentFiles": [
-        {
-          "project": "dv2-104-thang-mai-kinh",
-          "name": "02_Ho_So_Ban_Ve_Rev03.md",
-          "ext": "md",
-          "updatedAt": "10/12 15:30",
-          "status": ""
-        }
-      ],
-      "latestUpdate": "10/12/2026 15:30"
-    }
-  },
-  "remoteCommands": [
-    {
-      "id": "cmd-1796887358409",
-      "ts": 1796887358409,
-      "time": "10/12/2026 14:22",
-      "projectId": "all",
-      "agentId": "kobe",
-      "agentName": "Trợ lý Kobe — Điều phối TK & BOQ",
-      "task": "Kobe ơi, chuẩn hóa Brief đầu vào và chạy quy trình 5 bước (Thiết kế → Cổng 1 → BOQ → Cổng 2) cho dự án mới.",
-      "status": "QUEUED",
-      "syncedToGitHub": true
-    },
-    {
-      "id": "cmd-1796887201781",
-      "ts": 1796887201781,
-      "time": "10/12/2026 14:20",
-      "projectId": "all",
-      "agentId": "kobe",
-      "agentName": "Trợ lý Kobe — Điều phối TK & BOQ",
-      "task": "Kobe hãy lập kế hoạch tiếp cận khách hàng cho công ty tại 2 dự ám vinhomes Dương kinh và vinhomes Vũ Yên nhé",
-      "status": "QUEUED",
-      "syncedToGitHub": true
-    },
-    {
-      "id": "cmd-1796887355430",
-      "ts": 1796887355430,
-      "time": "10/12/2026 14:22",
-      "projectId": "all",
-      "agentId": "kobe",
-      "agentName": "Trợ lý Kobe — Điều phối TK & BOQ",
-      "task": "Lên kế hoạch tiếp cận khách hàng tại dự án Vinhomes Vũ yên và dương kinh",
-      "status": "QUEUED",
-      "syncedToGitHub": true
-    }
-  ]
+    "schemaVersion":  2,
+    "company":  "Kul Company AI — BĐHP Design \u0026 Build",
+    "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
+    "repo":  "PhanAnh0702/Kul-Company-AI",
+    "syncedAt":  "11/12/2026 08:46:29",
+    "syncedIso":  "2026-12-11T08:46:29.1782779+07:00",
+    "summary":  {
+                    "totalProjects":  6,
+                    "totalFiles":  65,
+                    "approvedGates":  4,
+                    "activeAgents":  9
+                },
+    "projects":  [
+                     {
+                         "id":  "dv2-104-thang-mai-kinh",
+                         "name":  "dv2-104-thang-mai-kinh",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "REJECTED",
+                         "gate2":  "PENDING",
+                         "fileCount":  8,
+                         "updatedAt":  "10/12/2026 15:32",
+                         "agents":  [
+                                        "giam-doc-du-an",
+                                        "thiet-ke-trien-khai",
+                                        "thiet-ke-y-tuong",
+                                        "truong-phong-thiet-ke",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  544.4,
+                                           "updatedAt":  "10/12/2026 15:32",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  293.3,
+                                           "updatedAt":  "10/12/2026 15:32",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  293.3,
+                                           "updatedAt":  "10/12/2026 15:32",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
+                                           "ext":  "md",
+                                           "sizeKB":  14.9,
+                                           "updatedAt":  "10/12/2026 15:30",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "02_Ho_So_Ban_Ve_Rev03.md",
+                                           "ext":  "md",
+                                           "sizeKB":  38.5,
+                                           "updatedAt":  "10/12/2026 15:30",
+                                           "agentId":  "thiet-ke-trien-khai",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "01_Y_Tuong_Mat_Bang_Rev03.md",
+                                           "ext":  "md",
+                                           "sizeKB":  8.4,
+                                           "updatedAt":  "10/12/2026 15:30",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
+                                           "ext":  "md",
+                                           "sizeKB":  13.5,
+                                           "updatedAt":  "10/12/2026 15:28",
+                                           "agentId":  "truong-phong-thiet-ke",
+                                           "status":  "REJECTED"
+                                       },
+                                       {
+                                           "name":  "00_Brief_Chuan_Hoa_Rev03.md",
+                                           "ext":  "md",
+                                           "sizeKB":  7.5,
+                                           "updatedAt":  "10/12/2026 15:07",
+                                           "agentId":  "kobe",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "hg12a-49-vinhomes",
+                         "name":  "Biệt thự HG12A-49 Vinhomes Vũ Yên — BOQ \u0026 Báo giá",
+                         "client":  "CĐT Anh Hưng",
+                         "stage":  3,
+                         "stageLabel":  "GĐ 2–3: Đã duyệt Cổng 2 · Gộp Báo giá",
+                         "gate1":  "PENDING",
+                         "gate2":  "APPROVED",
+                         "fileCount":  5,
+                         "updatedAt":  "10/12/2026 14:27",
+                         "agents":  [
+                                        "giam-doc-du-an",
+                                        "du-toan-bao-gia",
+                                        "truong-phong-noi-nghiep",
+                                        "noi-nghiep-boc-khoi-luong",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "Bang_KL_Moi_HG12A49.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  321,
+                                           "updatedAt":  "10/12/2026 14:27",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  402.9,
+                                           "updatedAt":  "10/12/2026 14:27",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  185.1,
+                                           "updatedAt":  "10/12/2026 14:27",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
+                                           "ext":  "md",
+                                           "sizeKB":  3.9,
+                                           "updatedAt":  "09/12/2026 22:20",
+                                           "agentId":  "truong-phong-noi-nghiep",
+                                           "status":  "APPROVED"
+                                       },
+                                       {
+                                           "name":  "04_Boc_Khoi_Luong_Moi_HG12A49.md",
+                                           "ext":  "md",
+                                           "sizeKB":  26,
+                                           "updatedAt":  "09/12/2026 22:20",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "mau-bao-gia-3-phan-khuc",
+                         "name":  "Bộ Mẫu Báo Giá Chuẩn 3 Phân Khúc BĐHP (V1–V3)",
+                         "client":  "Chuẩn Nội bộ Công ty BĐHP",
+                         "stage":  3,
+                         "stageLabel":  "GĐ 3: Định mức \u0026 Đơn giá 3 Phân khúc",
+                         "gate1":  "PENDING",
+                         "gate2":  "APPROVED",
+                         "fileCount":  11,
+                         "updatedAt":  "09/12/2026 22:50",
+                         "agents":  [
+                                        "du-toan-bao-gia",
+                                        "truong-phong-noi-nghiep",
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "MAU_BAO_GIA_CHUAN_V3_BDHP_DV69_FULL.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  460,
+                                           "updatedAt":  "09/12/2026 22:50",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  214.9,
+                                           "updatedAt":  "09/12/2026 22:50",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  121.2,
+                                           "updatedAt":  "09/12/2026 22:49",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  124.8,
+                                           "updatedAt":  "09/12/2026 22:49",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  8.7,
+                                           "updatedAt":  "09/12/2026 22:08",
+                                           "agentId":  "truong-phong-noi-nghiep",
+                                           "status":  "APPROVED"
+                                       },
+                                       {
+                                           "name":  "BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  118.1,
+                                           "updatedAt":  "09/12/2026 08:45",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_V2_BDHP_DV69.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  101.9,
+                                           "updatedAt":  "09/12/2026 08:45",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "BANG_SO_SANH_3_PHAN_KHUC_BDHP_DV69.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  117,
+                                           "updatedAt":  "08/12/2026 23:05",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_BDHP_DV69.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  98.6,
+                                           "updatedAt":  "08/12/2026 23:05",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  23.3,
+                                           "updatedAt":  "08/12/2026 22:55",
+                                           "agentId":  "truong-phong-noi-nghiep",
+                                           "status":  "APPROVED"
+                                       },
+                                       {
+                                           "name":  "01_De_Xuat_Vat_Tu_Va_Don_Gia_3_Phan_Khuc_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  53.7,
+                                           "updatedAt":  "08/12/2026 22:51",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "dv-69-vinhomes",
+                         "name":  "DV-69 Vinhomes Royal Island — BOQ, Dự toán \u0026 HĐ Tổ đội",
+                         "client":  "CĐT Mr. Cao Hùng Việt",
+                         "stage":  3,
+                         "stageLabel":  "GĐ 3: BOQ · Dự toán · Hợp đồng",
+                         "gate1":  "PENDING",
+                         "gate2":  "APPROVED",
+                         "fileCount":  17,
+                         "updatedAt":  "09/12/2026 22:24",
+                         "agents":  [
+                                        "hop-dong-phap-che",
+                                        "du-toan-bao-gia",
+                                        "noi-nghiep-boc-khoi-luong",
+                                        "truong-phong-noi-nghiep",
+                                        "kobe",
+                                        "giam-doc-du-an"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "HD_Mau_02_Dien_Nuoc_Khoan_Tron_Goi.docx",
+                                           "ext":  "docx",
+                                           "sizeKB":  13.6,
+                                           "updatedAt":  "09/12/2026 22:24",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
+                                           "ext":  "docx",
+                                           "sizeKB":  13.5,
+                                           "updatedAt":  "09/12/2026 22:24",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "HD_Mau_02_To_Dien_Nuoc.md",
+                                           "ext":  "md",
+                                           "sizeKB":  18.9,
+                                           "updatedAt":  "09/12/2026 22:23",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
+                                           "ext":  "md",
+                                           "sizeKB":  18,
+                                           "updatedAt":  "09/12/2026 22:23",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "HD_Mau_02_To_Dien_Nuoc.docx",
+                                           "ext":  "docx",
+                                           "sizeKB":  22.6,
+                                           "updatedAt":  "09/12/2026 22:12",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
+                                           "ext":  "docx",
+                                           "sizeKB":  23.4,
+                                           "updatedAt":  "09/12/2026 22:12",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.docx",
+                                           "ext":  "docx",
+                                           "sizeKB":  28,
+                                           "updatedAt":  "09/12/2026 22:00",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.docx",
+                                           "ext":  "docx",
+                                           "sizeKB":  17.7,
+                                           "updatedAt":  "09/12/2026 22:00",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "BAO_GIA_HOAN_CHINH_DV-69_CDT.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  95,
+                                           "updatedAt":  "08/12/2026 22:25",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "06_Du_Toan_Va_Bao_Gia_DV69.md",
+                                           "ext":  "md",
+                                           "sizeKB":  51.9,
+                                           "updatedAt":  "08/12/2026 22:12",
+                                           "agentId":  "du-toan-bao-gia",
+                                           "status":  "APPROVED"
+                                       },
+                                       {
+                                           "name":  "05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  48.7,
+                                           "updatedAt":  "08/12/2026 21:49",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.md",
+                                           "ext":  "md",
+                                           "sizeKB":  29.1,
+                                           "updatedAt":  "08/12/2026 21:48",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "03_Trich_Xuat_2_Mau_HD_To_Doi.md",
+                                           "ext":  "md",
+                                           "sizeKB":  8.2,
+                                           "updatedAt":  "08/12/2026 21:46",
+                                           "agentId":  "hop-dong-phap-che",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "BOQ_DV-69_NoiNghiep.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  65.9,
+                                           "updatedAt":  "08/12/2026 21:45",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
+                                           "ext":  "md",
+                                           "sizeKB":  10.7,
+                                           "updatedAt":  "08/12/2026 21:41",
+                                           "agentId":  "truong-phong-noi-nghiep",
+                                           "status":  "APPROVED"
+                                       },
+                                       {
+                                           "name":  "01_BOQ_Noi_Nghiep_DV69.md",
+                                           "ext":  "md",
+                                           "sizeKB":  38,
+                                           "updatedAt":  "08/12/2026 21:39",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
+                                           "ext":  "md",
+                                           "sizeKB":  7.4,
+                                           "updatedAt":  "08/12/2026 21:35",
+                                           "agentId":  "kobe",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "dv-69",
+                         "name":  "Căn DV-69 — Ý tưởng Mặt bằng 4 tầng (PA1 \u0026 Tối ưu)",
+                         "client":  "Vinhomes Royal Island (6×12m)",
+                         "stage":  2,
+                         "stageLabel":  "GĐ 2: Thiết kế Mặt bằng \u0026 Cổng 1",
+                         "gate1":  "APPROVED",
+                         "gate2":  "PENDING",
+                         "fileCount":  20,
+                         "updatedAt":  "08/12/2026 22:28",
+                         "agents":  [
+                                        "thiet-ke-y-tuong",
+                                        "truong-phong-thiet-ke",
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "DV-69-ToiUu-Tang4.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  118.4,
+                                           "updatedAt":  "08/12/2026 22:28",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-PhuongAn-ToiUu.dwg",
+                                           "ext":  "dwg",
+                                           "sizeKB":  2661.6,
+                                           "updatedAt":  "08/12/2026 22:28",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-ToiUu-Tang3.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  112.9,
+                                           "updatedAt":  "08/12/2026 22:28",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-ToiUu-Tang2.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  113.3,
+                                           "updatedAt":  "08/12/2026 22:28",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-ToiUu-Tang1.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  104.4,
+                                           "updatedAt":  "08/12/2026 22:28",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-MatBang-ToiUu-TongHop.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  135.3,
+                                           "updatedAt":  "08/12/2026 22:28",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "01B_Kiem_Soat_Y_Tuong.md",
+                                           "ext":  "md",
+                                           "sizeKB":  5.3,
+                                           "updatedAt":  "08/12/2026 22:26",
+                                           "agentId":  "truong-phong-thiet-ke",
+                                           "status":  "APPROVED"
+                                       },
+                                       {
+                                           "name":  "01_Y_Tuong_Mat_Bang.md",
+                                           "ext":  "md",
+                                           "sizeKB":  22.8,
+                                           "updatedAt":  "08/12/2026 22:25",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-PA1-Tang4.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  122.1,
+                                           "updatedAt":  "08/12/2026 21:55",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-PhuongAn-PA1.dwg",
+                                           "ext":  "dwg",
+                                           "sizeKB":  2659.5,
+                                           "updatedAt":  "08/12/2026 21:55",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-PA1-Tang3.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  111.7,
+                                           "updatedAt":  "08/12/2026 21:55",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-PA1-Tang2.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  112.2,
+                                           "updatedAt":  "08/12/2026 21:55",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-PA1-Tang1.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  106.3,
+                                           "updatedAt":  "08/12/2026 21:55",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-MatBang-PA1-TongHop.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  140.3,
+                                           "updatedAt":  "08/12/2026 21:55",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "DV-69-Clean.dwg",
+                                           "ext":  "dwg",
+                                           "sizeKB":  2480.8,
+                                           "updatedAt":  "08/12/2026 21:52",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "00_Brief_Chuan_Hoa.md",
+                                           "ext":  "md",
+                                           "sizeKB":  3.5,
+                                           "updatedAt":  "08/12/2026 21:38",
+                                           "agentId":  "kobe",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "clean_T4.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  92.9,
+                                           "updatedAt":  "08/12/2026 21:37",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "clean_T3.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  89.1,
+                                           "updatedAt":  "08/12/2026 21:37",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "clean_T2.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  90.2,
+                                           "updatedAt":  "08/12/2026 21:37",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "clean_T1.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  83,
+                                           "updatedAt":  "08/12/2026 21:37",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "hg-142-vinhomes-royal-island",
+                         "name":  "hg-142-vinhomes-royal-island",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  4,
+                         "updatedAt":  "10/12/2026 15:08",
+                         "agents":  [
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "01_Indochine_MasterBedroom_TongThe.jpg",
+                                           "ext":  "jpg",
+                                           "sizeKB":  615.6,
+                                           "updatedAt":  "10/12/2026 15:06",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "03_Indochine_MasterBedroom_VachTV_LoiVaoWIC.jpg",
+                                           "ext":  "jpg",
+                                           "sizeKB":  633.2,
+                                           "updatedAt":  "10/12/2026 15:06",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "02_Indochine_MasterBedroom_BanCong_GocThuGian.jpg",
+                                           "ext":  "jpg",
+                                           "sizeKB":  751.6,
+                                           "updatedAt":  "10/12/2026 15:06",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "Concept_PhongNgu_Indochine_Mau.md",
+                                           "ext":  "md",
+                                           "sizeKB":  29.3,
+                                           "updatedAt":  "10/12/2026 15:05",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       }
+                                   ]
+                     }
+                 ],
+    "agentWork":  {
+                      "truong-phong-noi-nghiep":  {
+                                                      "agentId":  "truong-phong-noi-nghiep",
+                                                      "fileCount":  4,
+                                                      "projects":  [
+                                                                       "hg12a-49-vinhomes",
+                                                                       "mau-bao-gia-3-phan-khuc",
+                                                                       "dv-69-vinhomes"
+                                                                   ],
+                                                      "recentFiles":  [
+                                                                          {
+                                                                              "project":  "hg12a-49-vinhomes",
+                                                                              "name":  "05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
+                                                                              "ext":  "md",
+                                                                              "updatedAt":  "09/12 22:20",
+                                                                              "status":  "APPROVED"
+                                                                          },
+                                                                          {
+                                                                              "project":  "mau-bao-gia-3-phan-khuc",
+                                                                              "name":  "03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
+                                                                              "ext":  "md",
+                                                                              "updatedAt":  "09/12 22:08",
+                                                                              "status":  "APPROVED"
+                                                                          },
+                                                                          {
+                                                                              "project":  "mau-bao-gia-3-phan-khuc",
+                                                                              "name":  "02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
+                                                                              "ext":  "md",
+                                                                              "updatedAt":  "08/12 22:55",
+                                                                              "status":  "APPROVED"
+                                                                          },
+                                                                          {
+                                                                              "project":  "dv-69-vinhomes",
+                                                                              "name":  "02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
+                                                                              "ext":  "md",
+                                                                              "updatedAt":  "08/12 21:41",
+                                                                              "status":  "APPROVED"
+                                                                          }
+                                                                      ],
+                                                      "latestUpdate":  "09/12/2026 22:20"
+                                                  },
+                      "du-toan-bao-gia":  {
+                                              "agentId":  "du-toan-bao-gia",
+                                              "fileCount":  12,
+                                              "projects":  [
+                                                               "hg12a-49-vinhomes",
+                                                               "mau-bao-gia-3-phan-khuc",
+                                                               "dv-69-vinhomes"
+                                                           ],
+                                              "recentFiles":  [
+                                                                  {
+                                                                      "project":  "hg12a-49-vinhomes",
+                                                                      "name":  "Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
+                                                                      "ext":  "pdf",
+                                                                      "updatedAt":  "10/12 14:27",
+                                                                      "status":  ""
+                                                                  },
+                                                                  {
+                                                                      "project":  "mau-bao-gia-3-phan-khuc",
+                                                                      "name":  "MAU_BAO_GIA_CHUAN_V3_BDHP_DV69_FULL.pdf",
+                                                                      "ext":  "pdf",
+                                                                      "updatedAt":  "09/12 22:50",
+                                                                      "status":  ""
+                                                                  },
+                                                                  {
+                                                                      "project":  "mau-bao-gia-3-phan-khuc",
+                                                                      "name":  "BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
+                                                                      "ext":  "pdf",
+                                                                      "updatedAt":  "09/12 22:50",
+                                                                      "status":  ""
+                                                                  },
+                                                                  {
+                                                                      "project":  "mau-bao-gia-3-phan-khuc",
+                                                                      "name":  "MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
+                                                                      "ext":  "xlsx",
+                                                                      "updatedAt":  "09/12 22:49",
+                                                                      "status":  ""
+                                                                  },
+                                                                  {
+                                                                      "project":  "mau-bao-gia-3-phan-khuc",
+                                                                      "name":  "MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
+                                                                      "ext":  "xlsx",
+                                                                      "updatedAt":  "09/12 22:49",
+                                                                      "status":  ""
+                                                                  },
+                                                                  {
+                                                                      "project":  "mau-bao-gia-3-phan-khuc",
+                                                                      "name":  "BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
+                                                                      "ext":  "pdf",
+                                                                      "updatedAt":  "09/12 08:45",
+                                                                      "status":  ""
+                                                                  }
+                                                              ],
+                                              "latestUpdate":  "10/12/2026 14:27"
+                                          },
+                      "truong-phong-thiet-ke":  {
+                                                    "agentId":  "truong-phong-thiet-ke",
+                                                    "fileCount":  2,
+                                                    "projects":  [
+                                                                     "dv2-104-thang-mai-kinh",
+                                                                     "dv-69"
+                                                                 ],
+                                                    "recentFiles":  [
+                                                                        {
+                                                                            "project":  "dv2-104-thang-mai-kinh",
+                                                                            "name":  "03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
+                                                                            "ext":  "md",
+                                                                            "updatedAt":  "10/12 15:28",
+                                                                            "status":  "REJECTED"
+                                                                        },
+                                                                        {
+                                                                            "project":  "dv-69",
+                                                                            "name":  "01B_Kiem_Soat_Y_Tuong.md",
+                                                                            "ext":  "md",
+                                                                            "updatedAt":  "08/12 22:26",
+                                                                            "status":  "APPROVED"
+                                                                        }
+                                                                    ],
+                                                    "latestUpdate":  "10/12/2026 15:28"
+                                                },
+                      "giam-doc-du-an":  {
+                                             "agentId":  "giam-doc-du-an",
+                                             "fileCount":  11,
+                                             "projects":  [
+                                                              "dv2-104-thang-mai-kinh",
+                                                              "hg12a-49-vinhomes",
+                                                              "dv-69",
+                                                              "hg-142-vinhomes-royal-island"
+                                                          ],
+                                             "recentFiles":  [
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 15:32",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 15:32",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 15:32",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "10/12 15:30",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "hg12a-49-vinhomes",
+                                                                     "name":  "Bang_KL_Moi_HG12A49.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "10/12 14:27",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "hg12a-49-vinhomes",
+                                                                     "name":  "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
+                                                                     "ext":  "xlsx",
+                                                                     "updatedAt":  "10/12 14:27",
+                                                                     "status":  ""
+                                                                 }
+                                                             ],
+                                             "latestUpdate":  "10/12/2026 15:32"
+                                         },
+                      "kobe":  {
+                                   "agentId":  "kobe",
+                                   "fileCount":  3,
+                                   "projects":  [
+                                                    "dv2-104-thang-mai-kinh",
+                                                    "dv-69-vinhomes",
+                                                    "dv-69"
+                                                ],
+                                   "recentFiles":  [
+                                                       {
+                                                           "project":  "dv2-104-thang-mai-kinh",
+                                                           "name":  "00_Brief_Chuan_Hoa_Rev03.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "10/12 15:07",
+                                                           "status":  ""
+                                                       },
+                                                       {
+                                                           "project":  "dv-69-vinhomes",
+                                                           "name":  "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "08/12 21:35",
+                                                           "status":  ""
+                                                       },
+                                                       {
+                                                           "project":  "dv-69",
+                                                           "name":  "00_Brief_Chuan_Hoa.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "08/12 21:38",
+                                                           "status":  ""
+                                                       }
+                                                   ],
+                                   "latestUpdate":  "10/12/2026 15:07"
+                               },
+                      "hop-dong-phap-che":  {
+                                                "agentId":  "hop-dong-phap-che",
+                                                "fileCount":  11,
+                                                "projects":  [
+                                                                 "dv-69-vinhomes"
+                                                             ],
+                                                "recentFiles":  [
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "HD_Mau_02_Dien_Nuoc_Khoan_Tron_Goi.docx",
+                                                                        "ext":  "docx",
+                                                                        "updatedAt":  "09/12 22:24",
+                                                                        "status":  ""
+                                                                    },
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
+                                                                        "ext":  "docx",
+                                                                        "updatedAt":  "09/12 22:24",
+                                                                        "status":  ""
+                                                                    },
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "HD_Mau_02_To_Dien_Nuoc.md",
+                                                                        "ext":  "md",
+                                                                        "updatedAt":  "09/12 22:23",
+                                                                        "status":  ""
+                                                                    },
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
+                                                                        "ext":  "md",
+                                                                        "updatedAt":  "09/12 22:23",
+                                                                        "status":  ""
+                                                                    },
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "HD_Mau_02_To_Dien_Nuoc.docx",
+                                                                        "ext":  "docx",
+                                                                        "updatedAt":  "09/12 22:12",
+                                                                        "status":  ""
+                                                                    },
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
+                                                                        "ext":  "docx",
+                                                                        "updatedAt":  "09/12 22:12",
+                                                                        "status":  ""
+                                                                    }
+                                                                ],
+                                                "latestUpdate":  "09/12/2026 22:24"
+                                            },
+                      "thiet-ke-y-tuong":  {
+                                               "agentId":  "thiet-ke-y-tuong",
+                                               "fileCount":  18,
+                                               "projects":  [
+                                                                "dv2-104-thang-mai-kinh",
+                                                                "dv-69"
+                                                            ],
+                                               "recentFiles":  [
+                                                                   {
+                                                                       "project":  "dv2-104-thang-mai-kinh",
+                                                                       "name":  "01_Y_Tuong_Mat_Bang_Rev03.md",
+                                                                       "ext":  "md",
+                                                                       "updatedAt":  "10/12 15:30",
+                                                                       "status":  ""
+                                                                   },
+                                                                   {
+                                                                       "project":  "dv-69",
+                                                                       "name":  "DV-69-ToiUu-Tang4.pdf",
+                                                                       "ext":  "pdf",
+                                                                       "updatedAt":  "08/12 22:28",
+                                                                       "status":  ""
+                                                                   },
+                                                                   {
+                                                                       "project":  "dv-69",
+                                                                       "name":  "DV-69-PhuongAn-ToiUu.dwg",
+                                                                       "ext":  "dwg",
+                                                                       "updatedAt":  "08/12 22:28",
+                                                                       "status":  ""
+                                                                   },
+                                                                   {
+                                                                       "project":  "dv-69",
+                                                                       "name":  "DV-69-ToiUu-Tang3.pdf",
+                                                                       "ext":  "pdf",
+                                                                       "updatedAt":  "08/12 22:28",
+                                                                       "status":  ""
+                                                                   },
+                                                                   {
+                                                                       "project":  "dv-69",
+                                                                       "name":  "DV-69-ToiUu-Tang2.pdf",
+                                                                       "ext":  "pdf",
+                                                                       "updatedAt":  "08/12 22:28",
+                                                                       "status":  ""
+                                                                   },
+                                                                   {
+                                                                       "project":  "dv-69",
+                                                                       "name":  "DV-69-ToiUu-Tang1.pdf",
+                                                                       "ext":  "pdf",
+                                                                       "updatedAt":  "08/12 22:28",
+                                                                       "status":  ""
+                                                                   }
+                                                               ],
+                                               "latestUpdate":  "10/12/2026 15:30"
+                                           },
+                      "noi-nghiep-boc-khoi-luong":  {
+                                                        "agentId":  "noi-nghiep-boc-khoi-luong",
+                                                        "fileCount":  3,
+                                                        "projects":  [
+                                                                         "hg12a-49-vinhomes",
+                                                                         "dv-69-vinhomes"
+                                                                     ],
+                                                        "recentFiles":  [
+                                                                            {
+                                                                                "project":  "hg12a-49-vinhomes",
+                                                                                "name":  "04_Boc_Khoi_Luong_Moi_HG12A49.md",
+                                                                                "ext":  "md",
+                                                                                "updatedAt":  "09/12 22:20",
+                                                                                "status":  ""
+                                                                            },
+                                                                            {
+                                                                                "project":  "dv-69-vinhomes",
+                                                                                "name":  "BOQ_DV-69_NoiNghiep.xlsx",
+                                                                                "ext":  "xlsx",
+                                                                                "updatedAt":  "08/12 21:45",
+                                                                                "status":  ""
+                                                                            },
+                                                                            {
+                                                                                "project":  "dv-69-vinhomes",
+                                                                                "name":  "01_BOQ_Noi_Nghiep_DV69.md",
+                                                                                "ext":  "md",
+                                                                                "updatedAt":  "08/12 21:39",
+                                                                                "status":  ""
+                                                                            }
+                                                                        ],
+                                                        "latestUpdate":  "09/12/2026 22:20"
+                                                    },
+                      "thiet-ke-trien-khai":  {
+                                                  "agentId":  "thiet-ke-trien-khai",
+                                                  "fileCount":  1,
+                                                  "projects":  [
+                                                                   "dv2-104-thang-mai-kinh"
+                                                               ],
+                                                  "recentFiles":  [
+                                                                      {
+                                                                          "project":  "dv2-104-thang-mai-kinh",
+                                                                          "name":  "02_Ho_So_Ban_Ve_Rev03.md",
+                                                                          "ext":  "md",
+                                                                          "updatedAt":  "10/12 15:30",
+                                                                          "status":  ""
+                                                                      }
+                                                                  ],
+                                                  "latestUpdate":  "10/12/2026 15:30"
+                                              }
+                  },
+    "remoteCommands":  [
+                           {
+                               "id":  "cmd-1796887358409",
+                               "ts":  1796887358409,
+                               "time":  "10/12/2026 14:22",
+                               "projectId":  "all",
+                               "agentId":  "kobe",
+                               "agentName":  "Trợ lý Kobe — Điều phối TK \u0026 BOQ",
+                               "task":  "Kobe ơi, chuẩn hóa Brief đầu vào và chạy quy trình 5 bước (Thiết kế → Cổng 1 → BOQ → Cổng 2) cho dự án mới.",
+                               "status":  "QUEUED",
+                               "syncedToGitHub":  true
+                           },
+                           {
+                               "id":  "cmd-1796887201781",
+                               "ts":  1796887201781,
+                               "time":  "10/12/2026 14:20",
+                               "projectId":  "all",
+                               "agentId":  "kobe",
+                               "agentName":  "Trợ lý Kobe — Điều phối TK \u0026 BOQ",
+                               "task":  "Kobe hãy lập kế hoạch tiếp cận khách hàng cho công ty tại 2 dự ám vinhomes Dương kinh và vinhomes Vũ Yên nhé",
+                               "status":  "QUEUED",
+                               "syncedToGitHub":  true
+                           },
+                           {
+                               "id":  "cmd-1796887355430",
+                               "ts":  1796887355430,
+                               "time":  "10/12/2026 14:22",
+                               "projectId":  "all",
+                               "agentId":  "kobe",
+                               "agentName":  "Trợ lý Kobe — Điều phối TK \u0026 BOQ",
+                               "task":  "Lên kế hoạch tiếp cận khách hàng tại dự án Vinhomes Vũ yên và dương kinh",
+                               "status":  "QUEUED",
+                               "syncedToGitHub":  true
+                           }
+                       ]
 }
