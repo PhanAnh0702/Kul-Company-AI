@@ -3,8 +3,8 @@
   "company": "Kul Company AI — BĐHP Design & Build",
   "officeAddress": "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
   "repo": "PhanAnh0702/Kul-Company-AI",
-  "syncedAt": "11/12/2026 08:43",
-  "syncedIso": "2026-12-11T01:43:31.882Z",
+  "syncedAt": "11/12/2026 08:44",
+  "syncedIso": "2026-12-11T01:44:42.795Z",
   "summary": {
     "totalProjects": 6,
     "totalFiles": 65,
@@ -1013,6 +1013,17 @@
     }
   },
   "remoteCommands": [
+    {
+      "id": "cmd-1796887358409",
+      "ts": 1796887358409,
+      "time": "10/12/2026 14:22",
+      "projectId": "all",
+      "agentId": "kobe",
+      "agentName": "Trợ lý Kobe — Điều phối TK & BOQ",
+      "task": "Kobe ơi, chuẩn hóa Brief đầu vào và chạy quy trình 5 bước (Thiết kế → Cổng 1 → BOQ → Cổng 2) cho dự án mới.",
+      "status": "QUEUED",
+      "syncedToGitHub": true
+    },
     {
       "id": "cmd-1796887201781",
       "ts": 1796887201781,
