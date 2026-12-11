@@ -3,15 +3,48 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "11/12/2026 18:41:30",
-    "syncedIso":  "2026-12-11T18:41:30.6244455+07:00",
+    "syncedAt":  "11/12/2026 18:46:29",
+    "syncedIso":  "2026-12-11T18:46:29.8058401+07:00",
     "summary":  {
-                    "totalProjects":  8,
-                    "totalFiles":  74,
+                    "totalProjects":  9,
+                    "totalFiles":  76,
                     "approvedGates":  5,
                     "activeAgents":  10
                 },
     "projects":  [
+                     {
+                         "id":  "nha-lien-ke-5x12m9-4tang",
+                         "name":  "nha-lien-ke-5x12m9-4tang",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  2,
+                         "updatedAt":  "11/12/2026 18:45",
+                         "agents":  [
+                                        "kobe",
+                                        "giam-doc-du-an"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "00_Brief_Chuan_Hoa.md",
+                                           "ext":  "md",
+                                           "sizeKB":  31.4,
+                                           "updatedAt":  "11/12/2026 18:45",
+                                           "agentId":  "kobe",
+                                           "status":  "APPROVED"
+                                       },
+                                       {
+                                           "name":  "00_Du_Lieu_Mat_Bang_Goc.md",
+                                           "ext":  "md",
+                                           "sizeKB":  8.3,
+                                           "updatedAt":  "11/12/2026 18:42",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
                      {
                          "id":  "chien-dich-vu-yen-duong-kinh-bdhp",
                          "name":  "chien-dich-vu-yen-duong-kinh-bdhp",
@@ -884,8 +917,9 @@
                                          },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  17,
+                                             "fileCount":  18,
                                              "projects":  [
+                                                              "nha-lien-ke-5x12m9-4tang",
                                                               "chien-dich-vu-yen-duong-kinh-bdhp",
                                                               "_standards",
                                                               "dv2-104-thang-mai-kinh",
@@ -894,6 +928,13 @@
                                                               "hg-142-vinhomes-royal-island"
                                                           ],
                                              "recentFiles":  [
+                                                                 {
+                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
+                                                                     "name":  "00_Du_Lieu_Mat_Bang_Goc.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 18:42",
+                                                                     "status":  ""
+                                                                 },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
@@ -928,34 +969,51 @@
                                                                      "ext":  "pdf",
                                                                      "updatedAt":  "11/12 13:03",
                                                                      "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104_Rev03.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 13:02",
-                                                                     "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 18:39"
+                                             "latestUpdate":  "11/12/2026 18:42"
                                          },
-                      "thiet-ke-trien-khai":  {
-                                                  "agentId":  "thiet-ke-trien-khai",
-                                                  "fileCount":  1,
-                                                  "projects":  [
-                                                                   "dv2-104-thang-mai-kinh"
-                                                               ],
-                                                  "recentFiles":  [
-                                                                      {
-                                                                          "project":  "dv2-104-thang-mai-kinh",
-                                                                          "name":  "02_Ho_So_Ban_Ve_Rev03.md",
-                                                                          "ext":  "md",
-                                                                          "updatedAt":  "11/12 11:53",
-                                                                          "status":  ""
-                                                                      }
-                                                                  ],
-                                                  "latestUpdate":  "11/12/2026 11:53"
-                                              },
+                      "kobe":  {
+                                   "agentId":  "kobe",
+                                   "fileCount":  4,
+                                   "projects":  [
+                                                    "nha-lien-ke-5x12m9-4tang",
+                                                    "dv2-104-thang-mai-kinh",
+                                                    "dv-69-vinhomes",
+                                                    "dv-69"
+                                                ],
+                                   "recentFiles":  [
+                                                       {
+                                                           "project":  "nha-lien-ke-5x12m9-4tang",
+                                                           "name":  "00_Brief_Chuan_Hoa.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "11/12 18:45",
+                                                           "status":  "APPROVED"
+                                                       },
+                                                       {
+                                                           "project":  "dv2-104-thang-mai-kinh",
+                                                           "name":  "00_Brief_Chuan_Hoa_Rev03.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "10/12 15:07",
+                                                           "status":  ""
+                                                       },
+                                                       {
+                                                           "project":  "dv-69-vinhomes",
+                                                           "name":  "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "08/12 21:35",
+                                                           "status":  ""
+                                                       },
+                                                       {
+                                                           "project":  "dv-69",
+                                                           "name":  "00_Brief_Chuan_Hoa.md",
+                                                           "ext":  "md",
+                                                           "updatedAt":  "08/12 21:38",
+                                                           "status":  ""
+                                                       }
+                                                   ],
+                                   "latestUpdate":  "11/12/2026 18:45"
+                               },
                       "hop-dong-phap-che":  {
                                                 "agentId":  "hop-dong-phap-che",
                                                 "fileCount":  11,
@@ -1061,6 +1119,23 @@
                                                                ],
                                                "latestUpdate":  "11/12/2026 11:52"
                                            },
+                      "thiet-ke-trien-khai":  {
+                                                  "agentId":  "thiet-ke-trien-khai",
+                                                  "fileCount":  1,
+                                                  "projects":  [
+                                                                   "dv2-104-thang-mai-kinh"
+                                                               ],
+                                                  "recentFiles":  [
+                                                                      {
+                                                                          "project":  "dv2-104-thang-mai-kinh",
+                                                                          "name":  "02_Ho_So_Ban_Ve_Rev03.md",
+                                                                          "ext":  "md",
+                                                                          "updatedAt":  "11/12 11:53",
+                                                                          "status":  ""
+                                                                      }
+                                                                  ],
+                                                  "latestUpdate":  "11/12/2026 11:53"
+                                              },
                       "noi-nghiep-boc-khoi-luong":  {
                                                         "agentId":  "noi-nghiep-boc-khoi-luong",
                                                         "fileCount":  3,
@@ -1093,39 +1168,6 @@
                                                                         ],
                                                         "latestUpdate":  "09/12/2026 22:20"
                                                     },
-                      "kobe":  {
-                                   "agentId":  "kobe",
-                                   "fileCount":  3,
-                                   "projects":  [
-                                                    "dv2-104-thang-mai-kinh",
-                                                    "dv-69-vinhomes",
-                                                    "dv-69"
-                                                ],
-                                   "recentFiles":  [
-                                                       {
-                                                           "project":  "dv2-104-thang-mai-kinh",
-                                                           "name":  "00_Brief_Chuan_Hoa_Rev03.md",
-                                                           "ext":  "md",
-                                                           "updatedAt":  "10/12 15:07",
-                                                           "status":  ""
-                                                       },
-                                                       {
-                                                           "project":  "dv-69-vinhomes",
-                                                           "name":  "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
-                                                           "ext":  "md",
-                                                           "updatedAt":  "08/12 21:35",
-                                                           "status":  ""
-                                                       },
-                                                       {
-                                                           "project":  "dv-69",
-                                                           "name":  "00_Brief_Chuan_Hoa.md",
-                                                           "ext":  "md",
-                                                           "updatedAt":  "08/12 21:38",
-                                                           "status":  ""
-                                                       }
-                                                   ],
-                                   "latestUpdate":  "10/12/2026 15:07"
-                               },
                       "truong-phong-thiet-ke":  {
                                                     "agentId":  "truong-phong-thiet-ke",
                                                     "fileCount":  2,
