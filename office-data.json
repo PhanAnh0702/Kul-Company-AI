@@ -3,11 +3,11 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "11/12/2026 18:51:30",
-    "syncedIso":  "2026-12-11T18:51:30.3036973+07:00",
+    "syncedAt":  "11/12/2026 18:56:30",
+    "syncedIso":  "2026-12-11T18:56:30.1228079+07:00",
     "summary":  {
                     "totalProjects":  9,
-                    "totalFiles":  77,
+                    "totalFiles":  78,
                     "approvedGates":  5,
                     "activeAgents":  10
                 },
@@ -20,14 +20,22 @@
                          "stageLabel":  "Đang triển khai",
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
-                         "fileCount":  3,
-                         "updatedAt":  "11/12/2026 18:47",
+                         "fileCount":  4,
+                         "updatedAt":  "11/12/2026 18:54",
                          "agents":  [
+                                        "giam-doc-du-an",
                                         "thiet-ke-y-tuong",
-                                        "kobe",
-                                        "giam-doc-du-an"
+                                        "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "02a_Ho_So_Kien_Truc_Hoan_Thien.md",
+                                           "ext":  "md",
+                                           "sizeKB":  66.5,
+                                           "updatedAt":  "11/12/2026 18:54",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "01_Y_Tuong_Mat_Bang.md",
                                            "ext":  "md",
@@ -926,7 +934,7 @@
                                          },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  18,
+                                             "fileCount":  19,
                                              "projects":  [
                                                               "nha-lien-ke-5x12m9-4tang",
                                                               "chien-dich-vu-yen-duong-kinh-bdhp",
@@ -937,6 +945,13 @@
                                                               "hg-142-vinhomes-royal-island"
                                                           ],
                                              "recentFiles":  [
+                                                                 {
+                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
+                                                                     "name":  "02a_Ho_So_Kien_Truc_Hoan_Thien.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 18:54",
+                                                                     "status":  ""
+                                                                 },
                                                                  {
                                                                      "project":  "nha-lien-ke-5x12m9-4tang",
                                                                      "name":  "00_Du_Lieu_Mat_Bang_Goc.md",
@@ -971,16 +986,9 @@
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 13:31",
                                                                      "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 13:03",
-                                                                     "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 18:42"
+                                             "latestUpdate":  "11/12/2026 18:54"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
