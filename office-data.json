@@ -3,11 +3,11 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "11/12/2026 18:46:29",
-    "syncedIso":  "2026-12-11T18:46:29.8058401+07:00",
+    "syncedAt":  "11/12/2026 18:51:30",
+    "syncedIso":  "2026-12-11T18:51:30.3036973+07:00",
     "summary":  {
                     "totalProjects":  9,
-                    "totalFiles":  76,
+                    "totalFiles":  77,
                     "approvedGates":  5,
                     "activeAgents":  10
                 },
@@ -20,13 +20,22 @@
                          "stageLabel":  "Đang triển khai",
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
-                         "fileCount":  2,
-                         "updatedAt":  "11/12/2026 18:45",
+                         "fileCount":  3,
+                         "updatedAt":  "11/12/2026 18:47",
                          "agents":  [
+                                        "thiet-ke-y-tuong",
                                         "kobe",
                                         "giam-doc-du-an"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "01_Y_Tuong_Mat_Bang.md",
+                                           "ext":  "md",
+                                           "sizeKB":  46.2,
+                                           "updatedAt":  "11/12/2026 18:47",
+                                           "agentId":  "thiet-ke-y-tuong",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "00_Brief_Chuan_Hoa.md",
                                            "ext":  "md",
@@ -1068,12 +1077,20 @@
                                             },
                       "thiet-ke-y-tuong":  {
                                                "agentId":  "thiet-ke-y-tuong",
-                                               "fileCount":  18,
+                                               "fileCount":  19,
                                                "projects":  [
+                                                                "nha-lien-ke-5x12m9-4tang",
                                                                 "dv2-104-thang-mai-kinh",
                                                                 "dv-69"
                                                             ],
                                                "recentFiles":  [
+                                                                   {
+                                                                       "project":  "nha-lien-ke-5x12m9-4tang",
+                                                                       "name":  "01_Y_Tuong_Mat_Bang.md",
+                                                                       "ext":  "md",
+                                                                       "updatedAt":  "11/12 18:47",
+                                                                       "status":  ""
+                                                                   },
                                                                    {
                                                                        "project":  "dv2-104-thang-mai-kinh",
                                                                        "name":  "01_Y_Tuong_Mat_Bang_Rev03.md",
@@ -1108,34 +1125,10 @@
                                                                        "ext":  "pdf",
                                                                        "updatedAt":  "08/12 22:28",
                                                                        "status":  ""
-                                                                   },
-                                                                   {
-                                                                       "project":  "dv-69",
-                                                                       "name":  "DV-69-ToiUu-Tang1.pdf",
-                                                                       "ext":  "pdf",
-                                                                       "updatedAt":  "08/12 22:28",
-                                                                       "status":  ""
                                                                    }
                                                                ],
-                                               "latestUpdate":  "11/12/2026 11:52"
+                                               "latestUpdate":  "11/12/2026 18:47"
                                            },
-                      "thiet-ke-trien-khai":  {
-                                                  "agentId":  "thiet-ke-trien-khai",
-                                                  "fileCount":  1,
-                                                  "projects":  [
-                                                                   "dv2-104-thang-mai-kinh"
-                                                               ],
-                                                  "recentFiles":  [
-                                                                      {
-                                                                          "project":  "dv2-104-thang-mai-kinh",
-                                                                          "name":  "02_Ho_So_Ban_Ve_Rev03.md",
-                                                                          "ext":  "md",
-                                                                          "updatedAt":  "11/12 11:53",
-                                                                          "status":  ""
-                                                                      }
-                                                                  ],
-                                                  "latestUpdate":  "11/12/2026 11:53"
-                                              },
                       "noi-nghiep-boc-khoi-luong":  {
                                                         "agentId":  "noi-nghiep-boc-khoi-luong",
                                                         "fileCount":  3,
@@ -1168,6 +1161,23 @@
                                                                         ],
                                                         "latestUpdate":  "09/12/2026 22:20"
                                                     },
+                      "thiet-ke-trien-khai":  {
+                                                  "agentId":  "thiet-ke-trien-khai",
+                                                  "fileCount":  1,
+                                                  "projects":  [
+                                                                   "dv2-104-thang-mai-kinh"
+                                                               ],
+                                                  "recentFiles":  [
+                                                                      {
+                                                                          "project":  "dv2-104-thang-mai-kinh",
+                                                                          "name":  "02_Ho_So_Ban_Ve_Rev03.md",
+                                                                          "ext":  "md",
+                                                                          "updatedAt":  "11/12 11:53",
+                                                                          "status":  ""
+                                                                      }
+                                                                  ],
+                                                  "latestUpdate":  "11/12/2026 11:53"
+                                              },
                       "truong-phong-thiet-ke":  {
                                                     "agentId":  "truong-phong-thiet-ke",
                                                     "fileCount":  2,
