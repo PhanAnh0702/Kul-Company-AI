@@ -3,15 +3,40 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "11/12/2026 13:26:29",
-    "syncedIso":  "2026-12-11T13:26:29.9861794+07:00",
+    "syncedAt":  "11/12/2026 13:31:29",
+    "syncedIso":  "2026-12-11T13:31:29.8735508+07:00",
     "summary":  {
-                    "totalProjects":  7,
-                    "totalFiles":  70,
+                    "totalProjects":  8,
+                    "totalFiles":  73,
                     "approvedGates":  5,
                     "activeAgents":  10
                 },
     "projects":  [
+                     {
+                         "id":  "_standards",
+                         "name":  "_standards",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  1,
+                         "updatedAt":  "11/12/2026 13:31",
+                         "agents":  [
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "Chuan_Trinh_Bay_BVTC_BDHP_TLA498.md",
+                                           "ext":  "md",
+                                           "sizeKB":  16.5,
+                                           "updatedAt":  "11/12/2026 13:31",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       }
+                                   ]
+                     },
                      {
                          "id":  "chien-dich-vu-yen-duong-kinh-bdhp",
                          "name":  "chien-dich-vu-yen-duong-kinh-bdhp",
@@ -20,8 +45,8 @@
                          "stageLabel":  "Đang triển khai",
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
-                         "fileCount":  3,
-                         "updatedAt":  "11/12/2026 13:26",
+                         "fileCount":  5,
+                         "updatedAt":  "11/12/2026 13:31",
                          "agents":  [
                                         "giam-sat-qa-qc",
                                         "giam-doc-du-an",
@@ -31,9 +56,25 @@
                                        {
                                            "name":  "02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
                                            "ext":  "md",
-                                           "sizeKB":  18.7,
-                                           "updatedAt":  "11/12/2026 13:26",
+                                           "sizeKB":  18.5,
+                                           "updatedAt":  "11/12/2026 13:31",
                                            "agentId":  "giam-sat-qa-qc",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  23.7,
+                                           "updatedAt":  "11/12/2026 13:28",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  ""
+                                       },
+                                       {
+                                           "name":  "03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  19.7,
+                                           "updatedAt":  "11/12/2026 13:27",
+                                           "agentId":  "giam-doc-du-an",
                                            "status":  ""
                                        },
                                        {
@@ -813,7 +854,7 @@
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
                                                                      "ext":  "md",
-                                                                     "updatedAt":  "11/12 13:26",
+                                                                     "updatedAt":  "11/12 13:31",
                                                                      "status":  ""
                                                                  },
                                                                  {
@@ -831,18 +872,41 @@
                                                                      "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 13:26"
+                                             "latestUpdate":  "11/12/2026 13:31"
                                          },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  13,
+                                             "fileCount":  16,
                                              "projects":  [
+                                                              "_standards",
+                                                              "chien-dich-vu-yen-duong-kinh-bdhp",
                                                               "dv2-104-thang-mai-kinh",
                                                               "hg12a-49-vinhomes",
                                                               "dv-69",
                                                               "hg-142-vinhomes-royal-island"
                                                           ],
                                              "recentFiles":  [
+                                                                 {
+                                                                     "project":  "_standards",
+                                                                     "name":  "Chuan_Trinh_Bay_BVTC_BDHP_TLA498.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 13:31",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                                                                     "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 13:28",
+                                                                     "status":  ""
+                                                                 },
+                                                                 {
+                                                                     "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                                                                     "name":  "03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 13:27",
+                                                                     "status":  ""
+                                                                 },
                                                                  {
                                                                      "project":  "dv2-104-thang-mai-kinh",
                                                                      "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
@@ -863,30 +927,9 @@
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 11:52",
                                                                      "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 11:49",
-                                                                     "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "10/12 15:32",
-                                                                     "status":  ""
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
-                                                                     "ext":  "md",
-                                                                     "updatedAt":  "10/12 15:30",
-                                                                     "status":  ""
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 13:03"
+                                             "latestUpdate":  "11/12/2026 13:31"
                                          },
                       "thiet-ke-trien-khai":  {
                                                   "agentId":  "thiet-ke-trien-khai",
