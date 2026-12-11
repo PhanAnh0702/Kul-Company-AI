@@ -384,7 +384,7 @@ html, body {
 
 .chibi-agent {
   position: absolute;
-  transform: translate(-50%, -82%);
+  transform: translate(-50%, -68%);
   pointer-events: auto;
   cursor: pointer;
   display: flex;
@@ -399,7 +399,7 @@ html, body {
 
 .chibi-agent:hover {
   z-index: 45;
-  transform: translate(-50%, -88%) scale(1.13);
+  transform: translate(-50%, -74%) scale(1.14);
 }
 
 .chibi-agent.selected { z-index: 48; }
@@ -407,7 +407,7 @@ html, body {
 
 .chibi-figure-wrap {
   position: relative;
-  width: 44px;
+  width: 48px;
   height: 52px;
   display: flex;
   align-items: flex-end;
@@ -415,12 +415,26 @@ html, body {
 }
 
 .chibi-svg {
-  width: 42px;
+  width: 46px;
   height: 50px;
-  filter: drop-shadow(0 5px 5px rgba(15, 23, 42, 0.22));
-  animation: chibiIdle 3.1s ease-in-out infinite;
+  filter: drop-shadow(0 4px 5px rgba(15, 23, 42, 0.24));
+  animation: chibiIdle 3.2s ease-in-out infinite;
   animation-delay: var(--anim-delay, 0s);
   transform-origin: center bottom;
+}
+
+.chibi-hands {
+  animation: handsType 1.6s ease-in-out infinite;
+  animation-delay: var(--anim-delay, 0s);
+}
+
+.chibi-agent.busy .chibi-hands {
+  animation: handsType 0.38s ease-in-out infinite;
+}
+
+@keyframes handsType {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
 }
 
 .chibi-agent.busy .chibi-svg {
@@ -1148,7 +1162,7 @@ html, body {
   .brand-icon svg { width: 32px; height: 32px; }
   .brand-info h1 { font-size: 13px; }
   .live-chip { display: none; }
-  .glass-select { max-width: 195px; font-size: 11px; padding: 3px 6px; }
+  .glass-select { max-width: 195px; font-size: 11px; padding: 3px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .gate-mini-group { display: none; }
   .phase-mini-bar { display: none; }
   .glass-btn.primary-cta { padding: 7px 10px; font-size: 11.5px; }
