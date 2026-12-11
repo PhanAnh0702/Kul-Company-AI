@@ -2,8 +2,8 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kul Company AI — Văn Phòng Chibi 3D & Điều Hành Từ Xa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Kul Company AI — Luxury Minimalist Studio &amp; Remote Command</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
@@ -11,21 +11,15 @@
 </head>
 <body>
   <div class="world-shell">
-    <!-- FLOATING TOP GLASS HEADER -->
+    <!-- FLOATING FROSTED-GLASS TOP HEADER (LIGHT MINIMALIST) -->
     <header class="floating-topbar">
       <div class="brand-cluster">
         <div class="brand-icon" aria-hidden="true">
           <svg viewBox="0 0 36 36" fill="none">
-            <rect x="2" y="2" width="32" height="32" rx="10" fill="url(#kulGrad)" />
-            <path d="M10 25V14L18 9L26 14V25" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M14.5 25V18.5H21.5V25" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-            <defs>
-              <linearGradient id="kulGrad" x1="2" y1="2" x2="34" y2="34">
-                <stop stop-color="#3B82F6" />
-                <stop offset="0.55" stop-color="#8B5CF6" />
-                <stop offset="1" stop-color="#06B6D4" />
-              </linearGradient>
-            </defs>
+            <rect x="1.5" y="1.5" width="33" height="33" rx="10" fill="#0F172A" />
+            <path d="M10 25V14.2L18 9.2L26 14.2V25" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M14.5 25V18.5H21.5V25" stroke="#D97706" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="18" cy="14" r="1.5" fill="#D97706" />
           </svg>
         </div>
         <div class="brand-info">
@@ -38,7 +32,7 @@
           </div>
           <div class="project-row">
             <select id="projectSelect" class="glass-select" title="Chọn dự án thật đã đồng bộ từ Văn phòng AI">
-              <option value="all">🌐 Toàn bộ dự án thật</option>
+              <option value="all">Toàn bộ dự án thật</option>
             </select>
             <div class="gate-mini-group" id="projectGatePills"></div>
           </div>
@@ -46,7 +40,7 @@
       </div>
 
       <div class="topbar-right">
-        <div class="phase-mini-bar" id="phasePills">
+        <div class="phase-mini-bar" id="phasePills" role="tablist" aria-label="Lọc giai đoạn">
           <button class="phase-chip active" data-phase="all">Tất cả</button>
           <button class="phase-chip" data-phase="1">GĐ 1</button>
           <button class="phase-chip" data-phase="2">GĐ 2</button>
@@ -55,9 +49,9 @@
           <button class="phase-chip" data-phase="5">GĐ 5</button>
           <button class="phase-chip" data-phase="6">GĐ 6</button>
         </div>
-        <button class="glass-btn accent" id="btnToggleDrawer" title="Mở/Đóng bảng Giao việc & Hồ sơ thật">
-          <span>📋 Bảng Điều Hành</span>
-          <span class="pill-count" id="drawerFileBadge">51</span>
+        <button class="glass-btn primary-cta" id="btnToggleDrawer" title="Mở/Đóng Bảng Điều Hành & Hồ sơ thật">
+          <span class="cta-text">Điều Hành</span>
+          <span class="pill-count" id="drawerFileBadge">56</span>
         </button>
       </div>
     </header>
@@ -65,24 +59,17 @@
     <!-- LIVE MODE BANNER -->
     <div class="mode-banner hidden" id="simBanner"></div>
 
-    <!-- FULL-BLEED INTERACTIVE ISOMETRIC 3D CHIBI STAGE -->
+    <!-- FULL-BLEED INTERACTIVE 3D MINIMALIST STUDIO VIEWPORT -->
     <main class="iso-viewport" id="isoViewport">
       <div class="iso-stage" id="isoStage">
-        <!-- High-Res Stylized Isometric 3D Chibi Cutaway Office Diorama -->
-        <img src="office-diorama.jpg" alt="Văn phòng 3D Isometric Chibi Kul Company AI" class="diorama-img" draggable="false" />
+        <!-- High-Res Minimalist Luxury Glass Architectural Studio 3D Diorama -->
+        <img src="office-diorama.jpg" alt="Kul Company AI — Studio Kiến trúc Kính Sáng Tối Giản" class="diorama-img" draggable="false" />
 
-        <!-- Subtle Ambient Animated Street Scooters / Cars -->
-        <div class="street-life" aria-hidden="true">
-          <div class="street-vehicle v1">🛵</div>
-          <div class="street-vehicle v2">🚗</div>
-          <div class="street-vehicle v3">🛵</div>
-        </div>
-
-        <!-- Glowing Isometric Workflow SVG Overlay (Kobe 5 Steps / 6-Phase Sim) -->
+        <!-- Subtle Glowing Workflow SVG Overlay (Kobe 5 Steps / 6-Phase Sim) -->
         <svg class="iso-workflow-svg" id="workflowSvg" viewBox="0 0 1600 900" preserveAspectRatio="none">
           <defs>
-            <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
-              <feGaussianBlur stdDeviation="4" result="blur" />
+            <filter id="studioGlow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="3.5" result="blur" />
               <feMerge>
                 <feMergeNode in="blur" />
                 <feMergeNode in="SourceGraphic" />
@@ -92,49 +79,49 @@
           <g id="workflowLayer"></g>
         </svg>
 
-        <!-- Room Subtle Label Tags -->
+        <!-- Minimalist Architectural Room Labels -->
         <div class="room-tags-layer" id="roomTagsLayer">
-          <div class="room-tag" style="left: 41.5%; top: 15.5%;">🏢 Ban QLDA &amp; Kobe</div>
-          <div class="room-tag" style="left: 24.5%; top: 38.5%;">🛋️ Sảnh Tiếp Khách &amp; GPXD</div>
-          <div class="room-tag" style="left: 59.5%; top: 13.5%;">🎨 Design Studio</div>
-          <div class="room-tag gate-tag" style="left: 77.0%; top: 34.0%;">🔒 Cổng 1 · TP Thiết Kế</div>
-          <div class="room-tag" style="left: 51.0%; top: 43.0%;">🤝 War Room</div>
-          <div class="room-tag" style="left: 75.5%; top: 75.0%;">📊 Nội Nghiệp · Dự Toán · Công Trường</div>
-          <div class="room-tag" style="left: 45.5%; top: 84.5%;">☕ Coffee Lounge &amp; Quyết Toán</div>
+          <div class="room-tag" style="left: 38.0%; top: 22.0%;">01 · Executive &amp; Kobe</div>
+          <div class="room-tag" style="left: 22.5%; top: 43.0%;">02 · Reception &amp; Pháp Lý</div>
+          <div class="room-tag" style="left: 56.5%; top: 15.5%;">03 · Design Studio</div>
+          <div class="room-tag gate-tag" style="left: 81.5%; top: 38.5%;">🔒 Cổng 1 · TP Thiết Kế</div>
+          <div class="room-tag" style="left: 49.0%; top: 42.5%;">War Room</div>
+          <div class="room-tag" style="left: 73.5%; top: 77.5%;">04–06 · Nội Nghiệp · Dự Toán · Công Trường</div>
+          <div class="room-tag" style="left: 49.0%; top: 85.5%;">07 · Coffee Lounge &amp; Quyết Toán</div>
         </div>
 
         <!-- 18 Animated Full-Body Chibi Characters Layer -->
         <div class="chibi-layer" id="agentsLayer"></div>
 
-        <!-- Reference-Style Floating Dark Alert / Task Callout Cards (Synced from Real Projects!) -->
+        <!-- Minimalist Frosted-White Floating Status Callout Cards -->
         <div class="callouts-layer" id="calloutsLayer"></div>
       </div>
     </main>
 
-    <!-- FLOATING BOTTOM DARK CONTROL DOCK (Matching Reference Screenshot!) -->
+    <!-- FLOATING FROSTED-GLASS BOTTOM CONTROL DOCK -->
     <footer class="bottom-dock" aria-label="Thanh điều khiển văn phòng">
-      <button class="dock-btn active" id="btnHomeFit" title="Về góc nhìn toàn cảnh">
-        <span>🏠</span>
+      <button class="dock-btn active" id="btnHomeFit" title="Góc nhìn toàn cảnh">
+        <span class="dock-ico">⌂</span>
       </button>
-      <button class="dock-btn" id="btnToggleCallouts" title="Ẩn/Hiện thẻ thông báo nổi trên văn phòng">
-        <span>💬</span>
+      <button class="dock-btn" id="btnToggleCallouts" title="Ẩn/Hiện thẻ thông báo nổi">
+        <span class="dock-ico">💬</span>
       </button>
-      <button class="dock-btn" id="btnMeeting" title="Triệu tập 8 đầu mối họp tại Phòng Họp Kính">
-        <span>🤝</span>
+      <button class="dock-btn" id="btnMeeting" title="Triệu tập 8 đầu mối họp tại War Room">
+        <span class="dock-ico">🤝</span>
         <span class="dock-label" id="btnMeetingText">Họp</span>
       </button>
-      <button class="dock-btn" id="btnKobeMode" title="Hiển thị luồng Kobe 5 Bước & 2 Cổng phê duyệt">
-        <span>🔒</span>
+      <button class="dock-btn" id="btnKobeMode" title="Quy trình Kobe 5 Bước & 2 Cổng phê duyệt">
+        <span class="dock-ico">🔒</span>
         <span class="dock-label">Kobe 5B</span>
       </button>
-      <button class="dock-btn" id="btnSimulate" title="Chạy mô phỏng 6 Giai đoạn dự án">
-        <span>▶</span>
+      <button class="dock-btn" id="btnSimulate" title="Mô phỏng 6 Giai đoạn dự án">
+        <span class="dock-ico">▶</span>
         <span class="dock-label" id="btnSimulateText">6 GĐ</span>
       </button>
 
-      <div class="dock-divider"></div>
+      <div class="dock-divider hide-mobile"></div>
 
-      <div class="dock-zoom">
+      <div class="dock-zoom hide-mobile">
         <button class="dock-mini-btn" id="btnZoomOut" title="Thu nhỏ">−</button>
         <span class="dock-zoom-val" id="zoomLevel">100%</span>
         <button class="dock-mini-btn" id="btnZoomIn" title="Phóng to">+</button>
@@ -142,26 +129,27 @@
 
       <div class="dock-divider"></div>
 
-      <button class="dock-btn" id="btnSyncNow" title="Đồng bộ dữ liệu thật mới nhất từ GitHub">
-        <span id="syncSpinIcon">🔄</span>
+      <button class="dock-btn" id="btnSyncNow" title="Đồng bộ dữ liệu mới nhất từ GitHub">
+        <span class="dock-ico" id="syncSpinIcon">↻</span>
         <span class="dock-label">Đồng bộ</span>
       </button>
 
-      <button class="dock-walkin" id="btnWalkIn" title="Tham quan cận cảnh từng phòng ban trong văn phòng 3D">
+      <button class="dock-walkin" id="btnWalkIn" title="Tham quan cận cảnh từng phòng ban">
         <span>🚶</span>
         <span id="btnWalkInText">Walk in</span>
       </button>
     </footer>
 
-    <!-- SLIDE-OVER RIGHT CONTROL & REMOTE SYNC DRAWER -->
-    <aside class="control-drawer open" id="controlDrawer">
+    <!-- SLIDE-OVER RIGHT DRAWER (DESKTOP) / BOTTOM SHEET (MOBILE) -->
+    <aside class="control-drawer" id="controlDrawer" aria-label="Bảng điều hành dự án và giao việc từ xa">
+      <div class="mobile-sheet-handle" id="mobileSheetHandle" aria-hidden="true"><span></span></div>
       <div class="drawer-header">
         <div class="drawer-tabs">
-          <button class="drawer-tab active" data-tab="dispatch">🧑‍🎨 Giao việc</button>
-          <button class="drawer-tab" data-tab="files">📁 Hồ sơ (<span id="tabFilesCount">0</span>)</button>
-          <button class="drawer-tab" data-tab="remote">☁️ Từ xa (<span id="remoteQueueCount">0</span>)</button>
+          <button class="drawer-tab active" data-tab="dispatch">Giao việc</button>
+          <button class="drawer-tab" data-tab="files">Hồ sơ (<span id="tabFilesCount">0</span>)</button>
+          <button class="drawer-tab" data-tab="remote">Từ xa (<span id="remoteQueueCount">0</span>)</button>
         </div>
-        <button class="drawer-close" id="btnCloseDrawer" title="Thu gọn bảng để xem văn phòng toàn màn hình">✕</button>
+        <button class="drawer-close" id="btnCloseDrawer" title="Thu gọn bảng">✕</button>
       </div>
 
       <div class="drawer-body active" id="tabDispatch">
