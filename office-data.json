@@ -4,8 +4,8 @@
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
     "filesRepo":  "PhanAnh0702/Kul-Company-Files",
-    "syncedAt":  "12/12/2026 11:46:29",
-    "syncedIso":  "2026-12-12T11:46:29.2763698+07:00",
+    "syncedAt":  "12/12/2026 11:51:29",
+    "syncedIso":  "2026-12-12T11:51:29.9070795+07:00",
     "summary":  {
                     "totalProjects":  9,
                     "totalFiles":  83,
@@ -13,6 +13,105 @@
                     "activeAgents":  11
                 },
     "projects":  [
+                     {
+                         "id":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                         "name":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  8,
+                         "updatedAt":  "12/12/2026 11:48",
+                         "agents":  [
+                                        "noi-nghiep-boc-khoi-luong",
+                                        "giam-sat-qa-qc",
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  82,
+                                           "updatedAt":  "12/12/2026 11:48",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  934.6,
+                                           "updatedAt":  "12/12/2026 11:48",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  181.8,
+                                           "updatedAt":  "12/12/2026 11:47",
+                                           "agentId":  "giam-sat-qa-qc",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  159.7,
+                                           "updatedAt":  "12/12/2026 11:47",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  23.8,
+                                           "updatedAt":  "11/12/2026 14:20",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  19.8,
+                                           "updatedAt":  "11/12/2026 14:20",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  19.2,
+                                           "updatedAt":  "11/12/2026 14:20",
+                                           "agentId":  "giam-sat-qa-qc",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
+                                           "ext":  "md",
+                                           "sizeKB":  14.2,
+                                           "updatedAt":  "11/12/2026 14:20",
+                                           "agentId":  "giam-sat-qa-qc",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
+                                           "synced":  true
+                                       }
+                                   ]
+                     },
                      {
                          "id":  "nha-lien-ke-5x12m9-4tang",
                          "name":  "nha-lien-ke-5x12m9-4tang",
@@ -22,7 +121,7 @@
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
                          "fileCount":  7,
-                         "updatedAt":  "12/12/2026 11:39",
+                         "updatedAt":  "12/12/2026 11:47",
                          "agents":  [
                                         "giam-doc-du-an",
                                         "thiet-ke-trien-khai",
@@ -34,8 +133,8 @@
                                        {
                                            "name":  "BVTC_NhaLienKe_5x12m9_4Tang_BDHP.pdf",
                                            "ext":  "pdf",
-                                           "sizeKB":  1340.7,
-                                           "updatedAt":  "12/12/2026 11:39",
+                                           "sizeKB":  1340.2,
+                                           "updatedAt":  "12/12/2026 11:47",
                                            "agentId":  "giam-doc-du-an",
                                            "status":  "",
                                            "relPath":  "projects/nha-lien-ke-5x12m9-4tang/BVTC_NhaLienKe_5x12m9_4Tang_BDHP.pdf",
@@ -99,105 +198,6 @@
                                            "agentId":  "giam-doc-du-an",
                                            "status":  "",
                                            "relPath":  "projects/nha-lien-ke-5x12m9-4tang/00_Du_Lieu_Mat_Bang_Goc.md",
-                                           "synced":  true
-                                       }
-                                   ]
-                     },
-                     {
-                         "id":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                         "name":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                         "client":  "Dự án AI",
-                         "stage":  2,
-                         "stageLabel":  "Đang triển khai",
-                         "gate1":  "PENDING",
-                         "gate2":  "PENDING",
-                         "fileCount":  8,
-                         "updatedAt":  "12/12/2026 11:36",
-                         "agents":  [
-                                        "noi-nghiep-boc-khoi-luong",
-                                        "giam-doc-du-an",
-                                        "giam-sat-qa-qc",
-                                        "kobe"
-                                    ],
-                         "files":  [
-                                       {
-                                           "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  930.9,
-                                           "updatedAt":  "12/12/2026 11:36",
-                                           "agentId":  "noi-nghiep-boc-khoi-luong",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
-                                           "ext":  "xlsx",
-                                           "sizeKB":  81.6,
-                                           "updatedAt":  "12/12/2026 11:36",
-                                           "agentId":  "noi-nghiep-boc-khoi-luong",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  162.7,
-                                           "updatedAt":  "11/12/2026 18:39",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  181.8,
-                                           "updatedAt":  "11/12/2026 18:39",
-                                           "agentId":  "giam-sat-qa-qc",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
-                                           "ext":  "md",
-                                           "sizeKB":  23.8,
-                                           "updatedAt":  "11/12/2026 14:20",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
-                                           "ext":  "md",
-                                           "sizeKB":  19.8,
-                                           "updatedAt":  "11/12/2026 14:20",
-                                           "agentId":  "giam-doc-du-an",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
-                                           "ext":  "md",
-                                           "sizeKB":  19.2,
-                                           "updatedAt":  "11/12/2026 14:20",
-                                           "agentId":  "giam-sat-qa-qc",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
-                                           "ext":  "md",
-                                           "sizeKB":  14.2,
-                                           "updatedAt":  "11/12/2026 14:20",
-                                           "agentId":  "giam-sat-qa-qc",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
                                            "synced":  true
                                        }
                                    ]
@@ -1131,7 +1131,7 @@
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
                                                                      "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 18:39",
+                                                                     "updatedAt":  "12/12 11:47",
                                                                      "status":  "",
                                                                      "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
                                                                      "synced":  true
@@ -1155,7 +1155,7 @@
                                                                      "synced":  true
                                                                  }
                                                              ],
-                                             "latestUpdate":  "11/12/2026 18:39"
+                                             "latestUpdate":  "12/12/2026 11:47"
                                          },
                       "truong-phong-noi-nghiep":  {
                                                       "agentId":  "truong-phong-noi-nghiep",
@@ -1209,8 +1209,8 @@
                                              "agentId":  "giam-doc-du-an",
                                              "fileCount":  20,
                                              "projects":  [
-                                                              "nha-lien-ke-5x12m9-4tang",
                                                               "chien-dich-vu-yen-duong-kinh-bdhp",
+                                                              "nha-lien-ke-5x12m9-4tang",
                                                               "_standards",
                                                               "dv2-104-thang-mai-kinh",
                                                               "hg12a-49-vinhomes",
@@ -1219,37 +1219,10 @@
                                                           ],
                                              "recentFiles":  [
                                                                  {
-                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
-                                                                     "name":  "BVTC_NhaLienKe_5x12m9_4Tang_BDHP.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "12/12 11:39",
-                                                                     "status":  "",
-                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/BVTC_NhaLienKe_5x12m9_4Tang_BDHP.pdf",
-                                                                     "synced":  true
-                                                                 },
-                                                                 {
-                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
-                                                                     "name":  "02a_Ho_So_Kien_Truc_Hoan_Thien.md",
-                                                                     "ext":  "md",
-                                                                     "updatedAt":  "11/12 18:54",
-                                                                     "status":  "",
-                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02a_Ho_So_Kien_Truc_Hoan_Thien.md",
-                                                                     "synced":  true
-                                                                 },
-                                                                 {
-                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
-                                                                     "name":  "00_Du_Lieu_Mat_Bang_Goc.md",
-                                                                     "ext":  "md",
-                                                                     "updatedAt":  "11/12 18:42",
-                                                                     "status":  "",
-                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/00_Du_Lieu_Mat_Bang_Goc.md",
-                                                                     "synced":  true
-                                                                 },
-                                                                 {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
                                                                      "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 18:39",
+                                                                     "updatedAt":  "12/12 11:47",
                                                                      "status":  "",
                                                                      "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
                                                                      "synced":  true
@@ -1273,6 +1246,33 @@
                                                                      "synced":  true
                                                                  },
                                                                  {
+                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
+                                                                     "name":  "BVTC_NhaLienKe_5x12m9_4Tang_BDHP.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "12/12 11:47",
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/BVTC_NhaLienKe_5x12m9_4Tang_BDHP.pdf",
+                                                                     "synced":  true
+                                                                 },
+                                                                 {
+                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
+                                                                     "name":  "02a_Ho_So_Kien_Truc_Hoan_Thien.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 18:54",
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02a_Ho_So_Kien_Truc_Hoan_Thien.md",
+                                                                     "synced":  true
+                                                                 },
+                                                                 {
+                                                                     "project":  "nha-lien-ke-5x12m9-4tang",
+                                                                     "name":  "00_Du_Lieu_Mat_Bang_Goc.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "11/12 18:42",
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/00_Du_Lieu_Mat_Bang_Goc.md",
+                                                                     "synced":  true
+                                                                 },
+                                                                 {
                                                                      "project":  "_standards",
                                                                      "name":  "Chuan_Trinh_Bay_BVTC_BDHP_TLA498.md",
                                                                      "ext":  "md",
@@ -1291,7 +1291,7 @@
                                                                      "synced":  true
                                                                  }
                                                              ],
-                                             "latestUpdate":  "12/12/2026 11:39"
+                                             "latestUpdate":  "12/12/2026 11:47"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
@@ -1548,20 +1548,20 @@
                                                         "recentFiles":  [
                                                                             {
                                                                                 "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                                                                                "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
-                                                                                "ext":  "pdf",
-                                                                                "updatedAt":  "12/12 11:36",
+                                                                                "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
+                                                                                "ext":  "xlsx",
+                                                                                "updatedAt":  "12/12 11:48",
                                                                                 "status":  "",
-                                                                                "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                                                                "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
                                                                                 "synced":  true
                                                                             },
                                                                             {
                                                                                 "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                                                                                "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
-                                                                                "ext":  "xlsx",
-                                                                                "updatedAt":  "12/12 11:36",
+                                                                                "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                                                                "ext":  "pdf",
+                                                                                "updatedAt":  "12/12 11:48",
                                                                                 "status":  "",
-                                                                                "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
+                                                                                "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
                                                                                 "synced":  true
                                                                             },
                                                                             {
@@ -1592,7 +1592,7 @@
                                                                                 "synced":  true
                                                                             }
                                                                         ],
-                                                        "latestUpdate":  "12/12/2026 11:36"
+                                                        "latestUpdate":  "12/12/2026 11:48"
                                                     },
                       "thiet-ke-trien-khai":  {
                                                   "agentId":  "thiet-ke-trien-khai",
