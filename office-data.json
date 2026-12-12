@@ -3,11 +3,11 @@
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "12/12/2026 11:21:29",
-    "syncedIso":  "2026-12-12T11:21:29.0169625+07:00",
+    "syncedAt":  "12/12/2026 11:26:29",
+    "syncedIso":  "2026-12-12T11:26:29.3550350+07:00",
     "summary":  {
                     "totalProjects":  9,
-                    "totalFiles":  79,
+                    "totalFiles":  80,
                     "approvedGates":  5,
                     "activeAgents":  11
                 },
@@ -20,15 +20,24 @@
                          "stageLabel":  "Đang triển khai",
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
-                         "fileCount":  5,
-                         "updatedAt":  "11/12/2026 18:57",
+                         "fileCount":  6,
+                         "updatedAt":  "12/12/2026 11:26",
                          "agents":  [
+                                        "thiet-ke-trien-khai",
                                         "ky-su-ket-cau-mep",
                                         "giam-doc-du-an",
                                         "thiet-ke-y-tuong",
                                         "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "02_Ho_So_Ban_Ve.md",
+                                           "ext":  "md",
+                                           "sizeKB":  164.7,
+                                           "updatedAt":  "12/12/2026 11:26",
+                                           "agentId":  "thiet-ke-trien-khai",
+                                           "status":  ""
+                                       },
                                        {
                                            "name":  "02b_Ho_So_Ket_Cau_Va_MEP_Chi_Tiet.md",
                                            "ext":  "md",
@@ -1141,6 +1150,31 @@
                                                                ],
                                                "latestUpdate":  "11/12/2026 18:47"
                                            },
+                      "truong-phong-thiet-ke":  {
+                                                    "agentId":  "truong-phong-thiet-ke",
+                                                    "fileCount":  2,
+                                                    "projects":  [
+                                                                     "dv2-104-thang-mai-kinh",
+                                                                     "dv-69"
+                                                                 ],
+                                                    "recentFiles":  [
+                                                                        {
+                                                                            "project":  "dv2-104-thang-mai-kinh",
+                                                                            "name":  "03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
+                                                                            "ext":  "md",
+                                                                            "updatedAt":  "11/12 13:05",
+                                                                            "status":  "APPROVED"
+                                                                        },
+                                                                        {
+                                                                            "project":  "dv-69",
+                                                                            "name":  "01B_Kiem_Soat_Y_Tuong.md",
+                                                                            "ext":  "md",
+                                                                            "updatedAt":  "08/12 22:26",
+                                                                            "status":  "APPROVED"
+                                                                        }
+                                                                    ],
+                                                    "latestUpdate":  "11/12/2026 13:05"
+                                                },
                       "du-toan-bao-gia":  {
                                               "agentId":  "du-toan-bao-gia",
                                               "fileCount":  12,
@@ -1197,11 +1231,19 @@
                                           },
                       "thiet-ke-trien-khai":  {
                                                   "agentId":  "thiet-ke-trien-khai",
-                                                  "fileCount":  1,
+                                                  "fileCount":  2,
                                                   "projects":  [
+                                                                   "nha-lien-ke-5x12m9-4tang",
                                                                    "dv2-104-thang-mai-kinh"
                                                                ],
                                                   "recentFiles":  [
+                                                                      {
+                                                                          "project":  "nha-lien-ke-5x12m9-4tang",
+                                                                          "name":  "02_Ho_So_Ban_Ve.md",
+                                                                          "ext":  "md",
+                                                                          "updatedAt":  "12/12 11:26",
+                                                                          "status":  ""
+                                                                      },
                                                                       {
                                                                           "project":  "dv2-104-thang-mai-kinh",
                                                                           "name":  "02_Ho_So_Ban_Ve_Rev03.md",
@@ -1210,33 +1252,8 @@
                                                                           "status":  ""
                                                                       }
                                                                   ],
-                                                  "latestUpdate":  "11/12/2026 11:53"
-                                              },
-                      "truong-phong-thiet-ke":  {
-                                                    "agentId":  "truong-phong-thiet-ke",
-                                                    "fileCount":  2,
-                                                    "projects":  [
-                                                                     "dv2-104-thang-mai-kinh",
-                                                                     "dv-69"
-                                                                 ],
-                                                    "recentFiles":  [
-                                                                        {
-                                                                            "project":  "dv2-104-thang-mai-kinh",
-                                                                            "name":  "03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
-                                                                            "ext":  "md",
-                                                                            "updatedAt":  "11/12 13:05",
-                                                                            "status":  "APPROVED"
-                                                                        },
-                                                                        {
-                                                                            "project":  "dv-69",
-                                                                            "name":  "01B_Kiem_Soat_Y_Tuong.md",
-                                                                            "ext":  "md",
-                                                                            "updatedAt":  "08/12 22:26",
-                                                                            "status":  "APPROVED"
-                                                                        }
-                                                                    ],
-                                                    "latestUpdate":  "11/12/2026 13:05"
-                                                }
+                                                  "latestUpdate":  "12/12/2026 11:26"
+                                              }
                   },
     "remoteCommands":  [
                            {
