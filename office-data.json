@@ -1,10 +1,11 @@
 {
-    "schemaVersion":  2,
+    "schemaVersion":  3,
     "company":  "Kul Company AI — BĐHP Design \u0026 Build",
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
-    "syncedAt":  "12/12/2026 11:26:29",
-    "syncedIso":  "2026-12-12T11:26:29.3550350+07:00",
+    "filesRepo":  "PhanAnh0702/Kul-Company-Files",
+    "syncedAt":  "12/12/2026 11:31:31",
+    "syncedIso":  "2026-12-12T11:31:31.0676918+07:00",
     "summary":  {
                     "totalProjects":  9,
                     "totalFiles":  80,
@@ -36,7 +37,9 @@
                                            "sizeKB":  164.7,
                                            "updatedAt":  "12/12/2026 11:26",
                                            "agentId":  "thiet-ke-trien-khai",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02_Ho_So_Ban_Ve.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "02b_Ho_So_Ket_Cau_Va_MEP_Chi_Tiet.md",
@@ -44,7 +47,9 @@
                                            "sizeKB":  96.5,
                                            "updatedAt":  "11/12/2026 18:57",
                                            "agentId":  "ky-su-ket-cau-mep",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02b_Ho_So_Ket_Cau_Va_MEP_Chi_Tiet.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "02a_Ho_So_Kien_Truc_Hoan_Thien.md",
@@ -52,7 +57,9 @@
                                            "sizeKB":  66.5,
                                            "updatedAt":  "11/12/2026 18:54",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02a_Ho_So_Kien_Truc_Hoan_Thien.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "01_Y_Tuong_Mat_Bang.md",
@@ -60,7 +67,9 @@
                                            "sizeKB":  46.2,
                                            "updatedAt":  "11/12/2026 18:47",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/nha-lien-ke-5x12m9-4tang/01_Y_Tuong_Mat_Bang.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "00_Brief_Chuan_Hoa.md",
@@ -68,7 +77,9 @@
                                            "sizeKB":  31.4,
                                            "updatedAt":  "11/12/2026 18:45",
                                            "agentId":  "kobe",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/nha-lien-ke-5x12m9-4tang/00_Brief_Chuan_Hoa.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "00_Du_Lieu_Mat_Bang_Goc.md",
@@ -76,7 +87,9 @@
                                            "sizeKB":  8.3,
                                            "updatedAt":  "11/12/2026 18:42",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/nha-lien-ke-5x12m9-4tang/00_Du_Lieu_Mat_Bang_Goc.md",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -102,7 +115,9 @@
                                            "sizeKB":  162.7,
                                            "updatedAt":  "11/12/2026 18:39",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
@@ -110,7 +125,9 @@
                                            "sizeKB":  181.8,
                                            "updatedAt":  "11/12/2026 18:39",
                                            "agentId":  "giam-sat-qa-qc",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
@@ -118,7 +135,9 @@
                                            "sizeKB":  23.8,
                                            "updatedAt":  "11/12/2026 14:20",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
@@ -126,7 +145,9 @@
                                            "sizeKB":  19.8,
                                            "updatedAt":  "11/12/2026 14:20",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
@@ -134,7 +155,9 @@
                                            "sizeKB":  19.2,
                                            "updatedAt":  "11/12/2026 14:20",
                                            "agentId":  "giam-sat-qa-qc",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
@@ -142,7 +165,9 @@
                                            "sizeKB":  14.2,
                                            "updatedAt":  "11/12/2026 14:20",
                                            "agentId":  "giam-sat-qa-qc",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -167,7 +192,9 @@
                                            "sizeKB":  16.5,
                                            "updatedAt":  "11/12/2026 13:31",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/_standards/Chuan_Trinh_Bay_BVTC_BDHP_TLA498.md",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -195,7 +222,9 @@
                                            "sizeKB":  12.5,
                                            "updatedAt":  "11/12/2026 13:05",
                                            "agentId":  "truong-phong-thiet-ke",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
@@ -203,7 +232,9 @@
                                            "sizeKB":  298,
                                            "updatedAt":  "11/12/2026 13:03",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104_Rev03.pdf",
@@ -211,7 +242,9 @@
                                            "sizeKB":  417.3,
                                            "updatedAt":  "11/12/2026 13:02",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104_Rev03.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "02_Ho_So_Ban_Ve_Rev03.md",
@@ -219,7 +252,9 @@
                                            "sizeKB":  41.4,
                                            "updatedAt":  "11/12/2026 11:53",
                                            "agentId":  "thiet-ke-trien-khai",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/02_Ho_So_Ban_Ve_Rev03.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104_Rev03.md",
@@ -227,7 +262,9 @@
                                            "sizeKB":  10.7,
                                            "updatedAt":  "11/12/2026 11:52",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104_Rev03.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "01_Y_Tuong_Mat_Bang_Rev03.md",
@@ -235,7 +272,9 @@
                                            "sizeKB":  8.6,
                                            "updatedAt":  "11/12/2026 11:52",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/01_Y_Tuong_Mat_Bang_Rev03.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
@@ -243,7 +282,9 @@
                                            "sizeKB":  411.3,
                                            "updatedAt":  "11/12/2026 11:49",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
@@ -251,7 +292,9 @@
                                            "sizeKB":  544.4,
                                            "updatedAt":  "10/12/2026 15:32",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
@@ -259,7 +302,9 @@
                                            "sizeKB":  14.9,
                                            "updatedAt":  "10/12/2026 15:30",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "00_Brief_Chuan_Hoa_Rev03.md",
@@ -267,7 +312,9 @@
                                            "sizeKB":  7.5,
                                            "updatedAt":  "10/12/2026 15:07",
                                            "agentId":  "kobe",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv2-104-thang-mai-kinh/00_Brief_Chuan_Hoa_Rev03.md",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -295,7 +342,9 @@
                                            "sizeKB":  321,
                                            "updatedAt":  "10/12/2026 14:27",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg12a-49-vinhomes/Bang_KL_Moi_HG12A49.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
@@ -303,7 +352,9 @@
                                            "sizeKB":  402.9,
                                            "updatedAt":  "10/12/2026 14:27",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg12a-49-vinhomes/Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
@@ -311,7 +362,9 @@
                                            "sizeKB":  185.1,
                                            "updatedAt":  "10/12/2026 14:27",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg12a-49-vinhomes/8-GỘP-BÁO_GIÁ_HG12A-49-CAP_NHAT_KL.xlsx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
@@ -319,7 +372,9 @@
                                            "sizeKB":  3.9,
                                            "updatedAt":  "09/12/2026 22:20",
                                            "agentId":  "truong-phong-noi-nghiep",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/hg12a-49-vinhomes/05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "04_Boc_Khoi_Luong_Moi_HG12A49.md",
@@ -327,7 +382,9 @@
                                            "sizeKB":  26,
                                            "updatedAt":  "09/12/2026 22:20",
                                            "agentId":  "noi-nghiep-boc-khoi-luong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg12a-49-vinhomes/04_Boc_Khoi_Luong_Moi_HG12A49.md",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -354,7 +411,9 @@
                                            "sizeKB":  460,
                                            "updatedAt":  "09/12/2026 22:50",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_V3_BDHP_DV69_FULL.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
@@ -362,7 +421,9 @@
                                            "sizeKB":  214.9,
                                            "updatedAt":  "09/12/2026 22:50",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
@@ -370,7 +431,9 @@
                                            "sizeKB":  121.2,
                                            "updatedAt":  "09/12/2026 22:49",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
@@ -378,7 +441,9 @@
                                            "sizeKB":  124.8,
                                            "updatedAt":  "09/12/2026 22:49",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
@@ -386,7 +451,9 @@
                                            "sizeKB":  8.7,
                                            "updatedAt":  "09/12/2026 22:08",
                                            "agentId":  "truong-phong-noi-nghiep",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
@@ -394,7 +461,9 @@
                                            "sizeKB":  118.1,
                                            "updatedAt":  "09/12/2026 08:45",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_V2_BDHP_DV69.xlsx",
@@ -402,7 +471,9 @@
                                            "sizeKB":  101.9,
                                            "updatedAt":  "09/12/2026 08:45",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_V2_BDHP_DV69.xlsx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "BANG_SO_SANH_3_PHAN_KHUC_BDHP_DV69.pdf",
@@ -410,7 +481,9 @@
                                            "sizeKB":  117,
                                            "updatedAt":  "08/12/2026 23:05",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/BANG_SO_SANH_3_PHAN_KHUC_BDHP_DV69.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_BDHP_DV69.xlsx",
@@ -418,7 +491,9 @@
                                            "sizeKB":  98.6,
                                            "updatedAt":  "08/12/2026 23:05",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_BDHP_DV69.xlsx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
@@ -426,7 +501,9 @@
                                            "sizeKB":  23.3,
                                            "updatedAt":  "08/12/2026 22:55",
                                            "agentId":  "truong-phong-noi-nghiep",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "01_De_Xuat_Vat_Tu_Va_Don_Gia_3_Phan_Khuc_BDHP.md",
@@ -434,7 +511,9 @@
                                            "sizeKB":  53.7,
                                            "updatedAt":  "08/12/2026 22:51",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/mau-bao-gia-3-phan-khuc/01_De_Xuat_Vat_Tu_Va_Don_Gia_3_Phan_Khuc_BDHP.md",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -463,7 +542,9 @@
                                            "sizeKB":  13.6,
                                            "updatedAt":  "09/12/2026 22:24",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/HD_Mau_02_Dien_Nuoc_Khoan_Tron_Goi.docx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
@@ -471,7 +552,9 @@
                                            "sizeKB":  13.5,
                                            "updatedAt":  "09/12/2026 22:24",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "HD_Mau_02_To_Dien_Nuoc.md",
@@ -479,7 +562,9 @@
                                            "sizeKB":  18.9,
                                            "updatedAt":  "09/12/2026 22:23",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/HD_Mau_02_To_Dien_Nuoc.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
@@ -487,7 +572,9 @@
                                            "sizeKB":  18,
                                            "updatedAt":  "09/12/2026 22:23",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "HD_Mau_02_To_Dien_Nuoc.docx",
@@ -495,7 +582,9 @@
                                            "sizeKB":  22.6,
                                            "updatedAt":  "09/12/2026 22:12",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/HD_Mau_02_To_Dien_Nuoc.docx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
@@ -503,7 +592,9 @@
                                            "sizeKB":  23.4,
                                            "updatedAt":  "09/12/2026 22:12",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.docx",
@@ -511,7 +602,9 @@
                                            "sizeKB":  28,
                                            "updatedAt":  "09/12/2026 22:00",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.docx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.docx",
@@ -519,7 +612,9 @@
                                            "sizeKB":  17.7,
                                            "updatedAt":  "09/12/2026 22:00",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.docx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "BAO_GIA_HOAN_CHINH_DV-69_CDT.xlsx",
@@ -527,7 +622,9 @@
                                            "sizeKB":  95,
                                            "updatedAt":  "08/12/2026 22:25",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/BAO_GIA_HOAN_CHINH_DV-69_CDT.xlsx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "06_Du_Toan_Va_Bao_Gia_DV69.md",
@@ -535,7 +632,9 @@
                                            "sizeKB":  51.9,
                                            "updatedAt":  "08/12/2026 22:12",
                                            "agentId":  "du-toan-bao-gia",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/dv-69-vinhomes/06_Du_Toan_Va_Bao_Gia_DV69.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.md",
@@ -543,7 +642,9 @@
                                            "sizeKB":  48.7,
                                            "updatedAt":  "08/12/2026 21:49",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.md",
@@ -551,7 +652,9 @@
                                            "sizeKB":  29.1,
                                            "updatedAt":  "08/12/2026 21:48",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "03_Trich_Xuat_2_Mau_HD_To_Doi.md",
@@ -559,7 +662,9 @@
                                            "sizeKB":  8.2,
                                            "updatedAt":  "08/12/2026 21:46",
                                            "agentId":  "hop-dong-phap-che",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/03_Trich_Xuat_2_Mau_HD_To_Doi.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "BOQ_DV-69_NoiNghiep.xlsx",
@@ -567,7 +672,9 @@
                                            "sizeKB":  65.9,
                                            "updatedAt":  "08/12/2026 21:45",
                                            "agentId":  "noi-nghiep-boc-khoi-luong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/BOQ_DV-69_NoiNghiep.xlsx",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
@@ -575,7 +682,9 @@
                                            "sizeKB":  10.7,
                                            "updatedAt":  "08/12/2026 21:41",
                                            "agentId":  "truong-phong-noi-nghiep",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/dv-69-vinhomes/02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "01_BOQ_Noi_Nghiep_DV69.md",
@@ -583,7 +692,9 @@
                                            "sizeKB":  38,
                                            "updatedAt":  "08/12/2026 21:39",
                                            "agentId":  "noi-nghiep-boc-khoi-luong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/01_BOQ_Noi_Nghiep_DV69.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
@@ -591,7 +702,9 @@
                                            "sizeKB":  7.4,
                                            "updatedAt":  "08/12/2026 21:35",
                                            "agentId":  "kobe",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69-vinhomes/00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -618,7 +731,9 @@
                                            "sizeKB":  118.4,
                                            "updatedAt":  "08/12/2026 22:28",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-ToiUu-Tang4.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-PhuongAn-ToiUu.dwg",
@@ -626,7 +741,9 @@
                                            "sizeKB":  2661.6,
                                            "updatedAt":  "08/12/2026 22:28",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-PhuongAn-ToiUu.dwg",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-ToiUu-Tang3.pdf",
@@ -634,7 +751,9 @@
                                            "sizeKB":  112.9,
                                            "updatedAt":  "08/12/2026 22:28",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-ToiUu-Tang3.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-ToiUu-Tang2.pdf",
@@ -642,7 +761,9 @@
                                            "sizeKB":  113.3,
                                            "updatedAt":  "08/12/2026 22:28",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-ToiUu-Tang2.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-ToiUu-Tang1.pdf",
@@ -650,7 +771,9 @@
                                            "sizeKB":  104.4,
                                            "updatedAt":  "08/12/2026 22:28",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-ToiUu-Tang1.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-MatBang-ToiUu-TongHop.pdf",
@@ -658,7 +781,9 @@
                                            "sizeKB":  135.3,
                                            "updatedAt":  "08/12/2026 22:28",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-MatBang-ToiUu-TongHop.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "01B_Kiem_Soat_Y_Tuong.md",
@@ -666,7 +791,9 @@
                                            "sizeKB":  5.3,
                                            "updatedAt":  "08/12/2026 22:26",
                                            "agentId":  "truong-phong-thiet-ke",
-                                           "status":  "APPROVED"
+                                           "status":  "APPROVED",
+                                           "relPath":  "projects/dv-69/01B_Kiem_Soat_Y_Tuong.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "01_Y_Tuong_Mat_Bang.md",
@@ -674,7 +801,9 @@
                                            "sizeKB":  22.8,
                                            "updatedAt":  "08/12/2026 22:25",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/01_Y_Tuong_Mat_Bang.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-PA1-Tang4.pdf",
@@ -682,7 +811,9 @@
                                            "sizeKB":  122.1,
                                            "updatedAt":  "08/12/2026 21:55",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-PA1-Tang4.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-PhuongAn-PA1.dwg",
@@ -690,7 +821,9 @@
                                            "sizeKB":  2659.5,
                                            "updatedAt":  "08/12/2026 21:55",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-PhuongAn-PA1.dwg",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-PA1-Tang3.pdf",
@@ -698,7 +831,9 @@
                                            "sizeKB":  111.7,
                                            "updatedAt":  "08/12/2026 21:55",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-PA1-Tang3.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-PA1-Tang2.pdf",
@@ -706,7 +841,9 @@
                                            "sizeKB":  112.2,
                                            "updatedAt":  "08/12/2026 21:55",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-PA1-Tang2.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-PA1-Tang1.pdf",
@@ -714,7 +851,9 @@
                                            "sizeKB":  106.3,
                                            "updatedAt":  "08/12/2026 21:55",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-PA1-Tang1.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-MatBang-PA1-TongHop.pdf",
@@ -722,7 +861,9 @@
                                            "sizeKB":  140.3,
                                            "updatedAt":  "08/12/2026 21:55",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-MatBang-PA1-TongHop.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "DV-69-Clean.dwg",
@@ -730,7 +871,9 @@
                                            "sizeKB":  2480.8,
                                            "updatedAt":  "08/12/2026 21:52",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/DV-69-Clean.dwg",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "00_Brief_Chuan_Hoa.md",
@@ -738,7 +881,9 @@
                                            "sizeKB":  3.5,
                                            "updatedAt":  "08/12/2026 21:38",
                                            "agentId":  "kobe",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/00_Brief_Chuan_Hoa.md",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "clean_T4.pdf",
@@ -746,7 +891,9 @@
                                            "sizeKB":  92.9,
                                            "updatedAt":  "08/12/2026 21:37",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/clean_T4.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "clean_T3.pdf",
@@ -754,7 +901,9 @@
                                            "sizeKB":  89.1,
                                            "updatedAt":  "08/12/2026 21:37",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/clean_T3.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "clean_T2.pdf",
@@ -762,7 +911,9 @@
                                            "sizeKB":  90.2,
                                            "updatedAt":  "08/12/2026 21:37",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/clean_T2.pdf",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "clean_T1.pdf",
@@ -770,7 +921,9 @@
                                            "sizeKB":  83,
                                            "updatedAt":  "08/12/2026 21:37",
                                            "agentId":  "thiet-ke-y-tuong",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/dv-69/clean_T1.pdf",
+                                           "synced":  true
                                        }
                                    ]
                      },
@@ -795,7 +948,9 @@
                                            "sizeKB":  615.6,
                                            "updatedAt":  "10/12/2026 15:06",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg-142-vinhomes-royal-island/renders/01_Indochine_MasterBedroom_TongThe.jpg",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "03_Indochine_MasterBedroom_VachTV_LoiVaoWIC.jpg",
@@ -803,7 +958,9 @@
                                            "sizeKB":  633.2,
                                            "updatedAt":  "10/12/2026 15:06",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg-142-vinhomes-royal-island/renders/03_Indochine_MasterBedroom_VachTV_LoiVaoWIC.jpg",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "02_Indochine_MasterBedroom_BanCong_GocThuGian.jpg",
@@ -811,7 +968,9 @@
                                            "sizeKB":  751.6,
                                            "updatedAt":  "10/12/2026 15:06",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg-142-vinhomes-royal-island/renders/02_Indochine_MasterBedroom_BanCong_GocThuGian.jpg",
+                                           "synced":  true
                                        },
                                        {
                                            "name":  "Concept_PhongNgu_Indochine_Mau.md",
@@ -819,7 +978,9 @@
                                            "sizeKB":  29.3,
                                            "updatedAt":  "10/12/2026 15:05",
                                            "agentId":  "giam-doc-du-an",
-                                           "status":  ""
+                                           "status":  "",
+                                           "relPath":  "projects/hg-142-vinhomes-royal-island/Concept_PhongNgu_Indochine_Mau.md",
+                                           "synced":  true
                                        }
                                    ]
                      }
@@ -839,28 +1000,36 @@
                                                                               "name":  "05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
                                                                               "ext":  "md",
                                                                               "updatedAt":  "09/12 22:20",
-                                                                              "status":  "APPROVED"
+                                                                              "status":  "APPROVED",
+                                                                              "relPath":  "projects/hg12a-49-vinhomes/05_Bien_Ban_Kiem_Soat_KL_HG12A49.md",
+                                                                              "synced":  true
                                                                           },
                                                                           {
                                                                               "project":  "mau-bao-gia-3-phan-khuc",
                                                                               "name":  "03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
                                                                               "ext":  "md",
                                                                               "updatedAt":  "09/12 22:08",
-                                                                              "status":  "APPROVED"
+                                                                              "status":  "APPROVED",
+                                                                              "relPath":  "projects/mau-bao-gia-3-phan-khuc/03_Kiem_Soat_V3_Tai_Cau_Truc_BDHP.md",
+                                                                              "synced":  true
                                                                           },
                                                                           {
                                                                               "project":  "mau-bao-gia-3-phan-khuc",
                                                                               "name":  "02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
                                                                               "ext":  "md",
                                                                               "updatedAt":  "08/12 22:55",
-                                                                              "status":  "APPROVED"
+                                                                              "status":  "APPROVED",
+                                                                              "relPath":  "projects/mau-bao-gia-3-phan-khuc/02_Kiem_Soat_Dinh_Muc_3_Phan_Khuc_BDHP.md",
+                                                                              "synced":  true
                                                                           },
                                                                           {
                                                                               "project":  "dv-69-vinhomes",
                                                                               "name":  "02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
                                                                               "ext":  "md",
                                                                               "updatedAt":  "08/12 21:41",
-                                                                              "status":  "APPROVED"
+                                                                              "status":  "APPROVED",
+                                                                              "relPath":  "projects/dv-69-vinhomes/02_Bien_Ban_Kiem_Soat_TP_Noi_Nghiep.md",
+                                                                              "synced":  true
                                                                           }
                                                                       ],
                                                       "latestUpdate":  "09/12/2026 22:20"
@@ -877,7 +1046,9 @@
                                                                         "name":  "02b_Ho_So_Ket_Cau_Va_MEP_Chi_Tiet.md",
                                                                         "ext":  "md",
                                                                         "updatedAt":  "11/12 18:57",
-                                                                        "status":  ""
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02b_Ho_So_Ket_Cau_Va_MEP_Chi_Tiet.md",
+                                                                        "synced":  true
                                                                     }
                                                                 ],
                                                 "latestUpdate":  "11/12/2026 18:57"
@@ -894,21 +1065,27 @@
                                                                      "name":  "CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
                                                                      "ext":  "pdf",
                                                                      "updatedAt":  "11/12 18:39",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CHECKLIST_24_DIEM_NGHIEM_THU_NHA_THO_THIEN_HA_BDHP.pdf",
+                                                                     "synced":  true
                                                                  },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 14:20",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/02_SOP_Chien_Dich_Nghiem_Thu_0d_Thien_Ha_Va_Co_Che_Hop_Tac_BDHP.md",
+                                                                     "synced":  true
                                                                  },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 14:20",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/01_Checklist_24_Diem_Nghiem_Thu_Nha_Tho_Thien_Ha_BDHP.md",
+                                                                     "synced":  true
                                                                  }
                                                              ],
                                              "latestUpdate":  "11/12/2026 18:39"
@@ -931,42 +1108,72 @@
                                                                      "name":  "02a_Ho_So_Kien_Truc_Hoan_Thien.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 18:54",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02a_Ho_So_Kien_Truc_Hoan_Thien.md",
+                                                                     "synced":  true
                                                                  },
                                                                  {
                                                                      "project":  "nha-lien-ke-5x12m9-4tang",
                                                                      "name":  "00_Du_Lieu_Mat_Bang_Goc.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 18:42",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/nha-lien-ke-5x12m9-4tang/00_Du_Lieu_Mat_Bang_Goc.md",
+                                                                     "synced":  true
                                                                  },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
                                                                      "ext":  "pdf",
                                                                      "updatedAt":  "11/12 18:39",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
+                                                                     "synced":  true
                                                                  },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 14:20",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/04_Kich_Ban_Chot_Hen_3_Kenh_Va_Xu_Ly_7_Tu_Choi_Gia_BDHP.md",
+                                                                     "synced":  true
                                                                  },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 14:20",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/03_05_Kich_Ban_Video_Ngan_TikTok_Reels_BDHP.md",
+                                                                     "synced":  true
                                                                  },
                                                                  {
                                                                      "project":  "_standards",
                                                                      "name":  "Chuan_Trinh_Bay_BVTC_BDHP_TLA498.md",
                                                                      "ext":  "md",
                                                                      "updatedAt":  "11/12 13:31",
-                                                                     "status":  ""
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/_standards/Chuan_Trinh_Bay_BVTC_BDHP_TLA498.md",
+                                                                     "synced":  true
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "11/12 13:03",
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/dv2-104-thang-mai-kinh/DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
+                                                                     "synced":  true
+                                                                 },
+                                                                 {
+                                                                     "project":  "dv2-104-thang-mai-kinh",
+                                                                     "name":  "ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104_Rev03.pdf",
+                                                                     "ext":  "pdf",
+                                                                     "updatedAt":  "11/12 13:02",
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/dv2-104-thang-mai-kinh/ThuyetMinh_ThietKe_KetCau_ThangMaiKinh_DV2-104_Rev03.pdf",
+                                                                     "synced":  true
                                                                  }
                                                              ],
                                              "latestUpdate":  "11/12/2026 18:54"
@@ -986,28 +1193,36 @@
                                                            "name":  "00_Brief_Chuan_Hoa.md",
                                                            "ext":  "md",
                                                            "updatedAt":  "11/12 18:45",
-                                                           "status":  "APPROVED"
+                                                           "status":  "APPROVED",
+                                                           "relPath":  "projects/nha-lien-ke-5x12m9-4tang/00_Brief_Chuan_Hoa.md",
+                                                           "synced":  true
                                                        },
                                                        {
                                                            "project":  "dv2-104-thang-mai-kinh",
                                                            "name":  "00_Brief_Chuan_Hoa_Rev03.md",
                                                            "ext":  "md",
                                                            "updatedAt":  "10/12 15:07",
-                                                           "status":  ""
+                                                           "status":  "",
+                                                           "relPath":  "projects/dv2-104-thang-mai-kinh/00_Brief_Chuan_Hoa_Rev03.md",
+                                                           "synced":  true
                                                        },
                                                        {
                                                            "project":  "dv-69-vinhomes",
                                                            "name":  "00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
                                                            "ext":  "md",
                                                            "updatedAt":  "08/12 21:35",
-                                                           "status":  ""
+                                                           "status":  "",
+                                                           "relPath":  "projects/dv-69-vinhomes/00_Trich_Xuat_Thong_So_Ban_Ve_DV69.md",
+                                                           "synced":  true
                                                        },
                                                        {
                                                            "project":  "dv-69",
                                                            "name":  "00_Brief_Chuan_Hoa.md",
                                                            "ext":  "md",
                                                            "updatedAt":  "08/12 21:38",
-                                                           "status":  ""
+                                                           "status":  "",
+                                                           "relPath":  "projects/dv-69/00_Brief_Chuan_Hoa.md",
+                                                           "synced":  true
                                                        }
                                                    ],
                                    "latestUpdate":  "11/12/2026 18:45"
@@ -1024,42 +1239,72 @@
                                                                         "name":  "HD_Mau_02_Dien_Nuoc_Khoan_Tron_Goi.docx",
                                                                         "ext":  "docx",
                                                                         "updatedAt":  "09/12 22:24",
-                                                                        "status":  ""
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/HD_Mau_02_Dien_Nuoc_Khoan_Tron_Goi.docx",
+                                                                        "synced":  true
                                                                     },
                                                                     {
                                                                         "project":  "dv-69-vinhomes",
                                                                         "name":  "HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
                                                                         "ext":  "docx",
                                                                         "updatedAt":  "09/12 22:24",
-                                                                        "status":  ""
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/HD_Mau_01_Phan_Ne_Khoan_Tron_Goi.docx",
+                                                                        "synced":  true
                                                                     },
                                                                     {
                                                                         "project":  "dv-69-vinhomes",
                                                                         "name":  "HD_Mau_02_To_Dien_Nuoc.md",
                                                                         "ext":  "md",
                                                                         "updatedAt":  "09/12 22:23",
-                                                                        "status":  ""
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/HD_Mau_02_To_Dien_Nuoc.md",
+                                                                        "synced":  true
                                                                     },
                                                                     {
                                                                         "project":  "dv-69-vinhomes",
                                                                         "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
                                                                         "ext":  "md",
                                                                         "updatedAt":  "09/12 22:23",
-                                                                        "status":  ""
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/HD_Mau_01_To_Xay_Dung_Phan_Ne.md",
+                                                                        "synced":  true
                                                                     },
                                                                     {
                                                                         "project":  "dv-69-vinhomes",
                                                                         "name":  "HD_Mau_02_To_Dien_Nuoc.docx",
                                                                         "ext":  "docx",
                                                                         "updatedAt":  "09/12 22:12",
-                                                                        "status":  ""
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/HD_Mau_02_To_Dien_Nuoc.docx",
+                                                                        "synced":  true
                                                                     },
                                                                     {
                                                                         "project":  "dv-69-vinhomes",
                                                                         "name":  "HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
                                                                         "ext":  "docx",
                                                                         "updatedAt":  "09/12 22:12",
-                                                                        "status":  ""
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/HD_Mau_01_To_Xay_Dung_Phan_Ne.docx",
+                                                                        "synced":  true
+                                                                    },
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.docx",
+                                                                        "ext":  "docx",
+                                                                        "updatedAt":  "09/12 22:00",
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/05_Mau_Hop_Dong_Giao_Khoan_To_Doi_Chuan_BDHP.docx",
+                                                                        "synced":  true
+                                                                    },
+                                                                    {
+                                                                        "project":  "dv-69-vinhomes",
+                                                                        "name":  "04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.docx",
+                                                                        "ext":  "docx",
+                                                                        "updatedAt":  "09/12 22:00",
+                                                                        "status":  "",
+                                                                        "relPath":  "projects/dv-69-vinhomes/04_Ra_Soat_Phap_Che_Mau_HD_To_Doi.docx",
+                                                                        "synced":  true
                                                                     }
                                                                 ],
                                                 "latestUpdate":  "09/12/2026 22:24"
@@ -1077,21 +1322,27 @@
                                                                                 "name":  "04_Boc_Khoi_Luong_Moi_HG12A49.md",
                                                                                 "ext":  "md",
                                                                                 "updatedAt":  "09/12 22:20",
-                                                                                "status":  ""
+                                                                                "status":  "",
+                                                                                "relPath":  "projects/hg12a-49-vinhomes/04_Boc_Khoi_Luong_Moi_HG12A49.md",
+                                                                                "synced":  true
                                                                             },
                                                                             {
                                                                                 "project":  "dv-69-vinhomes",
                                                                                 "name":  "BOQ_DV-69_NoiNghiep.xlsx",
                                                                                 "ext":  "xlsx",
                                                                                 "updatedAt":  "08/12 21:45",
-                                                                                "status":  ""
+                                                                                "status":  "",
+                                                                                "relPath":  "projects/dv-69-vinhomes/BOQ_DV-69_NoiNghiep.xlsx",
+                                                                                "synced":  true
                                                                             },
                                                                             {
                                                                                 "project":  "dv-69-vinhomes",
                                                                                 "name":  "01_BOQ_Noi_Nghiep_DV69.md",
                                                                                 "ext":  "md",
                                                                                 "updatedAt":  "08/12 21:39",
-                                                                                "status":  ""
+                                                                                "status":  "",
+                                                                                "relPath":  "projects/dv-69-vinhomes/01_BOQ_Noi_Nghiep_DV69.md",
+                                                                                "synced":  true
                                                                             }
                                                                         ],
                                                         "latestUpdate":  "09/12/2026 22:20"
@@ -1110,42 +1361,72 @@
                                                                        "name":  "01_Y_Tuong_Mat_Bang.md",
                                                                        "ext":  "md",
                                                                        "updatedAt":  "11/12 18:47",
-                                                                       "status":  ""
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/nha-lien-ke-5x12m9-4tang/01_Y_Tuong_Mat_Bang.md",
+                                                                       "synced":  true
                                                                    },
                                                                    {
                                                                        "project":  "dv2-104-thang-mai-kinh",
                                                                        "name":  "01_Y_Tuong_Mat_Bang_Rev03.md",
                                                                        "ext":  "md",
                                                                        "updatedAt":  "11/12 11:52",
-                                                                       "status":  ""
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/dv2-104-thang-mai-kinh/01_Y_Tuong_Mat_Bang_Rev03.md",
+                                                                       "synced":  true
                                                                    },
                                                                    {
                                                                        "project":  "dv-69",
                                                                        "name":  "DV-69-ToiUu-Tang4.pdf",
                                                                        "ext":  "pdf",
                                                                        "updatedAt":  "08/12 22:28",
-                                                                       "status":  ""
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/dv-69/DV-69-ToiUu-Tang4.pdf",
+                                                                       "synced":  true
                                                                    },
                                                                    {
                                                                        "project":  "dv-69",
                                                                        "name":  "DV-69-PhuongAn-ToiUu.dwg",
                                                                        "ext":  "dwg",
                                                                        "updatedAt":  "08/12 22:28",
-                                                                       "status":  ""
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/dv-69/DV-69-PhuongAn-ToiUu.dwg",
+                                                                       "synced":  true
                                                                    },
                                                                    {
                                                                        "project":  "dv-69",
                                                                        "name":  "DV-69-ToiUu-Tang3.pdf",
                                                                        "ext":  "pdf",
                                                                        "updatedAt":  "08/12 22:28",
-                                                                       "status":  ""
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/dv-69/DV-69-ToiUu-Tang3.pdf",
+                                                                       "synced":  true
                                                                    },
                                                                    {
                                                                        "project":  "dv-69",
                                                                        "name":  "DV-69-ToiUu-Tang2.pdf",
                                                                        "ext":  "pdf",
                                                                        "updatedAt":  "08/12 22:28",
-                                                                       "status":  ""
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/dv-69/DV-69-ToiUu-Tang2.pdf",
+                                                                       "synced":  true
+                                                                   },
+                                                                   {
+                                                                       "project":  "dv-69",
+                                                                       "name":  "DV-69-ToiUu-Tang1.pdf",
+                                                                       "ext":  "pdf",
+                                                                       "updatedAt":  "08/12 22:28",
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/dv-69/DV-69-ToiUu-Tang1.pdf",
+                                                                       "synced":  true
+                                                                   },
+                                                                   {
+                                                                       "project":  "dv-69",
+                                                                       "name":  "DV-69-MatBang-ToiUu-TongHop.pdf",
+                                                                       "ext":  "pdf",
+                                                                       "updatedAt":  "08/12 22:28",
+                                                                       "status":  "",
+                                                                       "relPath":  "projects/dv-69/DV-69-MatBang-ToiUu-TongHop.pdf",
+                                                                       "synced":  true
                                                                    }
                                                                ],
                                                "latestUpdate":  "11/12/2026 18:47"
@@ -1163,14 +1444,18 @@
                                                                             "name":  "03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
                                                                             "ext":  "md",
                                                                             "updatedAt":  "11/12 13:05",
-                                                                            "status":  "APPROVED"
+                                                                            "status":  "APPROVED",
+                                                                            "relPath":  "projects/dv2-104-thang-mai-kinh/03_Bien_Ban_TP_Thiet_Ke_Rev03.md",
+                                                                            "synced":  true
                                                                         },
                                                                         {
                                                                             "project":  "dv-69",
                                                                             "name":  "01B_Kiem_Soat_Y_Tuong.md",
                                                                             "ext":  "md",
                                                                             "updatedAt":  "08/12 22:26",
-                                                                            "status":  "APPROVED"
+                                                                            "status":  "APPROVED",
+                                                                            "relPath":  "projects/dv-69/01B_Kiem_Soat_Y_Tuong.md",
+                                                                            "synced":  true
                                                                         }
                                                                     ],
                                                     "latestUpdate":  "11/12/2026 13:05"
@@ -1189,42 +1474,72 @@
                                                                       "name":  "Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
                                                                       "ext":  "pdf",
                                                                       "updatedAt":  "10/12 14:27",
-                                                                      "status":  ""
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/hg12a-49-vinhomes/Gop_Bao_Gia_So_Sanh_HG12A49.pdf",
+                                                                      "synced":  true
                                                                   },
                                                                   {
                                                                       "project":  "mau-bao-gia-3-phan-khuc",
                                                                       "name":  "MAU_BAO_GIA_CHUAN_V3_BDHP_DV69_FULL.pdf",
                                                                       "ext":  "pdf",
                                                                       "updatedAt":  "09/12 22:50",
-                                                                      "status":  ""
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_V3_BDHP_DV69_FULL.pdf",
+                                                                      "synced":  true
                                                                   },
                                                                   {
                                                                       "project":  "mau-bao-gia-3-phan-khuc",
                                                                       "name":  "BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
                                                                       "ext":  "pdf",
                                                                       "updatedAt":  "09/12 22:50",
-                                                                      "status":  ""
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/mau-bao-gia-3-phan-khuc/BANG_SO_SANH_3_PHAN_KHUC_V3_BDHP_DV69.pdf",
+                                                                      "synced":  true
                                                                   },
                                                                   {
                                                                       "project":  "mau-bao-gia-3-phan-khuc",
                                                                       "name":  "MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
                                                                       "ext":  "xlsx",
                                                                       "updatedAt":  "09/12 22:49",
-                                                                      "status":  ""
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_V3_BDHP_TEMPLATE_TRONG.xlsx",
+                                                                      "synced":  true
                                                                   },
                                                                   {
                                                                       "project":  "mau-bao-gia-3-phan-khuc",
                                                                       "name":  "MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
                                                                       "ext":  "xlsx",
                                                                       "updatedAt":  "09/12 22:49",
-                                                                      "status":  ""
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_V3_TAI_CAU_TRUC_BDHP_DV69.xlsx",
+                                                                      "synced":  true
                                                                   },
                                                                   {
                                                                       "project":  "mau-bao-gia-3-phan-khuc",
                                                                       "name":  "BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
                                                                       "ext":  "pdf",
                                                                       "updatedAt":  "09/12 08:45",
-                                                                      "status":  ""
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/mau-bao-gia-3-phan-khuc/BANG_SO_SANH_3_PHAN_KHUC_V2_BDHP_DV69.pdf",
+                                                                      "synced":  true
+                                                                  },
+                                                                  {
+                                                                      "project":  "mau-bao-gia-3-phan-khuc",
+                                                                      "name":  "MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_V2_BDHP_DV69.xlsx",
+                                                                      "ext":  "xlsx",
+                                                                      "updatedAt":  "09/12 08:45",
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/mau-bao-gia-3-phan-khuc/MAU_BAO_GIA_CHUAN_3_PHAN_KHUC_V2_BDHP_DV69.xlsx",
+                                                                      "synced":  true
+                                                                  },
+                                                                  {
+                                                                      "project":  "mau-bao-gia-3-phan-khuc",
+                                                                      "name":  "BANG_SO_SANH_3_PHAN_KHUC_BDHP_DV69.pdf",
+                                                                      "ext":  "pdf",
+                                                                      "updatedAt":  "08/12 23:05",
+                                                                      "status":  "",
+                                                                      "relPath":  "projects/mau-bao-gia-3-phan-khuc/BANG_SO_SANH_3_PHAN_KHUC_BDHP_DV69.pdf",
+                                                                      "synced":  true
                                                                   }
                                                               ],
                                               "latestUpdate":  "10/12/2026 14:27"
@@ -1242,14 +1557,18 @@
                                                                           "name":  "02_Ho_So_Ban_Ve.md",
                                                                           "ext":  "md",
                                                                           "updatedAt":  "12/12 11:26",
-                                                                          "status":  ""
+                                                                          "status":  "",
+                                                                          "relPath":  "projects/nha-lien-ke-5x12m9-4tang/02_Ho_So_Ban_Ve.md",
+                                                                          "synced":  true
                                                                       },
                                                                       {
                                                                           "project":  "dv2-104-thang-mai-kinh",
                                                                           "name":  "02_Ho_So_Ban_Ve_Rev03.md",
                                                                           "ext":  "md",
                                                                           "updatedAt":  "11/12 11:53",
-                                                                          "status":  ""
+                                                                          "status":  "",
+                                                                          "relPath":  "projects/dv2-104-thang-mai-kinh/02_Ho_So_Ban_Ve_Rev03.md",
+                                                                          "synced":  true
                                                                       }
                                                                   ],
                                                   "latestUpdate":  "12/12/2026 11:26"
