@@ -4,8 +4,8 @@
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
     "filesRepo":  "PhanAnh0702/Kul-Company-Files",
-    "syncedAt":  "12/12/2026 11:51:29",
-    "syncedIso":  "2026-12-12T11:51:29.9070795+07:00",
+    "syncedAt":  "12/12/2026 11:56:30",
+    "syncedIso":  "2026-12-12T11:56:30.8270488+07:00",
     "summary":  {
                     "totalProjects":  9,
                     "totalFiles":  83,
@@ -22,7 +22,7 @@
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
                          "fileCount":  8,
-                         "updatedAt":  "12/12/2026 11:48",
+                         "updatedAt":  "12/12/2026 11:53",
                          "agents":  [
                                         "noi-nghiep-boc-khoi-luong",
                                         "giam-sat-qa-qc",
@@ -31,6 +31,16 @@
                                     ],
                          "files":  [
                                        {
+                                           "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                           "ext":  "pdf",
+                                           "sizeKB":  933.7,
+                                           "updatedAt":  "12/12/2026 11:53",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  "",
+                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                           "synced":  true
+                                       },
+                                       {
                                            "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
                                            "ext":  "xlsx",
                                            "sizeKB":  82,
@@ -38,16 +48,6 @@
                                            "agentId":  "noi-nghiep-boc-khoi-luong",
                                            "status":  "",
                                            "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
-                                           "ext":  "pdf",
-                                           "sizeKB":  934.6,
-                                           "updatedAt":  "12/12/2026 11:48",
-                                           "agentId":  "noi-nghiep-boc-khoi-luong",
-                                           "status":  "",
-                                           "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
                                            "synced":  true
                                        },
                                        {
@@ -1548,20 +1548,20 @@
                                                         "recentFiles":  [
                                                                             {
                                                                                 "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
+                                                                                "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                                                                "ext":  "pdf",
+                                                                                "updatedAt":  "12/12 11:53",
+                                                                                "status":  "",
+                                                                                "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
+                                                                                "synced":  true
+                                                                            },
+                                                                            {
+                                                                                "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                                 "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
                                                                                 "ext":  "xlsx",
                                                                                 "updatedAt":  "12/12 11:48",
                                                                                 "status":  "",
                                                                                 "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.xlsx",
-                                                                                "synced":  true
-                                                                            },
-                                                                            {
-                                                                                "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
-                                                                                "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
-                                                                                "ext":  "pdf",
-                                                                                "updatedAt":  "12/12 11:48",
-                                                                                "status":  "",
-                                                                                "relPath":  "projects/chien-dich-vu-yen-duong-kinh-bdhp/BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
                                                                                 "synced":  true
                                                                             },
                                                                             {
@@ -1592,7 +1592,7 @@
                                                                                 "synced":  true
                                                                             }
                                                                         ],
-                                                        "latestUpdate":  "12/12/2026 11:48"
+                                                        "latestUpdate":  "12/12/2026 11:53"
                                                     },
                       "thiet-ke-trien-khai":  {
                                                   "agentId":  "thiet-ke-trien-khai",
