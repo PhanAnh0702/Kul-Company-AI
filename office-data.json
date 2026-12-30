@@ -4,8 +4,8 @@
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
     "filesRepo":  "PhanAnh0702/Kul-Company-Files",
-    "syncedAt":  "30/12/2026 14:31:30",
-    "syncedIso":  "2026-12-30T14:31:30.5148579+07:00",
+    "syncedAt":  "30/12/2026 14:36:30",
+    "syncedIso":  "2026-12-30T14:36:30.1351863+07:00",
     "summary":  {
                     "totalProjects":  11,
                     "totalFiles":  89,
@@ -22,14 +22,24 @@
                          "gate1":  "PENDING",
                          "gate2":  "PENDING",
                          "fileCount":  3,
-                         "updatedAt":  "30/12/2026 14:25",
+                         "updatedAt":  "30/12/2026 14:35",
                          "agents":  [
+                                        "thanh-quyet-toan-bao-hanh",
                                         "giam-doc-du-an",
                                         "noi-nghiep-boc-khoi-luong",
-                                        "thanh-quyet-toan-bao-hanh",
                                         "kobe"
                                     ],
                          "files":  [
+                                       {
+                                           "name":  "2-QUYET_TOAN_TLA-82-CDT_SO_SANH.xlsx",
+                                           "ext":  "xlsx",
+                                           "sizeKB":  8155.5,
+                                           "updatedAt":  "30/12/2026 14:35",
+                                           "agentId":  "thanh-quyet-toan-bao-hanh",
+                                           "status":  "",
+                                           "relPath":  "projects/tla-82-vinhomes/2-QUYET_TOAN_TLA-82-CDT_SO_SANH.xlsx",
+                                           "synced":  true
+                                       },
                                        {
                                            "name":  "05_Bien_Ban_Kiem_Soat_QT_TLA82.md",
                                            "ext":  "md",
@@ -48,16 +58,6 @@
                                            "agentId":  "noi-nghiep-boc-khoi-luong",
                                            "status":  "",
                                            "relPath":  "projects/tla-82-vinhomes/04_Boc_Khoi_Luong_Quyet_Toan_TLA82.md",
-                                           "synced":  true
-                                       },
-                                       {
-                                           "name":  "2-QUYET_TOAN_TLA-82-CDT_SO_SANH.xlsx",
-                                           "ext":  "xlsx",
-                                           "sizeKB":  8101.5,
-                                           "updatedAt":  "30/12/2026 13:48",
-                                           "agentId":  "thanh-quyet-toan-bao-hanh",
-                                           "status":  "",
-                                           "relPath":  "projects/tla-82-vinhomes/2-QUYET_TOAN_TLA-82-CDT_SO_SANH.xlsx",
                                            "synced":  true
                                        }
                                    ]
@@ -1461,13 +1461,13 @@
                                                                                 "project":  "tla-82-vinhomes",
                                                                                 "name":  "2-QUYET_TOAN_TLA-82-CDT_SO_SANH.xlsx",
                                                                                 "ext":  "xlsx",
-                                                                                "updatedAt":  "30/12 13:48",
+                                                                                "updatedAt":  "30/12 14:35",
                                                                                 "status":  "",
                                                                                 "relPath":  "projects/tla-82-vinhomes/2-QUYET_TOAN_TLA-82-CDT_SO_SANH.xlsx",
                                                                                 "synced":  true
                                                                             }
                                                                         ],
-                                                        "latestUpdate":  "30/12/2026 13:48"
+                                                        "latestUpdate":  "30/12/2026 14:35"
                                                     },
                       "thiet-ke-y-tuong":  {
                                                "agentId":  "thiet-ke-y-tuong",
