@@ -4,15 +4,43 @@
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
     "filesRepo":  "PhanAnh0702/Kul-Company-Files",
-    "syncedAt":  "30/12/2026 14:06:30",
-    "syncedIso":  "2026-12-30T14:06:30.5899397+07:00",
+    "syncedAt":  "30/12/2026 14:11:30",
+    "syncedIso":  "2026-12-30T14:11:30.2608780+07:00",
     "summary":  {
-                    "totalProjects":  10,
-                    "totalFiles":  86,
+                    "totalProjects":  11,
+                    "totalFiles":  87,
                     "approvedGates":  6,
                     "activeAgents":  11
                 },
     "projects":  [
+                     {
+                         "id":  "tla-82-vinhomes",
+                         "name":  "tla-82-vinhomes",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  1,
+                         "updatedAt":  "30/12/2026 14:08",
+                         "agents":  [
+                                        "noi-nghiep-boc-khoi-luong",
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "04_Boc_Khoi_Luong_Quyet_Toan_TLA82.md",
+                                           "ext":  "md",
+                                           "sizeKB":  23.7,
+                                           "updatedAt":  "30/12/2026 14:08",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  "",
+                                           "relPath":  "projects/tla-82-vinhomes/04_Boc_Khoi_Luong_Quyet_Toan_TLA82.md",
+                                           "synced":  true
+                                       }
+                                   ]
+                     },
                      {
                          "id":  "tla-714-vinhomes-vu-yen",
                          "name":  "tla-714-vinhomes-vu-yen",
@@ -1515,14 +1543,24 @@
                                                 },
                       "noi-nghiep-boc-khoi-luong":  {
                                                         "agentId":  "noi-nghiep-boc-khoi-luong",
-                                                        "fileCount":  6,
+                                                        "fileCount":  7,
                                                         "projects":  [
+                                                                         "tla-82-vinhomes",
                                                                          "tla-714-vinhomes-vu-yen",
                                                                          "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                          "hg12a-49-vinhomes",
                                                                          "dv-69-vinhomes"
                                                                      ],
                                                         "recentFiles":  [
+                                                                            {
+                                                                                "project":  "tla-82-vinhomes",
+                                                                                "name":  "04_Boc_Khoi_Luong_Quyet_Toan_TLA82.md",
+                                                                                "ext":  "md",
+                                                                                "updatedAt":  "30/12 14:08",
+                                                                                "status":  "",
+                                                                                "relPath":  "projects/tla-82-vinhomes/04_Boc_Khoi_Luong_Quyet_Toan_TLA82.md",
+                                                                                "synced":  true
+                                                                            },
                                                                             {
                                                                                 "project":  "tla-714-vinhomes-vu-yen",
                                                                                 "name":  "04_Boc_Khoi_Luong_Dien_Tich_TLA714.md",
@@ -1578,7 +1616,7 @@
                                                                                 "synced":  true
                                                                             }
                                                                         ],
-                                                        "latestUpdate":  "30/12/2026 13:55"
+                                                        "latestUpdate":  "30/12/2026 14:08"
                                                     },
                       "thiet-ke-trien-khai":  {
                                                   "agentId":  "thiet-ke-trien-khai",
