@@ -4,15 +4,53 @@
     "officeAddress":  "Biệt thự TL23-28, Vinhomes Royal Island, Hải Phòng",
     "repo":  "PhanAnh0702/Kul-Company-AI",
     "filesRepo":  "PhanAnh0702/Kul-Company-Files",
-    "syncedAt":  "30/12/2026 13:51:29",
-    "syncedIso":  "2026-12-30T13:51:29.7662415+07:00",
+    "syncedAt":  "30/12/2026 13:56:30",
+    "syncedIso":  "2026-12-30T13:56:30.2765107+07:00",
     "summary":  {
-                    "totalProjects":  9,
-                    "totalFiles":  83,
+                    "totalProjects":  10,
+                    "totalFiles":  85,
                     "approvedGates":  5,
                     "activeAgents":  11
                 },
     "projects":  [
+                     {
+                         "id":  "tla-714-vinhomes-vu-yen",
+                         "name":  "tla-714-vinhomes-vu-yen",
+                         "client":  "Dự án AI",
+                         "stage":  2,
+                         "stageLabel":  "Đang triển khai",
+                         "gate1":  "PENDING",
+                         "gate2":  "PENDING",
+                         "fileCount":  2,
+                         "updatedAt":  "30/12/2026 13:55",
+                         "agents":  [
+                                        "noi-nghiep-boc-khoi-luong",
+                                        "giam-doc-du-an",
+                                        "kobe"
+                                    ],
+                         "files":  [
+                                       {
+                                           "name":  "04_Boc_Khoi_Luong_Dien_Tich_TLA714.md",
+                                           "ext":  "md",
+                                           "sizeKB":  30.2,
+                                           "updatedAt":  "30/12/2026 13:55",
+                                           "agentId":  "noi-nghiep-boc-khoi-luong",
+                                           "status":  "",
+                                           "relPath":  "projects/tla-714-vinhomes-vu-yen/04_Boc_Khoi_Luong_Dien_Tich_TLA714.md",
+                                           "synced":  true
+                                       },
+                                       {
+                                           "name":  "00_Du_Lieu_CAD_TLA714.md",
+                                           "ext":  "md",
+                                           "sizeKB":  15.4,
+                                           "updatedAt":  "30/12/2026 13:53",
+                                           "agentId":  "giam-doc-du-an",
+                                           "status":  "",
+                                           "relPath":  "projects/tla-714-vinhomes-vu-yen/00_Du_Lieu_CAD_TLA714.md",
+                                           "synced":  true
+                                       }
+                                   ]
+                     },
                      {
                          "id":  "chien-dich-vu-yen-duong-kinh-bdhp",
                          "name":  "chien-dich-vu-yen-duong-kinh-bdhp",
@@ -1207,8 +1245,9 @@
                                                   },
                       "giam-doc-du-an":  {
                                              "agentId":  "giam-doc-du-an",
-                                             "fileCount":  20,
+                                             "fileCount":  21,
                                              "projects":  [
+                                                              "tla-714-vinhomes-vu-yen",
                                                               "chien-dich-vu-yen-duong-kinh-bdhp",
                                                               "nha-lien-ke-5x12m9-4tang",
                                                               "_standards",
@@ -1218,6 +1257,15 @@
                                                               "hg-142-vinhomes-royal-island"
                                                           ],
                                              "recentFiles":  [
+                                                                 {
+                                                                     "project":  "tla-714-vinhomes-vu-yen",
+                                                                     "name":  "00_Du_Lieu_CAD_TLA714.md",
+                                                                     "ext":  "md",
+                                                                     "updatedAt":  "30/12 13:53",
+                                                                     "status":  "",
+                                                                     "relPath":  "projects/tla-714-vinhomes-vu-yen/00_Du_Lieu_CAD_TLA714.md",
+                                                                     "synced":  true
+                                                                 },
                                                                  {
                                                                      "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                      "name":  "CO_CHE_HOP_TAC_DOI_TAC_MOI_GIOI_BDHP.pdf",
@@ -1280,18 +1328,9 @@
                                                                      "status":  "",
                                                                      "relPath":  "projects/_standards/Chuan_Trinh_Bay_BVTC_BDHP_TLA498.md",
                                                                      "synced":  true
-                                                                 },
-                                                                 {
-                                                                     "project":  "dv2-104-thang-mai-kinh",
-                                                                     "name":  "DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
-                                                                     "ext":  "pdf",
-                                                                     "updatedAt":  "11/12 13:03",
-                                                                     "status":  "",
-                                                                     "relPath":  "projects/dv2-104-thang-mai-kinh/DV2-104-ThangBoLenMai-Va-MaiKinh-Doc1Pt_Rev03.pdf",
-                                                                     "synced":  true
                                                                  }
                                                              ],
-                                             "latestUpdate":  "12/12/2026 11:47"
+                                             "latestUpdate":  "30/12/2026 13:53"
                                          },
                       "kobe":  {
                                    "agentId":  "kobe",
@@ -1539,13 +1578,23 @@
                                                 },
                       "noi-nghiep-boc-khoi-luong":  {
                                                         "agentId":  "noi-nghiep-boc-khoi-luong",
-                                                        "fileCount":  5,
+                                                        "fileCount":  6,
                                                         "projects":  [
+                                                                         "tla-714-vinhomes-vu-yen",
                                                                          "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                          "hg12a-49-vinhomes",
                                                                          "dv-69-vinhomes"
                                                                      ],
                                                         "recentFiles":  [
+                                                                            {
+                                                                                "project":  "tla-714-vinhomes-vu-yen",
+                                                                                "name":  "04_Boc_Khoi_Luong_Dien_Tich_TLA714.md",
+                                                                                "ext":  "md",
+                                                                                "updatedAt":  "30/12 13:55",
+                                                                                "status":  "",
+                                                                                "relPath":  "projects/tla-714-vinhomes-vu-yen/04_Boc_Khoi_Luong_Dien_Tich_TLA714.md",
+                                                                                "synced":  true
+                                                                            },
                                                                             {
                                                                                 "project":  "chien-dich-vu-yen-duong-kinh-bdhp",
                                                                                 "name":  "BOQ_THAM_KHAO_3_PHAN_KHUC_BDHP_VU_YEN_DUONG_KINH.pdf",
@@ -1592,7 +1641,7 @@
                                                                                 "synced":  true
                                                                             }
                                                                         ],
-                                                        "latestUpdate":  "12/12/2026 11:53"
+                                                        "latestUpdate":  "30/12/2026 13:55"
                                                     },
                       "thiet-ke-trien-khai":  {
                                                   "agentId":  "thiet-ke-trien-khai",
